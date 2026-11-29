@@ -213,6 +213,22 @@ img {
     width: 22px;
     height: 22px;
     background-size: contain;
+    filter: grayscale(1);
+    opacity: .6;
+    transition: filter .15s, opacity .15s;
+
+    // Even out the grey of the brand colors.
+    &.github   { filter: grayscale(1) brightness(1.4); }
+    &.linkedin { filter: grayscale(1) brightness(.85); }
+    &.x        { filter: none; opacity: .42; }
+    &.substack { filter: grayscale(1) brightness(.62); }
+    &.youtube  { filter: grayscale(1) brightness(.95); }
+  }
+
+  a:hover .svg-icon,
+  a:focus-visible .svg-icon {
+    filter: none;
+    opacity: 1;
   }
 }
 
