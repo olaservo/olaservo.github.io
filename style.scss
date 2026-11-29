@@ -210,6 +210,29 @@ img {
   }
 }
 
+.site-social {
+  margin-top: 4px;
+  line-height: 0;
+
+  a {
+    margin-right: 6px;
+  }
+
+  .svg-icon {
+    width: 22px;
+    height: 22px;
+    background-size: contain;
+  }
+
+  @include mobile {
+    margin-top: 6px;
+
+    a {
+      margin: 0 4px;
+    }
+  }
+}
+
 nav {
   float: right;
   margin-top: 23px; // @TODO: Vertically middle align

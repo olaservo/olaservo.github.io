@@ -23,7 +23,7 @@ You can find her past and upcoming talks on [Sessionize](https://sessionize.com/
 
 ### Contact me
 
-If you want to contact Ola, please use LinkedIn.
+If you want to contact Ola, please use [LinkedIn](https://www.linkedin.com/in/olahungerford).
 
 ### NOTE:
 
