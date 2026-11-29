@@ -200,36 +200,19 @@ img {
   letter-spacing: 1px;
 }
 
-.site-description {
-  margin: -5px 0 0 0;
-  color: $gray;
-  font-size: 16px;
-
-  @include mobile {
-    margin: 3px 0;
-  }
-}
-
 .site-social {
-  margin-top: 4px;
+  margin-top: 6px;
   line-height: 0;
+  text-align: center;
 
   a {
-    margin-right: 6px;
+    margin: 0 3px;
   }
 
   .svg-icon {
     width: 22px;
     height: 22px;
     background-size: contain;
-  }
-
-  @include mobile {
-    margin-top: 6px;
-
-    a {
-      margin: 0 4px;
-    }
   }
 }
 
