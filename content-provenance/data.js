@@ -5198,4 +5198,4 @@ window.VOCAB = {
   "stage/boundary": "at the boundary"
  }
 };
-window.VERSION = "2026.12.1+64";
+window.VERSION = "2026.12.1+66";
