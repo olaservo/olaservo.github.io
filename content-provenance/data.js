@@ -134,7 +134,8 @@ window.CARDS = [
   "backlinks": [
    "aims",
    "aaif",
-   "c2pa"
+   "c2pa",
+   "oidf-aauth-wg"
   ],
   "history": [
    {
@@ -152,11 +153,11 @@ window.CARDS = [
   "news": [],
   "feed": [],
   "part_of": "aaif",
-  "status": "Nine-task Agent Behavior Trace Model plan; provenance initiative lead named 2026-09-02; proposal joining OTel GenAI telemetry to signed evidence records opened 2026-10-28; trace model proposal well received at the OTel GenAI SIG 2026-11-11",
+  "status": "Nine-task Agent Behavior Trace Model plan; provenance initiative lead named 2026-09-02; proposal joining OTel GenAI telemetry to signed action and evidence records merged as a working document 2026-11-25, still marked not adopted; trace model proposal well received at the OTel GenAI SIG 2026-11-11",
   "contribute": "[GitHub issues](https://github.com/aaif/wg-observability-and-traceability/issues)",
   "discussion": "[Discord channel](https://discord.com/channels/1461090924791595243/1464020789350240266), [mailing list](https://lists.aaif.io/g/wg-observability-traceability)",
   "meetings": "[meeting schedule](https://github.com/aaif/wg-observability-and-traceability#meetings), [working group calendar](https://aaif.io/working-groups/calendar)",
-  "updated": "2026-11-21",
+  "updated": "2026-12-01",
   "tags": [
    "type/working-group",
    "layer/provenance",
@@ -178,7 +179,7 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-11-11: Minutes record a positive reception of the Agent Behavior Trace Model proposal at the OTel GenAI SIG.\n- 2026-11-04: Liaison roster published.\n- 2026-10-28: [PR 67](https://github.com/aaif/wg-observability-and-traceability/pull/67) proposes joining OTel GenAI telemetry to signed action and evidence records. The meeting set an action to draft a cross-domain tracing and provenance proposal for OTel.\n- 2026-09-02: Provenance initiative lead named."
+    "text": "- 2026-11-25: [PR 67](https://github.com/aaif/wg-observability-and-traceability/pull/67) merged as a working document, still marked \"Proposal, not adopted\". At the meeting, Google and Harbor presented ATIF V2, a trajectory format with lineage support, and a member suggested OTel traces as its wire format and ATIF V2 as its storage format ([minutes](https://github.com/aaif/wg-observability-and-traceability/blob/main/meeting-minutes/2026-11-25.md)).\n- 2026-11-11: Minutes record a positive reception of the Agent Behavior Trace Model proposal at the OTel GenAI SIG.\n- 2026-11-04: Liaison roster published.\n- 2026-10-28: [PR 67](https://github.com/aaif/wg-observability-and-traceability/pull/67) proposes joining OTel GenAI telemetry to signed action and evidence records. The meeting set an action to draft a cross-domain tracing and provenance proposal for OTel.\n- 2026-09-02: Provenance initiative lead named."
    }
   ],
   "links": [
@@ -194,6 +195,10 @@ window.CARDS = [
    "otel-mcp"
   ],
   "history": [
+   {
+    "date": "2026-11-25",
+    "text": "[PR 67](https://github.com/aaif/wg-observability-and-traceability/pull/67) merged as a working document, still marked \"Proposal, not adopted\". At the meeting, Google and Harbor presented ATIF V2, a trajectory format with lineage support, and a member suggested OTel traces as its wire format and ATIF V2 as its storage format ([minutes](https://github.com/aaif/wg-observability-and-traceability/blob/main/meeting-minutes/2026-11-25.md))."
+   },
    {
     "date": "2026-11-11",
     "text": "Minutes record a positive reception of the Agent Behavior Trace Model proposal at the OTel GenAI SIG."
@@ -1952,11 +1957,11 @@ window.CARDS = [
   "news": [],
   "feed": [],
   "part_of": "mcp",
-  "status": "Stable since 2026-06-18; its interest group was folded into the Authorization IG on 2026-08-17",
+  "status": "Stable since 2026-06-18; AWS Sign-In supports it for AWS MCP Server since 2026-11-25; its interest group was folded into the Authorization IG on 2026-08-17",
   "contribute": "[ext-auth issues](https://github.com/modelcontextprotocol/ext-auth/issues), [Authorization IG charter](https://modelcontextprotocol.io/community/interest-groups/auth)",
   "discussion": "[Discord #auth-ig](https://discord.com/channels/1358869848138059966/1360835991749001368)",
   "meetings": "[community calendar: auth-ig](https://meet.modelcontextprotocol.io/tag/auth-ig)",
-  "updated": "2026-11-21",
+  "updated": "2026-12-01",
   "tags": [
    "type/specification",
    "venue/mcp",
@@ -1978,8 +1983,12 @@ window.CARDS = [
     "text": "- [[getftr]] answers whether a user's institution is entitled to an article, which this extension leaves to the server. Its MCP service authenticates with an API key (docs read 2026-11-16). Neither names the other (searched 2026-11-16)."
    },
    {
+    "title": "In use",
+    "text": "- [AWS Sign-In](https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/) (2026-11-25) accepts an ID-JAG from an enterprise identity provider such as Okta for access to AWS MCP Server, with IAM permissions deciding what the agent may do ([setup](https://docs.aws.amazon.com/signin/latest/userguide/aws-mcp-server.html))."
+   },
+   {
     "title": "History",
-    "text": "- 2026-08-17: Interest group folded into the Authorization IG.\n- 2026-06-18: Extension announced as stable.\n- 2025-06-04: SEP-990 created."
+    "text": "- 2026-11-25: AWS Sign-In added support for the extension for AWS MCP Server, with an Okta walkthrough ([AWS Security Blog](https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/)).\n- 2026-08-17: Interest group folded into the Authorization IG.\n- 2026-06-18: Extension announced as stable.\n- 2025-06-04: SEP-990 created."
    }
   ],
   "links": [
@@ -1993,6 +2002,10 @@ window.CARDS = [
    "mcp"
   ],
   "history": [
+   {
+    "date": "2026-11-25",
+    "text": "AWS Sign-In added support for the extension for AWS MCP Server, with an Okta walkthrough ([AWS Security Blog](https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/))."
+   },
    {
     "date": "2026-08-17",
     "text": "Interest group folded into the Authorization IG."
@@ -2469,7 +2482,8 @@ window.CARDS = [
   "backlinks": [
    "ietf-aipref",
    "ietf-web-bot-auth",
-   "mpp"
+   "mpp",
+   "oidf-aauth-wg"
   ],
   "history": []
  },
@@ -2576,7 +2590,7 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/webbotauth/draft-ietf-webbotauth-httpsig-protocol/issues)",
   "discussion": "[web-bot-auth mailing list](https://mailarchive.ietf.org/arch/browse/web-bot-auth/), [Zulip](https://zulip.ietf.org/#narrow/stream/webbotauth)",
   "meetings": "[meetings](https://datatracker.ietf.org/wg/webbotauth/meetings/)",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "tags": [
    "type/working-group",
    "layer/identity",
@@ -2590,7 +2604,7 @@ window.CARDS = [
    },
    {
     "title": "Related",
-    "text": "- The draft charter for the [[w3c-agentic-web-wg]] says its Agent Identity work will build on this WG's mechanisms and coordinate on how HTTP-level agent identity relates to identity exposed to web pages ([draft charter](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html), checked 2026-11-24)."
+    "text": "- The draft charter for the [[w3c-agentic-web-wg]] says its Agent Identity work will build on this WG's mechanisms and coordinate on how HTTP-level agent identity relates to identity exposed to web pages ([draft charter](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html), checked 2026-11-24).\n- The charter of the OpenID Foundation's [[oidf-aauth-wg]] lists this WG among the groups it will coordinate with ([charter](https://openid.net/wg/aauth/charter/), checked 2026-12-01)."
    },
    {
     "title": "Compare",
@@ -2608,6 +2622,7 @@ window.CARDS = [
   "links": [
    "ietf-aipref",
    "w3c-agentic-web-wg",
+   "oidf-aauth-wg",
    "aims",
    "wikimedia",
    "ietf"
@@ -2621,6 +2636,7 @@ window.CARDS = [
    "aims",
    "ietf",
    "ietf-aipref",
+   "oidf-aauth-wg",
    "w3c-agentic-web-wg",
    "wikimedia"
   ],
@@ -2719,7 +2735,7 @@ window.CARDS = [
   "contribute": "[membership](https://iptc.org/participate/membership/)",
   "discussion": "[public discussion forums](https://iptc.org/about-iptc/working-groups/), [RightsML forum](https://groups.io/g/iptc-rightsml)",
   "meetings": "",
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "tags": [
    "type/organization",
    "layer/licensing",
@@ -2741,7 +2757,7 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-11-19: The new Controlled Vocabulary server took over the cv.iptc.org address, replacing the server launched in 2014 ([IPTC](https://iptc.org/news/new-controlled-vocabulary-server-now-live-at-cv-iptc-org/)). It publishes IPTC's NewsCodes, including Digital Source Type. IPTC says every vocabulary and concept keeps its identifier URI."
+    "text": "- 2026-11-19: The new Controlled Vocabulary server took over the cv.iptc.org address, replacing the server launched in 2014 ([IPTC](https://iptc.org/news/new-controlled-vocabulary-server-now-live-at-cv-iptc-org/)). It publishes IPTC's NewsCodes, including Digital Source Type. IPTC says every vocabulary and concept keeps its identifier URI.\n- 2026-10-21: IPTC members voted at the IPTC Autumn Meeting 2026 to establish the Atomic News Working Group ([IPTC](https://iptc.org/news/iptc-launches-atomic-news-working-group/)). Its charter defines a news atom as \"the smallest storage and transport unit of news and journalism\". The group is to create a standard for machine-readable news in which each atom carries its own source, timestamp, attribution and context. Paul Kelly is to lead it."
    }
   ],
   "links": [
@@ -2762,6 +2778,10 @@ window.CARDS = [
    {
     "date": "2026-11-19",
     "text": "The new Controlled Vocabulary server took over the cv.iptc.org address, replacing the server launched in 2014 ([IPTC](https://iptc.org/news/new-controlled-vocabulary-server-now-live-at-cv-iptc-org/)). It publishes IPTC's NewsCodes, including Digital Source Type. IPTC says every vocabulary and concept keeps its identifier URI."
+   },
+   {
+    "date": "2026-10-21",
+    "text": "IPTC members voted at the IPTC Autumn Meeting 2026 to establish the Atomic News Working Group ([IPTC](https://iptc.org/news/iptc-launches-atomic-news-working-group/)). Its charter defines a news atom as \"the smallest storage and transport unit of news and journalism\". The group is to create a standard for machine-readable news in which each atom carries its own source, timestamp, attribution and context. Paul Kelly is to lead it."
    }
   ]
  },
@@ -2888,7 +2908,7 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/tempoxyz/mpp-specs/issues)",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-11-23",
+  "updated": "2026-12-01",
   "tags": [
    "type/specification",
    "layer/payments"
@@ -2901,7 +2921,7 @@ window.CARDS = [
    },
    {
     "title": "Related",
-    "text": "- Mark Nottingham's [IETF 127 slides](https://datatracker.ietf.org/meeting/127/materials/slides-127-httpbis-402-payment-required-00) for [draft-nottingham-httpbis-402](https://datatracker.ietf.org/doc/draft-nottingham-httpbis-402/) list draft-httpauth-payment with [[x402]], h402 and L402 as current uses of 402. The draft text names none of them."
+    "text": "- Mark Nottingham's [IETF 127 slides](https://datatracker.ietf.org/meeting/127/materials/slides-127-httpbis-402-payment-required-00) for [draft-nottingham-httpbis-402](https://datatracker.ietf.org/doc/draft-nottingham-httpbis-402/) list draft-httpauth-payment with [[x402]], h402 and L402 as current uses of 402. The draft text names none of them. At the [HTTP WG session](https://datatracker.ietf.org/meeting/127/session/httpbis) on 2026-11-20, 15 of 75 participants were interested in adopting the draft, 3 were not and 18 had no opinion ([minutes](https://datatracker.ietf.org/meeting/127/materials/minutes-127-httpbis-00)). No adoption call appeared in the [ietf-http-wg archive](https://lists.w3.org/Archives/Public/ietf-http-wg/2026OctDec/thread.html) (searched 2026-12-01)."
    },
    {
     "title": "In use",
@@ -3053,11 +3073,11 @@ window.CARDS = [
   "news": [],
   "feed": [],
   "part_of": "mcp",
-  "status": "In preview since 2025-09-08; registry release v1.8.16 dated 2026-11-23",
+  "status": "In preview since 2025-09-08; registry release [v1.8.21](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.21) dated 2026-11-27",
   "contribute": "[registry issues](https://github.com/modelcontextprotocol/registry/issues), [Registry WG charter](https://modelcontextprotocol.io/community/working-groups/registry)",
   "discussion": "[Discord #registry-dev](https://discord.gg/modelcontextprotocol), [registry discussions](https://github.com/modelcontextprotocol/registry/discussions)",
   "meetings": "[community calendar: registry-dev](https://meet.modelcontextprotocol.io/tag/registry-dev)",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "tags": [
    "type/project",
    "venue/mcp",
@@ -3081,11 +3101,11 @@ window.CARDS = [
    },
    {
     "title": "In use",
-    "text": "- [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io) is live and in preview (responding 2026-11-16)."
+    "text": "- [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io) is live and in preview (responding 2026-11-16).\n- [goose v1.61.0](https://github.com/aaif-goose/goose/releases/tag/v1.61.0) (2026-11-25) imports a `server.json` into its configuration."
    },
    {
     "title": "History",
-    "text": "- 2025-09-08: Launched in preview."
+    "text": "- 2026-11-27: Nine security advisories published for issues already fixed ([advisories](https://github.com/modelcontextprotocol/registry/security/advisories)), including one where control of an organization's GitHub Pages site could grant publishing rights for its namespace ([GHSA-6whf-f7gm-x9cg](https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-6whf-f7gm-x9cg)) and one where a listing could block another publisher from listing the same remote endpoint ([GHSA-hmqx-f27x-7xgw](https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-hmqx-f27x-7xgw)).\n- 2025-09-08: Launched in preview."
    }
   ],
   "links": [
@@ -3102,6 +3122,10 @@ window.CARDS = [
    "mcp-server-cards"
   ],
   "history": [
+   {
+    "date": "2026-11-27",
+    "text": "Nine security advisories published for issues already fixed ([advisories](https://github.com/modelcontextprotocol/registry/security/advisories)), including one where control of an organization's GitHub Pages site could grant publishing rights for its namespace ([GHSA-6whf-f7gm-x9cg](https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-6whf-f7gm-x9cg)) and one where a listing could block another publisher from listing the same remote endpoint ([GHSA-hmqx-f27x-7xgw](https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-hmqx-f27x-7xgw))."
+   },
    {
     "date": "2025-09-08",
     "text": "Launched in preview."
@@ -3286,6 +3310,7 @@ window.CARDS = [
    "mcp-fsig",
    "mcp-interceptors",
    "mcp-registry",
+   "oidf-aauth-wg",
    "otel-mcp",
    "mcp-server-cards",
    "mcp-skills-extension",
@@ -3543,6 +3568,70 @@ window.CARDS = [
    "ucp"
   ],
   "history": []
+ },
+ {
+  "id": "oidf-aauth-wg",
+  "name": "OpenID Foundation AAuth Working Group",
+  "aliases": [
+   "AAuth",
+   "Agent Auth"
+  ],
+  "type": "working-group",
+  "website": "https://openid.net/wg/aauth/",
+  "news": [],
+  "feed": [],
+  "part_of": "",
+  "status": "Launched 2026-11-24; weekly meetings from 2026-11-30, where adopting the AAuth Protocol, AAuth Budgets and HTTP Signature Keys drafts was on the agenda; Implementers Drafts planned from Q1 2027 (HTTP Signature Keys) and Q2 2027 (AAuth Protocol)",
+  "contribute": "[GitHub](https://github.com/openid/aauth)",
+  "discussion": "[mailing list](https://lists.openid.net/mailman/listinfo/openid-specs-aauth)",
+  "meetings": "[meeting agendas](https://github.com/openid/aauth/tree/main/meetings)",
+  "updated": "2026-12-01",
+  "tags": [
+   "type/working-group",
+   "layer/identity"
+  ],
+  "summary": "OpenID Foundation working group writing a protocol for agents that act for people across organizations. Its scope covers identifying an agent and the provider that issued its identity, with proof of possession on every request and no pre-registration or shared secrets, and asserting to a resource who the agent acts for. The charter names [[ietf-web-bot-auth]], [[w3c]] and the [[mcp]] and A2A projects among the groups it will coordinate with ([charter](https://openid.net/wg/aauth/charter/)).",
+  "sections": [
+   {
+    "title": "Topics",
+    "text": "- **Agent identity**: proving which agent is asking, and which provider vouches for it, on each request.\n- **Acting for a person**: telling a resource whom the agent acts for, and getting that person's decision while a task is underway."
+   },
+   {
+    "title": "Related",
+    "text": "- The charter puts payment protocols, agent runtime and model behavior, and changes to OAuth 2.0, OpenID Connect and HTTP Message Signatures (RFC 9421) out of scope.\n- The AAuth drafts started at the [[ietf]] as individual drafts by Dick Hardt, such as [draft-hardt-oauth-aauth-protocol](https://datatracker.ietf.org/doc/draft-hardt-oauth-aauth-protocol/). The announcement says the working group will decide whether to adopt them."
+   },
+   {
+    "title": "Compare",
+    "text": "- [[aaif-identity-trust-wg]] also works on agent identity. Neither names the other (searched 2026-12-01)."
+   },
+   {
+    "title": "History",
+    "text": "- 2026-11-30: First meeting, with adoption of the AAuth Protocol, AAuth Budgets and HTTP Signature Keys drafts on the agenda ([agenda](https://github.com/openid/aauth/tree/main/meetings/2026-11-30)).\n- 2026-11-24: The OpenID Foundation announced the working group ([announcement](https://openid.net/announcing-the-agent-auth-aauth-working-group/))."
+   }
+  ],
+  "links": [
+   "ietf-web-bot-auth",
+   "w3c",
+   "mcp",
+   "ietf",
+   "aaif-identity-trust-wg"
+  ],
+  "compares": [
+   "aaif-identity-trust-wg"
+  ],
+  "backlinks": [
+   "ietf-web-bot-auth"
+  ],
+  "history": [
+   {
+    "date": "2026-11-30",
+    "text": "First meeting, with adoption of the AAuth Protocol, AAuth Budgets and HTTP Signature Keys drafts on the agenda ([agenda](https://github.com/openid/aauth/tree/main/meetings/2026-11-30))."
+   },
+   {
+    "date": "2026-11-24",
+    "text": "The OpenID Foundation announced the working group ([announcement](https://openid.net/announcing-the-agent-auth-aauth-working-group/))."
+   }
+  ]
  },
  {
   "id": "openlineage",
@@ -4020,11 +4109,11 @@ window.CARDS = [
   "news": [],
   "feed": [],
   "part_of": "mcp",
-  "status": "Final 2026-09-13; Beta under SEP-3392; ext-skills v0.1.0 tagged 2026-11-20; agentgateway support merged 2026-11-20, not yet in a release",
+  "status": "Final 2026-09-13; Beta under SEP-3392; ext-skills v0.1.0 tagged 2026-11-20; public beta in Claude and Claude Code since 2026-11-24; supported in agentgateway v1.8.0 (2026-12-01)",
   "contribute": "[ext-skills issues](https://github.com/modelcontextprotocol/ext-skills/issues)",
   "discussion": "[Discord #skills-over-mcp-wg](https://discord.com/channels/1358869848138059966/1464745826629976084)",
   "meetings": "[community calendar: skills-over-mcp-wg](https://meet.modelcontextprotocol.io/tag/skills-over-mcp-wg)",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "tags": [
    "type/specification",
    "venue/mcp",
@@ -4046,11 +4135,11 @@ window.CARDS = [
    },
    {
     "title": "In use",
-    "text": "- [ext-skills v0.1.0](https://github.com/modelcontextprotocol/ext-skills/releases/tag/v0.1.0) (2026-11-20), a GitHub pre-release: the Beta specification with a JSON Schema and TypeScript types, against MCP base revision 2026-07-28."
+    "text": "- [ext-skills v0.1.0](https://github.com/modelcontextprotocol/ext-skills/releases/tag/v0.1.0) (2026-11-20), a GitHub pre-release: the Beta specification with a JSON Schema and TypeScript types, against MCP base revision 2026-07-28.\n- [Claude and Claude Code](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) (2026-11-24): public beta, on by default for Pro, Max and Ultra plans and available to Team plans once an admin enables it.\n- [GitHub MCP Server v2.2.0](https://github.com/github/github-mcp-server/releases/tag/v2.2.0) (2026-11-16) serves skills filtered to the tools on each connection.\n- [Context7 MCP 4.9.0](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.0) (2026-11-26): the hosted server serves the skills a teamspace installed in the Context7 dashboard.\n- [agentgateway v1.8.0](https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0) (2026-12-01) supports the extension, including across multiplexed targets."
    },
    {
     "title": "History",
-    "text": "- 2026-11-20: agentgateway merged initial support for the extension, without multiplexing ([agentgateway#4214](https://github.com/agentgateway/agentgateway/pull/4214)).\n- 2026-11-20: ext-skills v0.1.0, the first tagged release, at Beta stage.\n- 2026-09-13: SEP-2640 marked Final."
+    "text": "- 2026-12-01: agentgateway v1.8.0 released with support for the extension, including across multiplexed targets ([agentgateway#4490](https://github.com/agentgateway/agentgateway/pull/4490)).\n- 2026-11-24: Anthropic put Skills over MCP into public beta in Claude and Claude Code ([announcement](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)).\n- 2026-11-20: agentgateway merged initial support for the extension, without multiplexing ([agentgateway#4214](https://github.com/agentgateway/agentgateway/pull/4214)).\n- 2026-11-20: ext-skills v0.1.0, the first tagged release, at Beta stage.\n- 2026-09-13: SEP-2640 marked Final."
    }
   ],
   "links": [
@@ -4065,6 +4154,14 @@ window.CARDS = [
    "mcp"
   ],
   "history": [
+   {
+    "date": "2026-12-01",
+    "text": "agentgateway v1.8.0 released with support for the extension, including across multiplexed targets ([agentgateway#4490](https://github.com/agentgateway/agentgateway/pull/4490))."
+   },
+   {
+    "date": "2026-11-24",
+    "text": "Anthropic put Skills over MCP into public beta in Claude and Claude Code ([announcement](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more))."
+   },
    {
     "date": "2026-11-20",
     "text": "agentgateway merged initial support for the extension, without multiplexing ([agentgateway#4214](https://github.com/agentgateway/agentgateway/pull/4214))."
@@ -4403,11 +4500,11 @@ window.CARDS = [
    "https://www.spurcoalition.org/updates?format=rss"
   ],
   "part_of": "",
-  "status": "Content Telemetry v1.0 published 2026-09-02; The New York Times, AFP, The Economist and The Atlantic joined 2026-10-13",
+  "status": "Content Telemetry v1.0 published 2026-09-02; The New York Times, AFP, The Economist and The Atlantic joined 2026-10-13; position paper on publisher instructions published 2026-11-27",
   "contribute": "[GitHub](https://github.com/SPUR-Coalition)",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-11-20",
+  "updated": "2026-12-01",
   "tags": [
    "type/organization",
    "layer/attribution",
@@ -4422,7 +4519,7 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-10-13: The New York Times, Agence France-Presse, The Economist and The Atlantic joined.\n- 2026-09-02: [[content-telemetry]] v1.0 published.\n- 2026-07-09: The Associated Press joined as the first US-based founding member.\n- 2026-05-11: Mediahuis joined as a founding member."
+    "text": "- 2026-11-27: Published the paper \"Respecting publisher instructions in machine-enabled use of content\", a common position of publishers and news agencies ([SPUR](https://www.spurcoalition.org/updates/spur-publishes-position-on-publisher-instructions-and-ai-use-of-content)). It says machine-enabled use of publisher content must respect the publisher's machine-use controls, whoever initiated the request. It calls on technology providers to ensure that systems retrieving publisher content identify themselves as automated and identify their operators.\n- 2026-10-13: The New York Times, Agence France-Presse, The Economist and The Atlantic joined.\n- 2026-09-02: [[content-telemetry]] v1.0 published.\n- 2026-07-09: The Associated Press joined as the first US-based founding member.\n- 2026-05-11: Mediahuis joined as a founding member."
    }
   ],
   "links": [
@@ -4437,6 +4534,10 @@ window.CARDS = [
    "openattribution"
   ],
   "history": [
+   {
+    "date": "2026-11-27",
+    "text": "Published the paper \"Respecting publisher instructions in machine-enabled use of content\", a common position of publishers and news agencies ([SPUR](https://www.spurcoalition.org/updates/spur-publishes-position-on-publisher-instructions-and-ai-use-of-content)). It says machine-enabled use of publisher content must respect the publisher's machine-use controls, whoever initiated the request. It calls on technology providers to ensure that systems retrieving publisher content identify themselves as automated and identify their operators."
+   },
    {
     "date": "2026-10-13",
     "text": "The New York Times, Agence France-Presse, The Economist and The Atlantic joined."
@@ -4606,11 +4707,11 @@ window.CARDS = [
    "https://github.com/Universal-Commerce-Protocol/ucp/releases.atom"
   ],
   "part_of": "",
-  "status": "Governing Council of Google, Shopify and Stripe; no foundation home; latest release v2026-08-25; nominations for the B2B Procurement and Local Services Tech Councils close 2026-11-27",
+  "status": "Governing Council of Google, Shopify and Stripe; no foundation home; latest release v2026-08-25; nominations open for APAC, EMEA and LATAM regional working groups, no close date given",
   "contribute": "[GitHub issues](https://github.com/Universal-Commerce-Protocol/ucp/issues)",
   "discussion": "[GitHub discussions](https://github.com/Universal-Commerce-Protocol/ucp/discussions)",
   "meetings": "",
-  "updated": "2026-11-23",
+  "updated": "2026-12-01",
   "tags": [
    "type/specification",
    "layer/payments"
@@ -4623,7 +4724,7 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-11-14: Nominations opened until 2026-11-27 for the [B2B Procurement](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1094) and [Local Services](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1093) Tech Councils.\n- 2026-11-11: Shopify [deprecated](https://shopify.dev/changelog/posts/storefront-mcp-policies-and-faqs-tool-is-being-deprecated-in-favor-of-ucp-mcp-ask-tool) its Storefront MCP `search_shop_policies_and_faqs` tool in favour of the UCP MCP `ask_business` tool, with migration due by 2027-01-15.\n- 2026-11-05: The Governing Council approved the B2B Procurement Tech Council charter ([ucp#947](https://github.com/Universal-Commerce-Protocol/ucp/issues/947)).\n- 2026-11-04: The Governing Council approved the Local Services Tech Council charter ([ucp#922](https://github.com/Universal-Commerce-Protocol/ucp/issues/922)).\n- 2026-08-25: Release v2026-08-25.\n- 2026-04-28: Stripe joined Google and Shopify on the Governing Council."
+    "text": "- 2026-11-20: Nominations opened for Regional Domain Working Groups for APAC, EMEA and LATAM, sponsored by the Shopping and Payments Tech Councils. Each runs for eight weeks after the Governing Council approves its charter and roster ([ucp#1120](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1120)).\n- 2026-11-14: Nominations opened until 2026-11-27 for the [B2B Procurement](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1094) and [Local Services](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1093) Tech Councils.\n- 2026-11-11: Shopify [deprecated](https://shopify.dev/changelog/posts/storefront-mcp-policies-and-faqs-tool-is-being-deprecated-in-favor-of-ucp-mcp-ask-tool) its Storefront MCP `search_shop_policies_and_faqs` tool in favour of the UCP MCP `ask_business` tool, with migration due by 2027-01-15.\n- 2026-11-05: The Governing Council approved the B2B Procurement Tech Council charter ([ucp#947](https://github.com/Universal-Commerce-Protocol/ucp/issues/947)).\n- 2026-11-04: The Governing Council approved the Local Services Tech Council charter ([ucp#922](https://github.com/Universal-Commerce-Protocol/ucp/issues/922)).\n- 2026-08-25: Release v2026-08-25.\n- 2026-04-28: Stripe joined Google and Shopify on the Governing Council."
    }
   ],
   "links": [
@@ -4637,6 +4738,10 @@ window.CARDS = [
    "openattribution"
   ],
   "history": [
+   {
+    "date": "2026-11-20",
+    "text": "Nominations opened for Regional Domain Working Groups for APAC, EMEA and LATAM, sponsored by the Shopping and Payments Tech Councils. Each runs for eight weeks after the Governing Council approves its charter and roster ([ucp#1120](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1120))."
+   },
    {
     "date": "2026-11-14",
     "text": "Nominations opened until 2026-11-27 for the [B2B Procurement](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1094) and [Local Services](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1093) Tech Councils."
@@ -4705,6 +4810,7 @@ window.CARDS = [
   ],
   "compares": [],
   "backlinks": [
+   "oidf-aauth-wg",
    "w3c-agentic-web-wg",
    "w3c-odrl",
    "w3c-tdmrep"
@@ -4723,11 +4829,11 @@ window.CARDS = [
   "news": [],
   "feed": [],
   "part_of": "w3c",
-  "status": "Draft charter in charter refinement ([w3c/strategy#576](https://github.com/w3c/strategy/issues/576), updated 2026-11-23); Agent Identity, Agent Delegation and Agent Interaction Measurement explainers assigned 2026-11-12 for the end of November; WebMCP in origin trials",
+  "status": "Draft charter in charter refinement ([w3c/strategy#576](https://github.com/w3c/strategy/issues/576)); accessibility, internationalization, privacy and security reviews completed by 2026-11-23, TAG review open ([w3ctag/design-reviews#1300](https://github.com/w3ctag/design-reviews/issues/1300)); Agent Identity, Agent Delegation and Agent Interaction Measurement explainers assigned 2026-11-12 for the end of November; WebMCP in origin trials, with a tools-ready signal added 2026-11-24",
   "contribute": "[WebMCP issues](https://github.com/webmachinelearning/webmcp/issues), [Web Machine Learning Community Group](https://www.w3.org/community/webmachinelearning/)",
   "discussion": "[charter review issue](https://github.com/w3c/strategy/issues/576)",
   "meetings": "",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "tags": [
    "type/working-group",
    "layer/identity"
@@ -4748,7 +4854,7 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-11-19: WebMCP replaced the `RegisteredTool` dictionary with a `Tool` interface keyed by a UUID, a breaking change ([webmcp#348](https://github.com/webmachinelearning/webmcp/pull/348)).\n- 2026-11-12: The Web Machine Learning Community Group assigned explainers for Agent Identity, Agent Delegation and Agent Interaction Measurement, due by the end of November so the charter can go to Advisory Committee review ([minutes](https://www.w3.org/2026/11/12-webmachinelearning-minutes.html)).\n- 2026-09-28: Charter review issue opened ([w3c/strategy#576](https://github.com/w3c/strategy/issues/576))."
+    "text": "- 2026-11-24: WebMCP added `waitForToolsUntil()`, which lets a page tell the browser when its tools are ready before the browser observes it ([webmcp#373](https://github.com/webmachinelearning/webmcp/pull/373)).\n- 2026-11-23: Accessibility review of the draft charter completed, after security on 2026-11-12 and internationalization and privacy on 2026-11-19. The TAG review is still open.\n- 2026-11-19: WebMCP replaced the `RegisteredTool` dictionary with a `Tool` interface keyed by a UUID, a breaking change ([webmcp#348](https://github.com/webmachinelearning/webmcp/pull/348)).\n- 2026-11-12: The Web Machine Learning Community Group assigned explainers for Agent Identity, Agent Delegation and Agent Interaction Measurement, due by the end of November so the charter can go to Advisory Committee review ([minutes](https://www.w3.org/2026/11/12-webmachinelearning-minutes.html)).\n- 2026-09-28: Charter review issue opened ([w3c/strategy#576](https://github.com/w3c/strategy/issues/576))."
    }
   ],
   "links": [
@@ -4765,6 +4871,14 @@ window.CARDS = [
    "w3c"
   ],
   "history": [
+   {
+    "date": "2026-11-24",
+    "text": "WebMCP added `waitForToolsUntil()`, which lets a page tell the browser when its tools are ready before the browser observes it ([webmcp#373](https://github.com/webmachinelearning/webmcp/pull/373))."
+   },
+   {
+    "date": "2026-11-23",
+    "text": "Accessibility review of the draft charter completed, after security on 2026-11-12 and internationalization and privacy on 2026-11-19. The TAG review is still open."
+   },
    {
     "date": "2026-11-19",
     "text": "WebMCP replaced the `RegisteredTool` dictionary with a `Tool` interface keyed by a UUID, a breaking change ([webmcp#348](https://github.com/webmachinelearning/webmcp/pull/348))."
@@ -5084,3 +5198,4 @@ window.VOCAB = {
   "stage/boundary": "at the boundary"
  }
 };
+window.VERSION = "2026.12.1+64";

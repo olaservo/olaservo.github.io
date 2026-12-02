@@ -153,3 +153,6 @@ Sources that have no card and are worth following.
   - Feed: https://github.com/modelcontextprotocol/progressive-disclosure-wg/commits/main.atom
 - MCP Security Interest Group: First stop for MCP security topics, routing each to an owning group. A card until 2026-11-24, removed because it routes no provenance or attribution work yet
   - News: https://modelcontextprotocol.io/community/interest-groups/security
+- AI Registry (Atlan): Apache 2.0 spec (https://github.com/atlanai/ai-registry/blob/main/spec/file-spec.md) for registries of skills, agents and MCP servers, with sha256 content digests and a metadata.source provenance field. Proposed to AAIF on 2026-11-27 (https://github.com/aaif/project-proposals/issues/75). Not a card until it is accepted or adopted beyond Atlan
+  - News: https://github.com/atlanai/ai-registry/releases
+  - Feed: https://github.com/atlanai/ai-registry/releases.atom

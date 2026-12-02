@@ -2,6 +2,21 @@
 
 Changes to the cards and the explorer, newest first. Dates are when the change was made in the source repo. The site is rebuilt from it afterwards.
 
+## 2026-12-01
+
+- The explorer and site footers give the plugin version after the as-of date, linked to the releases page. The guide's subtitle sits on its own line under the title.
+- New card: [OpenID Foundation AAuth Working Group](https://www.olahungerford.com/content-provenance/#oidf-aauth-wg), the OpenID Foundation working group on agent identity and acting for a person, launched 2026-11-24. [IETF Web Bot Auth Working Group](https://www.olahungerford.com/content-provenance/#ietf-web-bot-auth) links to it.
+- [SEP-2640 Skills Extension](https://www.olahungerford.com/content-provenance/#mcp-skills-extension) lists Claude and Claude Code (public beta from 2026-11-24), GitHub MCP Server, Context7 and agentgateway v1.8.0 under In use.
+- [Enterprise-Managed Authorization](https://www.olahungerford.com/content-provenance/#mcp-enterprise-managed-authorization) records AWS Sign-In supporting it for AWS MCP Server from 2026-11-25.
+- [MCP Registry](https://www.olahungerford.com/content-provenance/#mcp-registry) records release v1.8.21, the nine security advisories published on 2026-11-27, and goose importing `server.json`.
+- [W3C Agentic Web Working Group (proposed)](https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg) records four of the five horizontal reviews of the draft charter as complete, with the TAG review open, and WebMCP's tools-ready signal.
+- [AAIF Observability and Traceability WG](https://www.olahungerford.com/content-provenance/#aaif-observability-traceability-wg) records PR 67 merging as a working document on 2026-11-25, still marked not adopted.
+- [Universal Commerce Protocol](https://www.olahungerford.com/content-provenance/#ucp) records nominations for APAC, EMEA and LATAM regional working groups, and drops the passed 2026-11-27 deadline from its status.
+- [Machine Payments Protocol](https://www.olahungerford.com/content-provenance/#mpp) gives the IETF 127 hand count on adopting the 402 draft, as [x402](https://www.olahungerford.com/content-provenance/#x402) already did.
+- Atlan's ai-registry is on the watch list.
+- [IPTC](https://www.olahungerford.com/content-provenance/#iptc) records the Atomic News Working Group, which IPTC members voted to establish on 2026-10-21 to create a standard for machine-readable news built from atoms that each carry their own source and attribution.
+- [SPUR Coalition](https://www.olahungerford.com/content-provenance/#spur-coalition) published a position paper on 2026-11-27 saying that AI systems retrieving publisher content must respect the publisher's machine-use controls whoever initiated the request, and its status and History say so.
+
 ## 2026-11-27
 
 - A weekly workflow reads the feeds on the watch list and opens a draft pull request when a new post supports a card update. Each one is checked by the maintainer before it merges, and its changelog lines are added then.
