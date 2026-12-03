@@ -1023,6 +1023,7 @@ window.CARDS = [
    "encypher",
    "eu-ai-act-gpai-code",
    "iptc",
+   "knight-georgetown-institute",
    "mcp-interceptors",
    "niso",
    "podcast-namespace",
@@ -2546,6 +2547,7 @@ window.CARDS = [
    "eu-ai-act-gpai-code",
    "ietf",
    "ietf-web-bot-auth",
+   "knight-georgetown-institute",
    "microsoft-grounding-preference",
    "mcp",
    "rsl",
@@ -2636,6 +2638,7 @@ window.CARDS = [
    "aims",
    "ietf",
    "ietf-aipref",
+   "knight-georgetown-institute",
    "oidf-aauth-wg",
    "w3c-agentic-web-wg",
    "wikimedia"
@@ -2867,11 +2870,11 @@ window.CARDS = [
   ],
   "feed": [],
   "part_of": "",
-  "status": "",
+  "status": "Launched a resource hub on the agentic information future on 2026-11-24, with a technical primer on automated web content access",
   "contribute": "",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-11-20",
+  "updated": "2026-12-02",
   "tags": [
    "type/organization",
    "layer/governance",
@@ -2881,15 +2884,30 @@ window.CARDS = [
   "sections": [
    {
     "title": "Topics",
-    "text": "- **Crawler and training controls**: Alissa Cooper's [commentary](https://kgi.georgetown.edu/research-and-commentary/what-the-new-ai-training-opt-out-really-means/) of 2026-11-06 places the shared training opt-out in the AIPREF standards process."
+    "text": "- **Crawler and training controls**: Alissa Cooper's [commentary](https://kgi.georgetown.edu/research-and-commentary/what-the-new-ai-training-opt-out-really-means/) of 2026-11-06 places the shared training opt-out in the AIPREF standards process.\n- **Map of technical responses to AI crawling**: [Automated Web Content Access: A Technical Primer](https://kgi.georgetown.edu/automated-web-content-access/), by Nick Jones, Elaine Ly, Mari Verulashvili, Alissa Cooper and Richard Barnes, describes deployed and proposed approaches in five areas: expression of preferences, rights or licensing terms; bot identity, authentication and authorization; payment mechanisms; mechanisms for agentic access; and attribution, telemetry and provenance. It focuses on what these approaches mean for news and knowledge publishers. Its pages cover [[ietf-aipref]] ([extending robots.txt](https://kgi.georgetown.edu/automated-web-content-access/expression-of-preferences-rights-or-licensing-terms/extending-and-evolving-robots-txt/)), [[rsl]] ([licensing expression schemes](https://kgi.georgetown.edu/automated-web-content-access/expression-of-preferences-rights-or-licensing-terms/licensing-expression-schemes/)), [[ietf-web-bot-auth]] ([Web Bot Auth](https://kgi.georgetown.edu/automated-web-content-access/bot-identity-authentication-and-authorization/web-bot-auth-explicit-bot-identification/)), [[x402]] ([payment protocols](https://kgi.georgetown.edu/automated-web-content-access/payment-mechanisms/payment-protocols/)), [[mcp]] ([MCP](https://kgi.georgetown.edu/automated-web-content-access/mechanisms-for-agentic-access/model-context-protocol-mcp/)) and [[c2pa]] ([provenance](https://kgi.georgetown.edu/automated-web-content-access/attribution-telemetry-and-provenance/provenance/))."
+   },
+   {
+    "title": "History",
+    "text": "- 2026-11-24: KGI [launched](https://kgi.georgetown.edu/news/inside-the-agentic-information-future-kgi-launches-new-resources-to-understand-whats-next-for-the-web/) a resource hub on the agentic information future, including the technical primer."
    }
   ],
   "links": [
-   "aipref-training-token"
+   "aipref-training-token",
+   "ietf-aipref",
+   "rsl",
+   "ietf-web-bot-auth",
+   "x402",
+   "mcp",
+   "c2pa"
   ],
   "compares": [],
   "backlinks": [],
-  "history": []
+  "history": [
+   {
+    "date": "2026-11-24",
+    "text": "KGI [launched](https://kgi.georgetown.edu/news/inside-the-agentic-information-future-kgi-launches-new-resources-to-understand-whats-next-for-the-web/) a resource hub on the agentic information future, including the technical primer."
+   }
+  ]
  },
  {
   "id": "mpp",
@@ -3307,6 +3325,7 @@ window.CARDS = [
    "dataspace-protocol",
    "mcp-enterprise-managed-authorization",
    "getftr",
+   "knight-georgetown-institute",
    "mcp-fsig",
    "mcp-interceptors",
    "mcp-registry",
@@ -3951,6 +3970,7 @@ window.CARDS = [
    "encypher",
    "eu-ai-act-gpai-code",
    "internet-licensing-collective",
+   "knight-georgetown-institute",
    "microsoft-publisher-content-marketplace",
    "openattribution",
    "w3c-odrl",
@@ -5131,6 +5151,7 @@ window.CARDS = [
   "backlinks": [
    "aaif-agentic-commerce-wg",
    "ap2",
+   "knight-georgetown-institute",
    "mpp",
    "podcast-namespace"
   ],
@@ -5198,4 +5219,4 @@ window.VOCAB = {
   "stage/boundary": "at the boundary"
  }
 };
-window.VERSION = "2026.12.2+67";
+window.VERSION = "2026.12.2+68";

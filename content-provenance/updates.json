@@ -2,7 +2,7 @@
  "title": "Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View: updates",
  "description": "Dated events from the History section of each card, newest first.",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "cards": "https://www.olahungerford.com/content-provenance/cards.json",
  "updates": [
   {
@@ -46,6 +46,13 @@
    "name": "Enterprise-Managed Authorization",
    "text": "AWS Sign-In added support for the extension for AWS MCP Server, with an Okta walkthrough ([AWS Security Blog](https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/)).",
    "url": "https://www.olahungerford.com/content-provenance/#mcp-enterprise-managed-authorization"
+  },
+  {
+   "date": "2026-11-24",
+   "card": "knight-georgetown-institute",
+   "name": "Knight-Georgetown Institute",
+   "text": "KGI [launched](https://kgi.georgetown.edu/news/inside-the-agentic-information-future-kgi-launches-new-resources-to-understand-whats-next-for-the-web/) a resource hub on the agentic information future, including the technical primer.",
+   "url": "https://www.olahungerford.com/content-provenance/#knight-georgetown-institute"
   },
   {
    "date": "2026-11-24",
