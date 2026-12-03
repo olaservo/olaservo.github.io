@@ -908,10 +908,10 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/ai-robots-txt/ai.robots.txt/issues)",
   "discussion": "[GitHub discussions](https://github.com/ai-robots-txt/ai.robots.txt/discussions)",
   "meetings": "",
-  "updated": "2026-11-21",
+  "updated": "2026-12-02",
   "tags": [
    "type/project",
-   "layer/access"
+   "layer/permissions"
   ],
   "summary": "Community list of AI crawlers with generated robots.txt, Apache .htaccess, nginx, Caddy, HAProxy and lighttpd blocks.",
   "sections": [
@@ -1116,10 +1116,10 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/creativecommons/cc-signals/issues)",
   "discussion": "[GitHub discussions](https://github.com/creativecommons/cc-signals/discussions), [CC community Zulip](https://creativecommons.org/community/)",
   "meetings": "",
-  "updated": "2026-11-21",
+  "updated": "2026-12-02",
   "tags": [
    "type/proposal",
-   "layer/access",
+   "layer/permissions",
    "layer/attribution"
   ],
   "summary": "Preference signals for AI reuse with terms attached: Credit, Credit + Direct Contribution, Credit + Ecosystem Contribution, Credit + Open. Layered on [[ietf-aipref]] vocabulary. That is the 2025 GitHub draft. CC's [page](https://creativecommons.org/ai-and-the-commons/cc-signals/) now describes a framework of legal tools and norms with two components, SourceConnection and ShareBack.",
@@ -1257,10 +1257,10 @@ window.CARDS = [
   "contribute": "",
   "discussion": "[ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/)",
   "meetings": "",
-  "updated": "2026-11-21",
+  "updated": "2026-12-02",
   "tags": [
    "type/proposal",
-   "layer/access"
+   "layer/permissions"
   ],
   "summary": "Three robots.txt categories, `search`, `ai-input` and `ai-train`, proposed as [[ietf-aipref]] vocabulary.",
   "sections": [
@@ -1480,11 +1480,11 @@ window.CARDS = [
   "contribute": "",
   "discussion": "[community Zulip](https://creativecommons.org/community/)",
   "meetings": "",
-  "updated": "2026-11-22",
+  "updated": "2026-12-02",
   "tags": [
    "type/organization",
    "layer/licensing",
-   "layer/access",
+   "layer/permissions",
    "layer/attribution"
   ],
   "summary": "Steward of the CC licenses and CC REL machine-readable license metadata. Proposes [[cc-signals]] and filed AIPREF drafts on exclusions and parameters ([[ietf-aipref]]). The exclusions draft expired on 2026-10-24.",
@@ -1533,12 +1533,12 @@ window.CARDS = [
   "contribute": "[spec repositories](https://github.com/orgs/decentralized-identity/repositories?q=cawg), [membership](https://cawg.io/membership/)",
   "discussion": "[cawg mailing list](https://lists.identity.foundation/g/cawg)",
   "meetings": "",
-  "updated": "2026-11-27",
+  "updated": "2026-12-02",
   "tags": [
    "type/working-group",
    "layer/provenance",
    "layer/identity",
-   "layer/access"
+   "layer/permissions"
   ],
   "summary": "Assertion specs that ride inside [[c2pa]] manifests: identity, training and data mining, consent, metadata, endorsement, certificate policy.",
   "sections": [
@@ -1707,11 +1707,11 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/eclipse-dataspace-protocol-base/DataspaceProtocol/issues)",
   "discussion": "[GitHub Discussions](https://github.com/eclipse-dataspace-protocol-base/DataspaceProtocol/discussions), [mailing list](https://accounts.eclipse.org/mailing-list/dataspace-protocol-base-dev)",
   "meetings": "",
-  "updated": "2026-11-21",
+  "updated": "2026-12-02",
   "tags": [
    "type/specification",
    "layer/licensing",
-   "layer/access",
+   "layer/permissions",
    "medium/data"
   ],
   "summary": "Eclipse Dataspace Working Group specification for sharing data between organizations under usage control. A provider publishes a catalog, the two sides negotiate an agreement, and then the data transfers. The International Data Spaces Association governed it up to version 2024-1.",
@@ -1962,12 +1962,12 @@ window.CARDS = [
   "contribute": "[ext-auth issues](https://github.com/modelcontextprotocol/ext-auth/issues), [Authorization IG charter](https://modelcontextprotocol.io/community/interest-groups/auth)",
   "discussion": "[Discord #auth-ig](https://discord.com/channels/1358869848138059966/1360835991749001368)",
   "meetings": "[community calendar: auth-ig](https://meet.modelcontextprotocol.io/tag/auth-ig)",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "tags": [
    "type/specification",
    "venue/mcp",
    "layer/identity",
-   "layer/access"
+   "layer/permissions"
   ],
   "summary": "An MCP authorization extension (`io.modelcontextprotocol/enterprise-managed-authorization`) that lets an organization's identity provider decide which MCP servers its users can reach. The user signs in once. The client exchanges that sign-in at the identity provider for an Identity Assertion JWT Authorization Grant (ID-JAG), and the MCP server's authorization server exchanges the grant for an access token.",
   "sections": [
@@ -2036,10 +2036,10 @@ window.CARDS = [
   "contribute": "",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-11-20",
+  "updated": "2026-12-02",
   "tags": [
    "type/regulation",
-   "layer/access",
+   "layer/permissions",
    "layer/governance",
    "layer/provenance"
   ],
@@ -2280,10 +2280,10 @@ window.CARDS = [
   "contribute": "",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-11-21",
+  "updated": "2026-12-02",
   "tags": [
    "type/project",
-   "layer/access",
+   "layer/permissions",
    "medium/text"
   ],
   "summary": "A service that asks the publisher whether a given user is entitled to a given article and returns a link to the right version. It is funded by participating publishers and free for discovery tools to integrate. Since January 2026 AI tools can call it over [[mcp]].",
@@ -2337,11 +2337,11 @@ window.CARDS = [
   "contribute": "",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-11-20",
+  "updated": "2026-12-02",
   "tags": [
    "type/project",
    "layer/attribution",
-   "layer/access",
+   "layer/permissions",
    "stage/after-delivery",
    "medium/text"
   ],
@@ -2461,10 +2461,10 @@ window.CARDS = [
   "contribute": "[how to participate](https://www.ietf.org/participate/)",
   "discussion": "[mailing lists](https://www.ietf.org/participate/lists/), [ietf mailing list](https://mailarchive.ietf.org/arch/browse/ietf/)",
   "meetings": "[upcoming meetings](https://datatracker.ietf.org/meeting/upcoming)",
-  "updated": "2026-11-21",
+  "updated": "2026-12-02",
   "tags": [
    "type/organization",
-   "layer/access",
+   "layer/permissions",
    "layer/identity"
   ],
   "summary": "Internet standards body. Hosts [[ietf-aipref]] and [[ietf-web-bot-auth]], and individual drafts such as [[mpp]].",
@@ -2507,10 +2507,10 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/ietf-wg-aipref/drafts/issues)",
   "discussion": "[ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/), [Zulip](https://zulip.ietf.org/#narrow/stream/aipref)",
   "meetings": "[meetings](https://datatracker.ietf.org/wg/aipref/meetings/)",
-  "updated": "2026-11-21",
+  "updated": "2026-12-02",
   "tags": [
    "type/working-group",
-   "layer/access",
+   "layer/permissions",
    "stage/after-delivery"
   ],
   "summary": "Vocabulary for AI usage preferences and how they attach to content (`Content-Usage` header and robots.txt directive).",
@@ -2592,11 +2592,11 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/webbotauth/draft-ietf-webbotauth-httpsig-protocol/issues)",
   "discussion": "[web-bot-auth mailing list](https://mailarchive.ietf.org/arch/browse/web-bot-auth/), [Zulip](https://zulip.ietf.org/#narrow/stream/webbotauth)",
   "meetings": "[meetings](https://datatracker.ietf.org/wg/webbotauth/meetings/)",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "tags": [
    "type/working-group",
    "layer/identity",
-   "layer/access"
+   "layer/permissions"
   ],
   "summary": "Signed bot traffic with RFC 9421 HTTP message signatures and a key directory at `/.well-known/http-message-signatures-directory`.",
   "sections": [
@@ -2738,11 +2738,11 @@ window.CARDS = [
   "contribute": "[membership](https://iptc.org/participate/membership/)",
   "discussion": "[public discussion forums](https://iptc.org/about-iptc/working-groups/), [RightsML forum](https://groups.io/g/iptc-rightsml)",
   "meetings": "",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "tags": [
    "type/organization",
    "layer/licensing",
-   "layer/access",
+   "layer/permissions",
    "layer/provenance",
    "stage/trust",
    "medium/image",
@@ -2805,10 +2805,10 @@ window.CARDS = [
   "contribute": "[KBART Standing Committee](https://www.niso.org/standards-committees/kbart)",
   "discussion": "[KBART Interest Group](https://groups.google.com/a/niso.org/g/kbart-interest/about)",
   "meetings": "",
-  "updated": "2026-11-21",
+  "updated": "2026-12-02",
   "tags": [
    "type/specification",
-   "layer/access",
+   "layer/permissions",
    "medium/text"
   ],
   "summary": "NISO recommended practice for sending title lists and coverage data from content providers to knowledge bases and libraries. KBART Automation (NISO RP-26-2019) adds library-specific holdings reports, exchanged by API.",
@@ -2878,7 +2878,7 @@ window.CARDS = [
   "tags": [
    "type/organization",
    "layer/governance",
-   "layer/access"
+   "layer/permissions"
   ],
   "summary": "Tech policy institute led by Alissa Cooper. Related: [[aipref-training-token]].",
   "sections": [
@@ -3219,10 +3219,10 @@ window.CARDS = [
   "contribute": "",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-11-20",
+  "updated": "2026-12-02",
   "tags": [
    "type/proposal",
-   "layer/access",
+   "layer/permissions",
    "stage/after-delivery"
   ],
   "summary": "Training via [[aipref-training-token]] or a page-level `ai-training:disallow`, plus a separate page-level grounding preference (`ai-grounding:disallow`, or `ai-grounding:disallowextended` to limit grounding to Microsoft-operated experiences) with no robots.txt form. Replaces `NoArchive` and `NoCache`.",
@@ -3274,12 +3274,13 @@ window.CARDS = [
   "contribute": "[contributing guide](https://modelcontextprotocol.io/community/contributing), [SEP guidelines](https://modelcontextprotocol.io/community/sep-guidelines)",
   "discussion": "[MCP community channels](https://modelcontextprotocol.io/community/communication), [MCP Contributor Discord](https://discord.gg/modelcontextprotocol)",
   "meetings": "[meeting calendar](https://meet.modelcontextprotocol.io/)",
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "tags": [
    "type/specification",
    "venue/mcp",
    "layer/provenance",
-   "layer/attribution"
+   "layer/attribution",
+   "topic/discovery"
   ],
   "summary": "The protocol between agents and the tools, resources, prompts and skills they read. MCP is the hop where content provenance can be carried or lost.",
   "sections": [
@@ -3425,11 +3426,11 @@ window.CARDS = [
   "contribute": "",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-11-22",
+  "updated": "2026-12-02",
   "tags": [
    "type/organization",
    "layer/governance",
-   "layer/access"
+   "layer/permissions"
   ],
   "summary": "European think tank on the digital commons.",
   "sections": [
@@ -3809,13 +3810,13 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/Podcastindex-org/podcast-namespace/issues)",
   "discussion": "[GitHub Discussions](https://github.com/Podcastindex-org/podcast-namespace/discussions), [podcastindex.social](https://podcastindex.social)",
   "meetings": "",
-  "updated": "2026-11-22",
+  "updated": "2026-12-02",
   "tags": [
    "type/specification",
    "layer/payments",
    "layer/licensing",
    "layer/attribution",
-   "layer/access",
+   "layer/permissions",
    "medium/audio"
   ],
   "summary": "RSS namespace for podcast feeds, written in the open as part of the Podcasting 2.0 project. Its tags let a feed carry funding links, payment recipients, a licence, credits and platform blocking. The [README](https://github.com/Podcastindex-org/podcast-namespace#readme) says \"We are not a 'standards body'\". A tag is adopted when there is consensus and at least one host and one app commit to it, or it is already in use.",
@@ -4007,10 +4008,10 @@ window.CARDS = [
   "contribute": "",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-11-21",
+  "updated": "2026-12-02",
   "tags": [
    "type/project",
-   "layer/access",
+   "layer/permissions",
    "layer/licensing",
    "medium/audio"
   ],
@@ -4288,10 +4289,10 @@ window.CARDS = [
   "contribute": "",
   "discussion": "[ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/)",
   "meetings": "",
-  "updated": "2026-11-21",
+  "updated": "2026-12-02",
   "tags": [
    "type/proposal",
-   "layer/access"
+   "layer/permissions"
   ],
   "summary": "A robots.txt group whose `User-Agent` is the cross-vendor token `__usage_ai-training`, using ordinary `Allow` and `Disallow` rules. No new syntax. \"AI Training\" takes its definition from the [[ietf-aipref]] vocab draft.",
   "sections": [
@@ -4490,10 +4491,10 @@ window.CARDS = [
   "contribute": "[GitHub](https://github.com/Spawning-Inc/datadiligence)",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-11-20",
+  "updated": "2026-12-02",
   "tags": [
    "type/organization",
-   "layer/access"
+   "layer/permissions"
   ],
   "summary": "Maker of datadiligence, a Python library that checks works against known opt-out methods inside a training pipeline.",
   "sections": [
@@ -4672,12 +4673,12 @@ window.CARDS = [
   "contribute": "",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-11-20",
+  "updated": "2026-12-02",
   "tags": [
    "type/project",
    "layer/provenance",
    "layer/attribution",
-   "layer/access",
+   "layer/permissions",
    "medium/text"
   ],
   "summary": "An initiative of scholarly publishers and standards bodies on how AI systems retrieve, attribute and report their use of scholarly content. It was announced at the STM conference in Frankfurt on 2026-10-06 and brings together STM, [[niso]], [[counter]] and Ithaka S+R. It funds three projects and has no site of its own (searched 2026-11-16).",
@@ -4809,11 +4810,11 @@ window.CARDS = [
   "contribute": "[how to participate](https://www.w3.org/get-involved/)",
   "discussion": "[public mailing lists](https://lists.w3.org/)",
   "meetings": "",
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "tags": [
    "type/organization",
    "layer/licensing",
-   "layer/access"
+   "layer/permissions"
   ],
   "summary": "Web standards body. Hosts [[w3c-odrl]], [[w3c-tdmrep]] and the proposed [[w3c-agentic-web-wg]], and the DID and Verifiable Credentials specs [[aims]] uses.",
   "sections": [
@@ -4853,10 +4854,11 @@ window.CARDS = [
   "contribute": "[WebMCP issues](https://github.com/webmachinelearning/webmcp/issues), [Web Machine Learning Community Group](https://www.w3.org/community/webmachinelearning/)",
   "discussion": "[charter review issue](https://github.com/w3c/strategy/issues/576)",
   "meetings": "",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "tags": [
    "type/working-group",
-   "layer/identity"
+   "layer/identity",
+   "topic/discovery"
   ],
   "summary": "Proposed W3C working group on how AI agents interact with the web. Its Agent Identity deliverable would tell a page that an agent is acting for a user, and where appropriate which agent and for whom, building on [[ietf-web-bot-auth]] and OAuth without duplicating them. Its first draft is WebMCP, a browser API (`document.modelContext`) that lets a page expose tools to agents, incubated in the Web Machine Learning Community Group. WebMCP is a W3C effort, separate from the [[mcp]] project. The draft charter names Heather Flanagan, Liad Yosef and Yoav Weiss as chairs.",
   "sections": [
@@ -4976,10 +4978,10 @@ window.CARDS = [
   "contribute": "[join the community group](https://www.w3.org/community/tdmrep/join), [GitHub issues](https://github.com/w3c-cg/tdm-reservation-protocol/issues)",
   "discussion": "[public-tdmrep mailing list](https://lists.w3.org/Archives/Public/public-tdmrep/)",
   "meetings": "",
-  "updated": "2026-11-21",
+  "updated": "2026-12-02",
   "tags": [
    "type/community-group",
-   "layer/access",
+   "layer/permissions",
    "layer/licensing"
   ],
   "summary": "The EU DSM Article 4 text and data mining opt-out: `tdm-reservation` and `tdm-policy` by HTTP header, HTML meta or `/.well-known/tdmrep.json`.",
@@ -5181,8 +5183,8 @@ window.CARDS = [
 ];
 window.VOCAB = {
  "layers": {
-  "provenance": "where content came from and what was done to it, carried as signed records",
-  "access": "whether a crawler or agent may read or use content, and how that preference is expressed",
+  "provenance": "where content came from and what was done to it, carried as metadata or signed records",
+  "permissions": "whether a crawler or agent may read or use content, as a preference the publisher states or an entitlement the agent must hold",
   "licensing": "the terms and prices for use, in a form machines can read",
   "attribution": "whether the source is credited where the content ends up, and how its contribution to an output is measured so it can be paid",
   "payments": "how a use gets paid for, from HTTP 402 to agent checkout",
@@ -5206,7 +5208,7 @@ window.VOCAB = {
  },
  "topics": {
   "skills": "agent skills and plugins, and how they are packaged, signed, listed and credited",
-  "discovery": "how an agent finds a server, an agent or a skill, through registries, catalogs and well-known files",
+  "discovery": "how an agent finds and reaches content, servers, other agents or skills, through registries, catalogs, well-known files such as llms.txt, and endpoints such as MCP servers, NLWeb and WebMCP",
   "lineage": "how a work or a dataset records what it was made from, such as a parent it was derived from, the parts it is composed of and the inputs to the process that produced it",
   "quality": "signals a buyer or agent uses to judge whether content, data, a skill or a service is worth using or paying more for, such as ratings, certifications and benchmarks"
  },
@@ -5219,4 +5221,4 @@ window.VOCAB = {
   "stage/boundary": "at the boundary"
  }
 };
-window.VERSION = "2026.12.2+68";
+window.VERSION = "2026.12.2+69";
