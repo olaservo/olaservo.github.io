@@ -1,6 +1,6 @@
 # Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View
 
-Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (access, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-01. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
+Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (access, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-02. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
 
 Explorer for people: https://www.olahungerford.com/content-provenance/. The same cards as JSON: https://www.olahungerford.com/content-provenance/cards.json. Dated events across all cards: https://www.olahungerford.com/content-provenance/updates.md. What changed in the guide and when: https://www.olahungerford.com/content-provenance/changelog.md. Links between cards point at the card's heading in this file; each card also has an Id line.
 
@@ -595,7 +595,7 @@ Standards body for content credentials: signed manifests (claims and assertions)
 
 - 2026-10: Spec 2.5 published.
 
-Linked from: [Agent Skills at-rest signing threads](#agent-skills-signing), [C2PA content credentials in MCP _meta](#mcp-c2pa-in-meta), [Content Authenticity Initiative](#content-authenticity-initiative), [Creator Assertions Working Group](#cawg), [Croissant](#croissant), [DDEX](#ddex), [Encypher](#encypher), [EU AI Act and GPAI Code of Practice](#eu-ai-act-gpai-code), [IPTC](#iptc), [MCP Interceptors WG and SEP-2624](#mcp-interceptors), [NISO](#niso), [Podcast Namespace](#podcast-namespace), [Skills Marketplace](#skills-marketplace), [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg)
+Linked from: [Agent Skills at-rest signing threads](#agent-skills-signing), [C2PA content credentials in MCP _meta](#mcp-c2pa-in-meta), [Content Authenticity Initiative](#content-authenticity-initiative), [Creator Assertions Working Group](#cawg), [Croissant](#croissant), [DDEX](#ddex), [Encypher](#encypher), [EU AI Act and GPAI Code of Practice](#eu-ai-act-gpai-code), [IPTC](#iptc), [Knight-Georgetown Institute](#knight-georgetown-institute), [MCP Interceptors WG and SEP-2624](#mcp-interceptors), [NISO](#niso), [Podcast Namespace](#podcast-namespace), [Skills Marketplace](#skills-marketplace), [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg)
 
 ### C2PA content credentials in MCP _meta
 
@@ -1418,7 +1418,7 @@ Vocabulary for AI usage preferences and how they attach to content (`Content-Usa
 - 2026-09-14: vocab-08 posted, without consensus.
 - 2026-08-19: attach-05 posted.
 
-Linked from: [ai.robots.txt](#ai-robots-txt), [CC Signals](#cc-signals), [Cloudflare Content Signals](#cloudflare-content-signals), [Creative Commons](#creative-commons), [Creator Assertions Working Group](#cawg), [EU AI Act and GPAI Code of Practice](#eu-ai-act-gpai-code), [IETF](#ietf), [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), [Microsoft training and grounding preferences](#microsoft-grounding-preference), [Model Context Protocol](#mcp), [Really Simple Licensing](#rsl), [Shared AI training robots.txt token](#aipref-training-token), [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg)
+Linked from: [ai.robots.txt](#ai-robots-txt), [CC Signals](#cc-signals), [Cloudflare Content Signals](#cloudflare-content-signals), [Creative Commons](#creative-commons), [Creator Assertions Working Group](#cawg), [EU AI Act and GPAI Code of Practice](#eu-ai-act-gpai-code), [IETF](#ietf), [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), [Knight-Georgetown Institute](#knight-georgetown-institute), [Microsoft training and grounding preferences](#microsoft-grounding-preference), [Model Context Protocol](#mcp), [Really Simple Licensing](#rsl), [Shared AI training robots.txt token](#aipref-training-token), [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg)
 
 ### IETF Web Bot Auth Working Group
 
@@ -1460,7 +1460,7 @@ Signed bot traffic with RFC 9421 HTTP message signatures and a key directory at 
 
 - 2026-11-17: At IETF 127 ([session](https://datatracker.ietf.org/meeting/127/session/webbotauth), 16:30 in San Francisco, 00:30 UTC on 2026-11-18) the WG re-confirmed that tracking or reputation for sub-agents, sessions or end users is out of scope under the charter, in discussion of the Signed Agent Metadata and PACE proposals. The authors will update the httpsig-protocol draft to replace the `tag` parameter, define a minimal set of signed components and add signature-failure response headers ([minutes](https://datatracker.ietf.org/meeting/127/materials/minutes-127-webbotauth-00)).
 
-Linked from: [AAIF Identity and Trust WG](#aaif-identity-trust-wg), [Agent Identity and Manifest Standard](#aims), [IETF](#ietf), [IETF AI Preferences Working Group](#ietf-aipref), [OpenID Foundation AAuth Working Group](#oidf-aauth-wg), [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg), [Wikimedia](#wikimedia)
+Linked from: [AAIF Identity and Trust WG](#aaif-identity-trust-wg), [Agent Identity and Manifest Standard](#aims), [IETF](#ietf), [IETF AI Preferences Working Group](#ietf-aipref), [Knight-Georgetown Institute](#knight-georgetown-institute), [OpenID Foundation AAuth Working Group](#oidf-aauth-wg), [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg), [Wikimedia](#wikimedia)
 
 ### Internet Licensing Collective
 
@@ -1578,10 +1578,11 @@ Linked from: [GetFTR](#getftr), [MCP Registry](#mcp-registry), [NISO](#niso)
 - Id: knight-georgetown-institute
 - Also known as: KGI
 - Type: organization
+- Status: Launched a resource hub on the agentic information future on 2026-11-24, with a technical primer on automated web content access
 - Website: https://kgi.georgetown.edu
 - News: https://kgi.georgetown.edu/news/
 - Tags: type/organization, layer/governance, layer/access
-- Updated: 2026-11-20
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#knight-georgetown-institute
 
 Tech policy institute led by Alissa Cooper. Related: [Shared AI training robots.txt token](#aipref-training-token).
@@ -1589,6 +1590,11 @@ Tech policy institute led by Alissa Cooper. Related: [Shared AI training robots.
 #### Topics
 
 - **Crawler and training controls**: Alissa Cooper's [commentary](https://kgi.georgetown.edu/research-and-commentary/what-the-new-ai-training-opt-out-really-means/) of 2026-11-06 places the shared training opt-out in the AIPREF standards process.
+- **Map of technical responses to AI crawling**: [Automated Web Content Access: A Technical Primer](https://kgi.georgetown.edu/automated-web-content-access/), by Nick Jones, Elaine Ly, Mari Verulashvili, Alissa Cooper and Richard Barnes, describes deployed and proposed approaches in five areas: expression of preferences, rights or licensing terms; bot identity, authentication and authorization; payment mechanisms; mechanisms for agentic access; and attribution, telemetry and provenance. It focuses on what these approaches mean for news and knowledge publishers. Its pages cover [IETF AI Preferences Working Group](#ietf-aipref) ([extending robots.txt](https://kgi.georgetown.edu/automated-web-content-access/expression-of-preferences-rights-or-licensing-terms/extending-and-evolving-robots-txt/)), [Really Simple Licensing](#rsl) ([licensing expression schemes](https://kgi.georgetown.edu/automated-web-content-access/expression-of-preferences-rights-or-licensing-terms/licensing-expression-schemes/)), [IETF Web Bot Auth Working Group](#ietf-web-bot-auth) ([Web Bot Auth](https://kgi.georgetown.edu/automated-web-content-access/bot-identity-authentication-and-authorization/web-bot-auth-explicit-bot-identification/)), [x402](#x402) ([payment protocols](https://kgi.georgetown.edu/automated-web-content-access/payment-mechanisms/payment-protocols/)), [Model Context Protocol](#mcp) ([MCP](https://kgi.georgetown.edu/automated-web-content-access/mechanisms-for-agentic-access/model-context-protocol-mcp/)) and [C2PA](#c2pa) ([provenance](https://kgi.georgetown.edu/automated-web-content-access/attribution-telemetry-and-provenance/provenance/)).
+
+#### History
+
+- 2026-11-24: KGI [launched](https://kgi.georgetown.edu/news/inside-the-agentic-information-future-kgi-launches-new-resources-to-understand-whats-next-for-the-web/) a resource hub on the agentic information future, including the technical primer.
 
 ### Machine Payments Protocol
 
@@ -1823,7 +1829,7 @@ The protocol between agents and the tools, resources, prompts and skills they re
 - Silverchair's [Research Bridge](https://www.silverchair.com/news/silverchair-launches-multi-publisher-mcp-pilot/) is a shared MCP channel for seven scholarly publishers, in a six-month pilot announced 2026-10-05.
 - [GetFTR](#getftr) runs an MCP service that tells an AI tool whether a user is entitled to an article (docs read 2026-11-16).
 
-Linked from: [Agentic AI Foundation](#aaif), [AI Catalog](#ai-catalog), [C2PA content credentials in MCP _meta](#mcp-c2pa-in-meta), [Dataspace Protocol](#dataspace-protocol), [Enterprise-Managed Authorization](#mcp-enterprise-managed-authorization), [GetFTR](#getftr), [MCP Financial Services Interest Group](#mcp-fsig), [MCP Interceptors WG and SEP-2624](#mcp-interceptors), [MCP Registry](#mcp-registry), [OpenID Foundation AAuth Working Group](#oidf-aauth-wg), [OpenTelemetry for MCP](#otel-mcp), [SEP-2127 Server Cards](#mcp-server-cards), [SEP-2640 Skills Extension](#mcp-skills-extension), [SEP-3094 Granular Citations](#mcp-sep-3094-citations), [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg)
+Linked from: [Agentic AI Foundation](#aaif), [AI Catalog](#ai-catalog), [C2PA content credentials in MCP _meta](#mcp-c2pa-in-meta), [Dataspace Protocol](#dataspace-protocol), [Enterprise-Managed Authorization](#mcp-enterprise-managed-authorization), [GetFTR](#getftr), [Knight-Georgetown Institute](#knight-georgetown-institute), [MCP Financial Services Interest Group](#mcp-fsig), [MCP Interceptors WG and SEP-2624](#mcp-interceptors), [MCP Registry](#mcp-registry), [OpenID Foundation AAuth Working Group](#oidf-aauth-wg), [OpenTelemetry for MCP](#otel-mcp), [SEP-2127 Server Cards](#mcp-server-cards), [SEP-2640 Skills Extension](#mcp-skills-extension), [SEP-3094 Granular Citations](#mcp-sep-3094-citations), [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg)
 
 ### NISO
 
@@ -2171,7 +2177,7 @@ XML vocabulary for usage and compensation terms (per-crawl, per-inference, subsc
 - 2026-06-12: Section 3.12 `<reporting>` [added](https://rslstandard.org/rsl/errata), for machine-readable reporting requirements on licensed activity.
 - 2025-12-10: RSL 1.0 published.
 
-Linked from: [Content Telemetry](#content-telemetry), [Encypher](#encypher), [EU AI Act and GPAI Code of Practice](#eu-ai-act-gpai-code), [Internet Licensing Collective](#internet-licensing-collective), [Microsoft Publisher Content Marketplace](#microsoft-publisher-content-marketplace), [OpenAttribution.org](#openattribution), [W3C ODRL](#w3c-odrl), [x402](#x402)
+Linked from: [Content Telemetry](#content-telemetry), [Encypher](#encypher), [EU AI Act and GPAI Code of Practice](#eu-ai-act-gpai-code), [Internet Licensing Collective](#internet-licensing-collective), [Knight-Georgetown Institute](#knight-georgetown-institute), [Microsoft Publisher Content Marketplace](#microsoft-publisher-content-marketplace), [OpenAttribution.org](#openattribution), [W3C ODRL](#w3c-odrl), [x402](#x402)
 
 ### Rights & AI
 
@@ -2803,4 +2809,4 @@ HTTP 402 payments in headers, with schemes `exact`, `upto`, `auth-capture` and `
 - 2026-10-01: The Linux Foundation appointed Michael Hursta as Executive Director of the x402 Foundation.
 - 2026-07-14: x402 Foundation (Linux Foundation) operational.
 
-Linked from: [AAIF Agentic Commerce WG](#aaif-agentic-commerce-wg), [Agent Payments Protocol](#ap2), [Machine Payments Protocol](#mpp), [Podcast Namespace](#podcast-namespace)
+Linked from: [AAIF Agentic Commerce WG](#aaif-agentic-commerce-wg), [Agent Payments Protocol](#ap2), [Knight-Georgetown Institute](#knight-georgetown-institute), [Machine Payments Protocol](#mpp), [Podcast Namespace](#podcast-namespace)
