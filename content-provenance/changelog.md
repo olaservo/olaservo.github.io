@@ -4,6 +4,9 @@ Changes to the cards and the explorer, newest first. Dates are when the change w
 
 ## 2026-12-02
 
+- The access layer is now called permissions: whether a crawler or agent may read or use content, as a preference the publisher states or an entitlement the agent must hold. Links and filters that use `layer/access` no longer match, and the MCP tools take `permissions` as the layer. "Access" is left for the channels agents use to reach content, as in KGI's primer.
+- The discovery topic now covers how an agent reaches content as well as how it finds it, including well-known files such as llms.txt and endpoints such as MCP servers, NLWeb and WebMCP, as described in [Knight-Georgetown Institute](https://www.olahungerford.com/content-provenance/#knight-georgetown-institute)'s primer pages on [site files for agents](https://kgi.georgetown.edu/automated-web-content-access/mechanisms-for-agentic-access/site-files-for-agents/), [NLWeb](https://kgi.georgetown.edu/automated-web-content-access/mechanisms-for-agentic-access/nlweb/) and [WebMCP](https://kgi.georgetown.edu/automated-web-content-access/mechanisms-for-agentic-access/webmcp/). [Model Context Protocol](https://www.olahungerford.com/content-provenance/#mcp) and [W3C Agentic Web Working Group (proposed)](https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg) carry the topic.
+- The provenance layer covers origin information carried as metadata as well as signed records, matching cards such as [IPTC](https://www.olahungerford.com/content-provenance/#iptc).
 - [Knight-Georgetown Institute](https://www.olahungerford.com/content-provenance/#knight-georgetown-institute) records its technical primer on automated web content access, announced 2026-11-24, and links six of the efforts it covers.
 - The Vectorheart credit under the footer also names the David Rumsey Map Collection's early maps of Silicon Valley and the web, which the layer lines come from.
 

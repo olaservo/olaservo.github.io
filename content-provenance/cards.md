@@ -1,13 +1,13 @@
 # Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View
 
-Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (access, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-02. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
+Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (permissions, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-02. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
 
 Explorer for people: https://www.olahungerford.com/content-provenance/. The same cards as JSON: https://www.olahungerford.com/content-provenance/cards.json. Dated events across all cards: https://www.olahungerford.com/content-provenance/updates.md. What changed in the guide and when: https://www.olahungerford.com/content-provenance/changelog.md. Links between cards point at the card's heading in this file; each card also has an Id line.
 
 ## Layers
 
-- provenance: where content came from and what was done to it, carried as signed records.
-- access: whether a crawler or agent may read or use content, and how that preference is expressed.
+- provenance: where content came from and what was done to it, carried as metadata or signed records.
+- permissions: whether a crawler or agent may read or use content, as a preference the publisher states or an entitlement the agent must hold.
 - licensing: the terms and prices for use, in a form machines can read.
 - attribution: whether the source is credited where the content ends up, and how its contribution to an output is measured so it can be paid.
 - payments: how a use gets paid for, from HTTP 402 to agent checkout.
@@ -40,7 +40,7 @@ The kind of content an effort is about, where its own material names one. A card
 Subjects that cards on different layers share.
 
 - skills: agent skills and plugins, and how they are packaged, signed, listed and credited.
-- discovery: how an agent finds a server, an agent or a skill, through registries, catalogs and well-known files.
+- discovery: how an agent finds and reaches content, servers, other agents or skills, through registries, catalogs, well-known files such as llms.txt, and endpoints such as MCP servers, NLWeb and WebMCP.
 - lineage: how a work or a dataset records what it was made from, such as a parent it was derived from, the parts it is composed of and the inputs to the process that produced it.
 - quality: signals a buyer or agent uses to judge whether content, data, a skill or a service is worth using or paying more for, such as ratings, certifications and benchmarks.
 
@@ -529,8 +529,8 @@ Linked from: [Skills Marketplace](#skills-marketplace)
 - Feed: https://github.com/ai-robots-txt/ai.robots.txt/releases.atom
 - Contribute: [GitHub issues](https://github.com/ai-robots-txt/ai.robots.txt/issues)
 - Discussion: [GitHub discussions](https://github.com/ai-robots-txt/ai.robots.txt/discussions)
-- Tags: type/project, layer/access
-- Updated: 2026-11-21
+- Tags: type/project, layer/permissions
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#ai-robots-txt
 
 Community list of AI crawlers with generated robots.txt, Apache .htaccess, nginx, Caddy, HAProxy and lighttpd blocks.
@@ -640,8 +640,8 @@ Linked from: [Agent Skills at-rest signing threads](#agent-skills-signing), [C2P
 - Part of: [Creative Commons](#creative-commons)
 - Contribute: [GitHub issues](https://github.com/creativecommons/cc-signals/issues)
 - Discussion: [GitHub discussions](https://github.com/creativecommons/cc-signals/discussions), [CC community Zulip](https://creativecommons.org/community/)
-- Tags: type/proposal, layer/access, layer/attribution
-- Updated: 2026-11-21
+- Tags: type/proposal, layer/permissions, layer/attribution
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#cc-signals
 
 Preference signals for AI reuse with terms attached: Credit, Credit + Direct Contribution, Credit + Ecosystem Contribution, Credit + Open. Layered on [IETF AI Preferences Working Group](#ietf-aipref) vocabulary. That is the 2025 GitHub draft. CC's [page](https://creativecommons.org/ai-and-the-commons/cc-signals/) now describes a framework of legal tools and norms with two components, SourceConnection and ShareBack.
@@ -705,8 +705,8 @@ Linked from: [GEMA](#gema), [SOCAN](#socan), [STIM](#stim)
 - Status: Individual AIPREF draft, shown as expired on Datatracker (read 2026-11-15); parsed by policycheck
 - Website: https://contentsignals.org
 - Discussion: [ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/)
-- Tags: type/proposal, layer/access
-- Updated: 2026-11-21
+- Tags: type/proposal, layer/permissions
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#cloudflare-content-signals
 
 Three robots.txt categories, `search`, `ai-input` and `ai-train`, proposed as [IETF AI Preferences Working Group](#ietf-aipref) vocabulary.
@@ -835,8 +835,8 @@ Linked from: [Content Telemetry](#content-telemetry), [Google Scholar Mediated R
 - News: https://creativecommons.org/blog/
 - Feed: https://creativecommons.org/feed/
 - Discussion: [community Zulip](https://creativecommons.org/community/)
-- Tags: type/organization, layer/licensing, layer/access, layer/attribution
-- Updated: 2026-11-22
+- Tags: type/organization, layer/licensing, layer/permissions, layer/attribution
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#creative-commons
 
 Steward of the CC licenses and CC REL machine-readable license metadata. Proposes [CC Signals](#cc-signals) and filed AIPREF drafts on exclusions and parameters ([IETF AI Preferences Working Group](#ietf-aipref)). The exclusions draft expired on 2026-10-24.
@@ -867,8 +867,8 @@ Linked from: [CC Signals](#cc-signals), [IETF AI Preferences Working Group](#iet
 - Part of: [Decentralized Identity Foundation](#dif)
 - Contribute: [spec repositories](https://github.com/orgs/decentralized-identity/repositories?q=cawg), [membership](https://cawg.io/membership/)
 - Discussion: [cawg mailing list](https://lists.identity.foundation/g/cawg)
-- Tags: type/working-group, layer/provenance, layer/identity, layer/access
-- Updated: 2026-11-27
+- Tags: type/working-group, layer/provenance, layer/identity, layer/permissions
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#cawg
 
 Assertion specs that ride inside [C2PA](#c2pa) manifests: identity, training and data mining, consent, metadata, endorsement, certificate policy.
@@ -959,8 +959,8 @@ Linked from: [Fairly Trained](#fairly-trained)
 - Feed: https://github.com/eclipse-dataspace-protocol-base/DataspaceProtocol/releases.atom
 - Contribute: [GitHub issues](https://github.com/eclipse-dataspace-protocol-base/DataspaceProtocol/issues)
 - Discussion: [GitHub Discussions](https://github.com/eclipse-dataspace-protocol-base/DataspaceProtocol/discussions), [mailing list](https://accounts.eclipse.org/mailing-list/dataspace-protocol-base-dev)
-- Tags: type/specification, layer/licensing, layer/access, medium/data
-- Updated: 2026-11-21
+- Tags: type/specification, layer/licensing, layer/permissions, medium/data
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#dataspace-protocol
 
 Eclipse Dataspace Working Group specification for sharing data between organizations under usage control. A provider publishes a catalog, the two sides negotiate an agreement, and then the data transfers. The International Data Spaces Association governed it up to version 2024-1.
@@ -1100,8 +1100,8 @@ Linked from: [C2PA](#c2pa)
 - Contribute: [ext-auth issues](https://github.com/modelcontextprotocol/ext-auth/issues), [Authorization IG charter](https://modelcontextprotocol.io/community/interest-groups/auth)
 - Discussion: [Discord #auth-ig](https://discord.com/channels/1358869848138059966/1360835991749001368)
 - Meetings: [community calendar: auth-ig](https://meet.modelcontextprotocol.io/tag/auth-ig)
-- Tags: type/specification, venue/mcp, layer/identity, layer/access
-- Updated: 2026-12-01
+- Tags: type/specification, venue/mcp, layer/identity, layer/permissions
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#mcp-enterprise-managed-authorization
 
 An MCP authorization extension (`io.modelcontextprotocol/enterprise-managed-authorization`) that lets an organization's identity provider decide which MCP servers its users can reach. The user signs in once. The client exchanges that sign-in at the identity provider for an Identity Assertion JWT Authorization Grant (ID-JAG), and the MCP server's authorization server exchanges the grant for an access token.
@@ -1142,8 +1142,8 @@ Linked from: [Model Context Protocol](#mcp)
 - Type: regulation
 - Status: Opt-out protocol consultation closed 2026-01-23; the Commission has not published its list of generally agreed protocols (searched 2026-11-20); Article 50 applies from 2026-08-02
 - Website: https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
-- Tags: type/regulation, layer/access, layer/governance, layer/provenance
-- Updated: 2026-11-20
+- Tags: type/regulation, layer/permissions, layer/governance, layer/provenance
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#eu-ai-act-gpai-code
 
 The copyright chapter of the GPAI Code of Practice has signatories follow robots.txt and identify and comply with other appropriate machine-readable protocols. Article 50 sets transparency duties for AI-generated content.
@@ -1266,8 +1266,8 @@ Linked from: [CISAC](#cisac), [SOCAN](#socan), [STIM](#stim), [W3C TDM Reservati
 - Website: https://www.getfulltextresearch.com
 - News: https://www.getfulltextresearch.com/blog
 - Feed: https://www.getfulltextresearch.com/feed
-- Tags: type/project, layer/access, medium/text
-- Updated: 2026-11-21
+- Tags: type/project, layer/permissions, medium/text
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#getftr
 
 A service that asks the publisher whether a given user is entitled to a given article and returns a link to the right version. It is funded by participating publishers and free for discovery tools to integrate. Since January 2026 AI tools can call it over [Model Context Protocol](#mcp).
@@ -1299,8 +1299,8 @@ Linked from: [Enterprise-Managed Authorization](#mcp-enterprise-managed-authoriz
 - Type: project
 - Status: Policies on Google's publisher page, with no public description of the MERU message format (read 2026-11-17); COUNTER mapped MERU to its AI metrics by 2026-09-18 and published the guidance on 2026-10-23
 - Website: https://scholar.google.com/intl/en/scholar/publishers.html
-- Tags: type/project, layer/attribution, layer/access, stage/after-delivery, medium/text
-- Updated: 2026-11-20
+- Tags: type/project, layer/attribution, layer/permissions, stage/after-delivery, medium/text
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#google-scholar-mediated-reading
 
 A Google Scholar program that publishers opt journals or collections into, with a usage protocol, MERU, for the publishers that take part. Google's publisher page gives it six sentences of policy. It does not say what a reader sees, how a publisher joins, or what a MERU message contains (read 2026-11-17). [COUNTER Metrics](#counter) calls it "an example of a third party AI system which delivers usage information to participating publishers".
@@ -1368,8 +1368,8 @@ Linked from: [Content Telemetry](#content-telemetry), [x402](#x402)
 - Contribute: [how to participate](https://www.ietf.org/participate/)
 - Discussion: [mailing lists](https://www.ietf.org/participate/lists/), [ietf mailing list](https://mailarchive.ietf.org/arch/browse/ietf/)
 - Meetings: [upcoming meetings](https://datatracker.ietf.org/meeting/upcoming)
-- Tags: type/organization, layer/access, layer/identity
-- Updated: 2026-11-21
+- Tags: type/organization, layer/permissions, layer/identity
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#ietf
 
 Internet standards body. Hosts [IETF AI Preferences Working Group](#ietf-aipref) and [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), and individual drafts such as [Machine Payments Protocol](#mpp).
@@ -1393,8 +1393,8 @@ Linked from: [IETF AI Preferences Working Group](#ietf-aipref), [IETF Web Bot Au
 - Contribute: [GitHub issues](https://github.com/ietf-wg-aipref/drafts/issues)
 - Discussion: [ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/), [Zulip](https://zulip.ietf.org/#narrow/stream/aipref)
 - Meetings: [meetings](https://datatracker.ietf.org/wg/aipref/meetings/)
-- Tags: type/working-group, layer/access, stage/after-delivery
-- Updated: 2026-11-21
+- Tags: type/working-group, layer/permissions, stage/after-delivery
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#ietf-aipref
 
 Vocabulary for AI usage preferences and how they attach to content (`Content-Usage` header and robots.txt directive).
@@ -1433,8 +1433,8 @@ Linked from: [ai.robots.txt](#ai-robots-txt), [CC Signals](#cc-signals), [Cloudf
 - Contribute: [GitHub issues](https://github.com/webbotauth/draft-ietf-webbotauth-httpsig-protocol/issues)
 - Discussion: [web-bot-auth mailing list](https://mailarchive.ietf.org/arch/browse/web-bot-auth/), [Zulip](https://zulip.ietf.org/#narrow/stream/webbotauth)
 - Meetings: [meetings](https://datatracker.ietf.org/wg/webbotauth/meetings/)
-- Tags: type/working-group, layer/identity, layer/access
-- Updated: 2026-12-01
+- Tags: type/working-group, layer/identity, layer/permissions
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#ietf-web-bot-auth
 
 Signed bot traffic with RFC 9421 HTTP message signatures and a key directory at `/.well-known/http-message-signatures-directory`.
@@ -1516,8 +1516,8 @@ Linked from: [CISAC](#cisac), [GEMA](#gema), [Really Simple Licensing](#rsl)
 - Feed: https://iptc.org/feed/
 - Contribute: [membership](https://iptc.org/participate/membership/)
 - Discussion: [public discussion forums](https://iptc.org/about-iptc/working-groups/), [RightsML forum](https://groups.io/g/iptc-rightsml)
-- Tags: type/organization, layer/licensing, layer/access, layer/provenance, stage/trust, medium/image, medium/video
-- Updated: 2026-12-01
+- Tags: type/organization, layer/licensing, layer/permissions, layer/provenance, stage/trust, medium/image, medium/video
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#iptc
 
 News-media standards body. RightsML is a profile of [W3C ODRL](#w3c-odrl). Its photo metadata standard has a Data Mining property. [Creator Assertions Working Group](#cawg)'s metadata assertion can bind IPTC metadata to a C2PA manifest. With Project Origin it runs the Origin Verified News Publishers List for [C2PA](#c2pa) signing.
@@ -1550,8 +1550,8 @@ Linked from: [C2PA](#c2pa), [Creator Assertions Working Group](#cawg), [Encypher
 - Part of: [NISO](#niso)
 - Contribute: [KBART Standing Committee](https://www.niso.org/standards-committees/kbart)
 - Discussion: [KBART Interest Group](https://groups.google.com/a/niso.org/g/kbart-interest/about)
-- Tags: type/specification, layer/access, medium/text
-- Updated: 2026-11-21
+- Tags: type/specification, layer/permissions, medium/text
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#kbart
 
 NISO recommended practice for sending title lists and coverage data from content providers to knowledge bases and libraries. KBART Automation (NISO RP-26-2019) adds library-specific holdings reports, exchanged by API.
@@ -1581,7 +1581,7 @@ Linked from: [GetFTR](#getftr), [MCP Registry](#mcp-registry), [NISO](#niso)
 - Status: Launched a resource hub on the agentic information future on 2026-11-24, with a technical primer on automated web content access
 - Website: https://kgi.georgetown.edu
 - News: https://kgi.georgetown.edu/news/
-- Tags: type/organization, layer/governance, layer/access
+- Tags: type/organization, layer/governance, layer/permissions
 - Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#knight-georgetown-institute
 
@@ -1768,8 +1768,8 @@ Linked from: [Really Simple Licensing](#rsl)
 - Website: https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/
 - News: https://blogs.bing.com/search/
 - Feed: https://blogs.bing.com/search/feed/
-- Tags: type/proposal, layer/access, stage/after-delivery
-- Updated: 2026-11-20
+- Tags: type/proposal, layer/permissions, stage/after-delivery
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#microsoft-grounding-preference
 
 Training via [Shared AI training robots.txt token](#aipref-training-token) or a page-level `ai-training:disallow`, plus a separate page-level grounding preference (`ai-grounding:disallow`, or `ai-grounding:disallowextended` to limit grounding to Microsoft-operated experiences) with no robots.txt form. Replaces `NoArchive` and `NoCache`.
@@ -1801,8 +1801,8 @@ Linked from: [IETF AI Preferences Working Group](#ietf-aipref)
 - Contribute: [contributing guide](https://modelcontextprotocol.io/community/contributing), [SEP guidelines](https://modelcontextprotocol.io/community/sep-guidelines)
 - Discussion: [MCP community channels](https://modelcontextprotocol.io/community/communication), [MCP Contributor Discord](https://discord.gg/modelcontextprotocol)
 - Meetings: [meeting calendar](https://meet.modelcontextprotocol.io/)
-- Tags: type/specification, venue/mcp, layer/provenance, layer/attribution
-- Updated: 2026-11-24
+- Tags: type/specification, venue/mcp, layer/provenance, layer/attribution, topic/discovery
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#mcp
 
 The protocol between agents and the tools, resources, prompts and skills they read. MCP is the hop where content provenance can be carried or lost.
@@ -1873,8 +1873,8 @@ Linked from: [KBART](#kbart), [TRACE](#trace)
 - Website: https://openfuture.eu
 - News: https://openfuture.eu/blog/
 - Feed: https://openfuture.eu/feed/
-- Tags: type/organization, layer/governance, layer/access
-- Updated: 2026-11-22
+- Tags: type/organization, layer/governance, layer/permissions
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#open-future
 
 European think tank on the digital commons.
@@ -2084,8 +2084,8 @@ Linked from: [AAIF Observability and Traceability WG](#aaif-observability-tracea
 - Website: https://github.com/Podcastindex-org/podcast-namespace
 - Contribute: [GitHub issues](https://github.com/Podcastindex-org/podcast-namespace/issues)
 - Discussion: [GitHub Discussions](https://github.com/Podcastindex-org/podcast-namespace/discussions), [podcastindex.social](https://podcastindex.social)
-- Tags: type/specification, layer/payments, layer/licensing, layer/attribution, layer/access, medium/audio
-- Updated: 2026-11-22
+- Tags: type/specification, layer/payments, layer/licensing, layer/attribution, layer/permissions, medium/audio
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#podcast-namespace
 
 RSS namespace for podcast feeds, written in the open as part of the Podcasting 2.0 project. Its tags let a feed carry funding links, payment recipients, a licence, credits and platform blocking. The [README](https://github.com/Podcastindex-org/podcast-namespace#readme) says "We are not a 'standards body'". A tag is adopted when there is consensus and at least one host and one app commit to it, or it is already in use.
@@ -2186,8 +2186,8 @@ Linked from: [Content Telemetry](#content-telemetry), [Encypher](#encypher), [EU
 - Type: project
 - Status: Lists 16 reserving rightsholders, with its company file at version 31 (read 2026-11-16)
 - Website: https://www.rightsandai.com
-- Tags: type/project, layer/access, layer/licensing, medium/audio
-- Updated: 2026-11-21
+- Tags: type/project, layer/permissions, layer/licensing, medium/audio
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#rights-and-ai
 
 Public declaration in which music publishers and collecting societies reserve their rights against AI training without a license, with a downloadable file of the companies behind it. The International Confederation of Music Publishers (ICMP) announced it in a [release](https://icmpmusic.com/wp-content/uploads/2024/04/PRESS-RELEASE-International-music-sector-and-AI-www.RightsAndAI.com-03-04-2024.pdf) for 2024-04-04.
@@ -2345,8 +2345,8 @@ Linked from: [C2PA content credentials in MCP _meta](#mcp-c2pa-in-meta), [CC Sig
 - Website: https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/
 - Part of: [IETF AI Preferences Working Group](#ietf-aipref)
 - Discussion: [ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/)
-- Tags: type/proposal, layer/access
-- Updated: 2026-11-21
+- Tags: type/proposal, layer/permissions
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#aipref-training-token
 
 A robots.txt group whose `User-Agent` is the cross-vendor token `__usage_ai-training`, using ordinary `Allow` and `Disallow` rules. No new syntax. "AI Training" takes its definition from the [IETF AI Preferences Working Group](#ietf-aipref) vocab draft.
@@ -2458,8 +2458,8 @@ Linked from: [CISAC](#cisac), [STIM](#stim)
 - Status: datadiligence dormant since 2024-10; spawning.ai shows a maintenance page (read 2026-11-20)
 - Website: https://spawning.ai
 - Contribute: [GitHub](https://github.com/Spawning-Inc/datadiligence)
-- Tags: type/organization, layer/access
-- Updated: 2026-11-20
+- Tags: type/organization, layer/permissions
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#spawning
 
 Maker of datadiligence, a Python library that checks works against known opt-out methods inside a training pipeline.
@@ -2553,8 +2553,8 @@ Linked from: [CISAC](#cisac)
 - Type: project
 - Status: Launched 2026-10-06 with funding for three projects
 - Website: https://www.countermetrics.org/trace-project/
-- Tags: type/project, layer/provenance, layer/attribution, layer/access, medium/text
-- Updated: 2026-11-20
+- Tags: type/project, layer/provenance, layer/attribution, layer/permissions, medium/text
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#trace
 
 An initiative of scholarly publishers and standards bodies on how AI systems retrieve, attribute and report their use of scholarly content. It was announced at the STM conference in Frankfurt on 2026-10-06 and brings together STM, [NISO](#niso), [COUNTER Metrics](#counter) and Ithaka S+R. It funds three projects and has no site of its own (searched 2026-11-16).
@@ -2618,8 +2618,8 @@ Linked from: [AAIF Agentic Commerce WG](#aaif-agentic-commerce-wg), [OpenAttribu
 - Feed: https://www.w3.org/news/feed/, https://www.w3.org/blog/feed/
 - Contribute: [how to participate](https://www.w3.org/get-involved/)
 - Discussion: [public mailing lists](https://lists.w3.org/)
-- Tags: type/organization, layer/licensing, layer/access
-- Updated: 2026-11-24
+- Tags: type/organization, layer/licensing, layer/permissions
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#w3c
 
 Web standards body. Hosts [W3C ODRL](#w3c-odrl), [W3C TDM Reservation Protocol Community Group](#w3c-tdmrep) and the proposed [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg), and the DID and Verifiable Credentials specs [Agent Identity and Manifest Standard](#aims) uses.
@@ -2640,8 +2640,8 @@ Linked from: [OpenID Foundation AAuth Working Group](#oidf-aauth-wg), [W3C Agent
 - Part of: [W3C](#w3c)
 - Contribute: [WebMCP issues](https://github.com/webmachinelearning/webmcp/issues), [Web Machine Learning Community Group](https://www.w3.org/community/webmachinelearning/)
 - Discussion: [charter review issue](https://github.com/w3c/strategy/issues/576)
-- Tags: type/working-group, layer/identity
-- Updated: 2026-12-01
+- Tags: type/working-group, layer/identity, topic/discovery
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg
 
 Proposed W3C working group on how AI agents interact with the web. Its Agent Identity deliverable would tell a page that an agent is acting for a user, and where appropriate which agent and for whom, building on [IETF Web Bot Auth Working Group](#ietf-web-bot-auth) and OAuth without duplicating them. Its first draft is WebMCP, a browser API (`document.modelContext`) that lets a page expose tools to agents, incubated in the Web Machine Learning Community Group. WebMCP is a W3C effort, separate from the [Model Context Protocol](#mcp) project. The draft charter names Heather Flanagan, Liad Yosef and Yoav Weiss as chairs.
@@ -2706,8 +2706,8 @@ Linked from: [Dataspace Protocol](#dataspace-protocol), [Encypher](#encypher), [
 - Part of: [W3C](#w3c)
 - Contribute: [join the community group](https://www.w3.org/community/tdmrep/join), [GitHub issues](https://github.com/w3c-cg/tdm-reservation-protocol/issues)
 - Discussion: [public-tdmrep mailing list](https://lists.w3.org/Archives/Public/public-tdmrep/)
-- Tags: type/community-group, layer/access, layer/licensing
-- Updated: 2026-11-21
+- Tags: type/community-group, layer/permissions, layer/licensing
+- Updated: 2026-12-02
 - Explorer: https://www.olahungerford.com/content-provenance/#w3c-tdmrep
 
 The EU DSM Article 4 text and data mining opt-out: `tdm-reservation` and `tdm-policy` by HTTP header, HTML meta or `/.well-known/tdmrep.json`.
