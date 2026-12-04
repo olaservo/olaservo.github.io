@@ -3,7 +3,7 @@ window.CARDS = [
   "id": "aaif-agentic-commerce-wg",
   "name": "AAIF Agentic Commerce WG",
   "aliases": [],
-  "type": "working-group",
+  "type": "group",
   "website": "https://github.com/aaif/wg-agentic-commerce",
   "news": [],
   "feed": [],
@@ -12,9 +12,9 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/aaif/wg-agentic-commerce/issues)",
   "discussion": "[Discord channel](https://discord.com/channels/1461090924791595243/1463637051546140918), [mailing list](https://lists.aaif.io/g/wg-agentic-commerce)",
   "meetings": "[meeting schedule](https://github.com/aaif/wg-agentic-commerce#meetings), [working group calendar](https://aaif.io/working-groups/calendar)",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "tags": [
-   "type/working-group",
+   "type/group",
    "layer/payments"
   ],
   "summary": "Discovery and negotiation, checkout, delegated authority, agentic payments, fraud signals, post-purchase.",
@@ -57,7 +57,7 @@ window.CARDS = [
    "\"Governance",
    "Risk & Regulatory Alignment\""
   ],
-  "type": "working-group",
+  "type": "group",
   "website": "https://github.com/aaif/wg-governance-risk-and-regulatory",
   "news": [],
   "feed": [],
@@ -66,9 +66,9 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/aaif/wg-governance-risk-and-regulatory/issues)",
   "discussion": "[Discord channel](https://discord.com/channels/1461090924791595243/1464021069840122006), [mailing list](https://lists.aaif.io/g/wg-governance-risk-regulatory)",
   "meetings": "[meeting schedule](https://github.com/aaif/wg-governance-risk-and-regulatory#meetings), [working group calendar](https://aaif.io/working-groups/calendar)",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "tags": [
-   "type/working-group",
+   "type/group",
    "layer/governance"
   ],
   "summary": "Working group bridging AI policy and the foundation's technical projects.",
@@ -92,7 +92,7 @@ window.CARDS = [
   "id": "aaif-identity-trust-wg",
   "name": "AAIF Identity and Trust WG",
   "aliases": [],
-  "type": "working-group",
+  "type": "group",
   "website": "https://github.com/aaif/wg-identity-and-trust",
   "news": [],
   "feed": [],
@@ -101,9 +101,9 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/aaif/wg-identity-and-trust/issues)",
   "discussion": "[Discord channel](https://discord.com/channels/1461090924791595243/1463637083737296979), [mailing list](https://lists.aaif.io/g/wg-identity-trust)",
   "meetings": "[meeting schedule](https://github.com/aaif/wg-identity-and-trust#meetings), [working group calendar](https://aaif.io/working-groups/calendar)",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "tags": [
-   "type/working-group",
+   "type/group",
    "layer/identity",
    "stage/trust"
   ],
@@ -148,7 +148,7 @@ window.CARDS = [
   "id": "aaif-observability-traceability-wg",
   "name": "AAIF Observability and Traceability WG",
   "aliases": [],
-  "type": "working-group",
+  "type": "group",
   "website": "https://github.com/aaif/wg-observability-and-traceability",
   "news": [],
   "feed": [],
@@ -157,9 +157,9 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/aaif/wg-observability-and-traceability/issues)",
   "discussion": "[Discord channel](https://discord.com/channels/1461090924791595243/1464020789350240266), [mailing list](https://lists.aaif.io/g/wg-observability-traceability)",
   "meetings": "[meeting schedule](https://github.com/aaif/wg-observability-and-traceability#meetings), [working group calendar](https://aaif.io/working-groups/calendar)",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "tags": [
-   "type/working-group",
+   "type/group",
    "layer/provenance",
    "layer/attribution"
   ],
@@ -221,7 +221,7 @@ window.CARDS = [
   "id": "aaif-security-privacy-wg",
   "name": "AAIF Security and Privacy WG",
   "aliases": [],
-  "type": "working-group",
+  "type": "group",
   "website": "https://github.com/aaif/wg-security-and-privacy",
   "news": [],
   "feed": [],
@@ -230,9 +230,9 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/aaif/wg-security-and-privacy/issues)",
   "discussion": "[Discord channel](https://discord.com/channels/1461090924791595243/1463637113831686154), [mailing list](https://lists.aaif.io/g/wg-security-privacy)",
   "meetings": "[meeting schedule](https://github.com/aaif/wg-security-and-privacy#meetings), [working group calendar](https://aaif.io/working-groups/calendar)",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "tags": [
-   "type/working-group",
+   "type/group",
    "layer/governance",
    "stage/trust",
    "topic/skills"
@@ -504,7 +504,7 @@ window.CARDS = [
    "#643",
    "#651"
   ],
-  "type": "proposal",
+  "type": "specification",
   "website": "https://github.com/agentskills/agentskills/discussions/393",
   "news": [],
   "feed": [],
@@ -513,9 +513,9 @@ window.CARDS = [
   "contribute": "",
   "discussion": "[GitHub discussions](https://github.com/agentskills/agentskills/discussions)",
   "meetings": "",
-  "updated": "2026-11-22",
+  "updated": "2026-12-04",
   "tags": [
-   "type/proposal",
+   "type/specification",
    "layer/provenance",
    "stage/at-rest",
    "topic/skills",
@@ -1044,7 +1044,7 @@ window.CARDS = [
    "#3225",
    "org.c2pa/credential"
   ],
-  "type": "proposal",
+  "type": "specification",
   "website": "https://github.com/modelcontextprotocol/modelcontextprotocol/discussions/3225",
   "news": [],
   "feed": [],
@@ -1053,9 +1053,9 @@ window.CARDS = [
   "contribute": "",
   "discussion": "[MCP community channels](https://modelcontextprotocol.io/community/communication)",
   "meetings": "",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "tags": [
-   "type/proposal",
+   "type/specification",
    "layer/provenance",
    "stage/in-transit",
    "venue/mcp"
@@ -1107,7 +1107,7 @@ window.CARDS = [
   "id": "cc-signals",
   "name": "CC Signals",
   "aliases": [],
-  "type": "proposal",
+  "type": "specification",
   "website": "https://github.com/creativecommons/cc-signals",
   "news": [],
   "feed": [],
@@ -1116,9 +1116,9 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/creativecommons/cc-signals/issues)",
   "discussion": "[GitHub discussions](https://github.com/creativecommons/cc-signals/discussions), [CC community Zulip](https://creativecommons.org/community/)",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "tags": [
-   "type/proposal",
+   "type/specification",
    "layer/permissions",
    "layer/attribution"
   ],
@@ -1248,7 +1248,7 @@ window.CARDS = [
   "aliases": [
    "draft-romm-aipref-contentsignals"
   ],
-  "type": "proposal",
+  "type": "specification",
   "website": "https://contentsignals.org",
   "news": [],
   "feed": [],
@@ -1257,9 +1257,9 @@ window.CARDS = [
   "contribute": "",
   "discussion": "[ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/)",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "tags": [
-   "type/proposal",
+   "type/specification",
    "layer/permissions"
   ],
   "summary": "Three robots.txt categories, `search`, `ai-input` and `ai-train`, proposed as [[ietf-aipref]] vocabulary.",
@@ -1524,7 +1524,7 @@ window.CARDS = [
   "aliases": [
    "CAWG"
   ],
-  "type": "working-group",
+  "type": "group",
   "website": "https://cawg.io",
   "news": [],
   "feed": [],
@@ -1533,9 +1533,9 @@ window.CARDS = [
   "contribute": "[spec repositories](https://github.com/orgs/decentralized-identity/repositories?q=cawg), [membership](https://cawg.io/membership/)",
   "discussion": "[cawg mailing list](https://lists.identity.foundation/g/cawg)",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "tags": [
-   "type/working-group",
+   "type/group",
    "layer/provenance",
    "layer/identity",
    "layer/permissions"
@@ -2494,7 +2494,7 @@ window.CARDS = [
   "aliases": [
    "AIPREF"
   ],
-  "type": "working-group",
+  "type": "group",
   "website": "https://datatracker.ietf.org/wg/aipref/about/",
   "news": [
    "https://datatracker.ietf.org/wg/aipref/history/"
@@ -2507,9 +2507,9 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/ietf-wg-aipref/drafts/issues)",
   "discussion": "[ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/), [Zulip](https://zulip.ietf.org/#narrow/stream/aipref)",
   "meetings": "[meetings](https://datatracker.ietf.org/wg/aipref/meetings/)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "tags": [
-   "type/working-group",
+   "type/group",
    "layer/permissions",
    "stage/after-delivery"
   ],
@@ -2579,7 +2579,7 @@ window.CARDS = [
   "aliases": [
    "webbotauth"
   ],
-  "type": "working-group",
+  "type": "group",
   "website": "https://datatracker.ietf.org/wg/webbotauth/about/",
   "news": [
    "https://datatracker.ietf.org/wg/webbotauth/history/"
@@ -2592,9 +2592,9 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/webbotauth/draft-ietf-webbotauth-httpsig-protocol/issues)",
   "discussion": "[web-bot-auth mailing list](https://mailarchive.ietf.org/arch/browse/web-bot-auth/), [Zulip](https://zulip.ietf.org/#narrow/stream/webbotauth)",
   "meetings": "[meetings](https://datatracker.ietf.org/wg/webbotauth/meetings/)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "tags": [
-   "type/working-group",
+   "type/group",
    "layer/identity",
    "layer/permissions"
   ],
@@ -2963,7 +2963,7 @@ window.CARDS = [
   "aliases": [
    "FSIG"
   ],
-  "type": "interest-group",
+  "type": "group",
   "website": "",
   "news": [],
   "feed": [],
@@ -2972,9 +2972,9 @@ window.CARDS = [
   "contribute": "[FSIG charter](https://modelcontextprotocol.io/community/interest-groups/financial-services), [FSIG issues](https://github.com/modelcontextprotocol/financial-services-interest-group/issues)",
   "discussion": "[Discord #financial-services-ig](https://discord.gg/modelcontextprotocol)",
   "meetings": "[community calendar: finance](https://meet.modelcontextprotocol.io/tag/finance)",
-  "updated": "2026-11-22",
+  "updated": "2026-12-04",
   "tags": [
-   "type/interest-group",
+   "type/group",
    "venue/mcp",
    "layer/provenance",
    "layer/attribution",
@@ -3025,7 +3025,7 @@ window.CARDS = [
    "SEP-2624",
    "experimental-ext-interceptors"
   ],
-  "type": "working-group",
+  "type": "group",
   "website": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2624",
   "news": [],
   "feed": [],
@@ -3034,9 +3034,9 @@ window.CARDS = [
   "contribute": "[SEP-2624 PR](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2624), [experimental-ext-interceptors](https://github.com/modelcontextprotocol/experimental-ext-interceptors)",
   "discussion": "[MCP community channels](https://modelcontextprotocol.io/community/communication)",
   "meetings": "[community calendar: interceptors-wg](https://meet.modelcontextprotocol.io/tag/interceptors-wg)",
-  "updated": "2026-11-24",
+  "updated": "2026-12-04",
   "tags": [
-   "type/working-group",
+   "type/group",
    "venue/mcp",
    "layer/provenance",
    "layer/attribution",
@@ -3206,7 +3206,7 @@ window.CARDS = [
   "aliases": [
    "ai-grounding:disallow"
   ],
-  "type": "proposal",
+  "type": "specification",
   "website": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
   "news": [
    "https://blogs.bing.com/search/"
@@ -3219,9 +3219,9 @@ window.CARDS = [
   "contribute": "",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "tags": [
-   "type/proposal",
+   "type/specification",
    "layer/permissions",
    "stage/after-delivery"
   ],
@@ -3596,7 +3596,7 @@ window.CARDS = [
    "AAuth",
    "Agent Auth"
   ],
-  "type": "working-group",
+  "type": "group",
   "website": "https://openid.net/wg/aauth/",
   "news": [],
   "feed": [],
@@ -3605,9 +3605,9 @@ window.CARDS = [
   "contribute": "[GitHub](https://github.com/openid/aauth)",
   "discussion": "[mailing list](https://lists.openid.net/mailman/listinfo/openid-specs-aauth)",
   "meetings": "[meeting agendas](https://github.com/openid/aauth/tree/main/meetings)",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "tags": [
-   "type/working-group",
+   "type/group",
    "layer/identity"
   ],
   "summary": "OpenID Foundation working group writing a protocol for agents that act for people across organizations. Its scope covers identifying an agent and the provider that issued its identity, with proof of possession on every request and no pre-registration or shared secrets, and asserting to a resource who the agent acts for. The charter names [[ietf-web-bot-auth]], [[w3c]] and the [[mcp]] and A2A projects among the groups it will coordinate with ([charter](https://openid.net/wg/aauth/charter/)).",
@@ -4204,7 +4204,7 @@ window.CARDS = [
    "SEP-3094",
    "#3094"
   ],
-  "type": "proposal",
+  "type": "specification",
   "website": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3094",
   "news": [],
   "feed": [],
@@ -4213,9 +4213,9 @@ window.CARDS = [
   "contribute": "[Core Primitives WG repository](https://github.com/modelcontextprotocol/core-primitives-wg)",
   "discussion": "[Discord #core-primitives-wg](https://discord.gg/modelcontextprotocol)",
   "meetings": "[community calendar: core-primitives-wg](https://meet.modelcontextprotocol.io/tag/core-primitives-wg)",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "tags": [
-   "type/proposal",
+   "type/specification",
    "venue/mcp",
    "layer/attribution",
    "stage/in-transit",
@@ -4280,7 +4280,7 @@ window.CARDS = [
    "draft-kelley-aipref-training-preference-signal",
    "__usage_ai-training"
   ],
-  "type": "proposal",
+  "type": "specification",
   "website": "https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/",
   "news": [],
   "feed": [],
@@ -4289,9 +4289,9 @@ window.CARDS = [
   "contribute": "",
   "discussion": "[ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/)",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "tags": [
-   "type/proposal",
+   "type/specification",
    "layer/permissions"
   ],
   "summary": "A robots.txt group whose `User-Agent` is the cross-vendor token `__usage_ai-training`, using ordinary `Allow` and `Disallow` rules. No new syntax. \"AI Training\" takes its definition from the [[ietf-aipref]] vocab draft.",
@@ -4845,7 +4845,7 @@ window.CARDS = [
    "Agentic Web WG",
    "WebMCP"
   ],
-  "type": "working-group",
+  "type": "group",
   "website": "https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html",
   "news": [],
   "feed": [],
@@ -4854,9 +4854,9 @@ window.CARDS = [
   "contribute": "[WebMCP issues](https://github.com/webmachinelearning/webmcp/issues), [Web Machine Learning Community Group](https://www.w3.org/community/webmachinelearning/)",
   "discussion": "[charter review issue](https://github.com/w3c/strategy/issues/576)",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "tags": [
-   "type/working-group",
+   "type/group",
    "layer/identity",
    "topic/discovery"
   ],
@@ -4921,7 +4921,7 @@ window.CARDS = [
   "aliases": [
    "Open Digital Rights Language"
   ],
-  "type": "community-group",
+  "type": "specification",
   "website": "https://www.w3.org/community/odrl/",
   "news": [],
   "feed": [
@@ -4932,9 +4932,9 @@ window.CARDS = [
   "contribute": "[join the community group](https://www.w3.org/community/odrl/join), [GitHub issues](https://github.com/w3c/odrl/issues)",
   "discussion": "[public-odrl mailing list](https://lists.w3.org/Archives/Public/public-odrl/)",
   "meetings": "",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "tags": [
-   "type/community-group",
+   "type/specification",
    "layer/licensing"
   ],
   "summary": "Policy language for permissions, prohibitions and duties on content.",
@@ -4967,7 +4967,7 @@ window.CARDS = [
   "aliases": [
    "TDMRep"
   ],
-  "type": "community-group",
+  "type": "group",
   "website": "https://www.w3.org/community/tdmrep/",
   "news": [],
   "feed": [
@@ -4978,9 +4978,9 @@ window.CARDS = [
   "contribute": "[join the community group](https://www.w3.org/community/tdmrep/join), [GitHub issues](https://github.com/w3c-cg/tdm-reservation-protocol/issues)",
   "discussion": "[public-tdmrep mailing list](https://lists.w3.org/Archives/Public/public-tdmrep/)",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "tags": [
-   "type/community-group",
+   "type/group",
    "layer/permissions",
    "layer/licensing"
   ],
@@ -5191,6 +5191,13 @@ window.VOCAB = {
   "identity": "who the agent, crawler or signer is",
   "governance": "the foundations, policy bodies and regulation around the rest"
  },
+ "types": {
+  "organization": "a company, foundation, standards body or institute that runs or backs other efforts",
+  "group": "a group you can join, such as a working, community or interest group, that writes or steers a spec, registry or policy",
+  "specification": "a spec, draft or proposal for one, which you can implement or comment on. How far along it is goes in the status",
+  "project": "a tool, dataset, registry or programme you can use or take part in",
+  "regulation": "a law, ruling or official code of practice you may have to follow"
+ },
  "stages": {
   "at-rest": "content or a skill is signed where it is stored",
   "in-transit": "the credential travels with the content across a tool call",
@@ -5221,4 +5228,4 @@ window.VOCAB = {
   "stage/boundary": "at the boundary"
  }
 };
-window.VERSION = "2026.12.2+69";
+window.VERSION = "2026.12.4+70";
