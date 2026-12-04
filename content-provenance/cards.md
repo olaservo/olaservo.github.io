@@ -1,6 +1,6 @@
 # Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View
 
-Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (permissions, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-02. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
+Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (permissions, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-04. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
 
 Explorer for people: https://www.olahungerford.com/content-provenance/. The same cards as JSON: https://www.olahungerford.com/content-provenance/cards.json. Dated events across all cards: https://www.olahungerford.com/content-provenance/updates.md. What changed in the guide and when: https://www.olahungerford.com/content-provenance/changelog.md. Links between cards point at the card's heading in this file; each card also has an Id line.
 
@@ -13,6 +13,16 @@ Explorer for people: https://www.olahungerford.com/content-provenance/. The same
 - payments: how a use gets paid for, from HTTP 402 to agent checkout.
 - identity: who the agent, crawler or signer is.
 - governance: the foundations, policy bodies and regulation around the rest.
+
+## Types
+
+What kind of effort a card describes.
+
+- organization: a company, foundation, standards body or institute that runs or backs other efforts.
+- group: a group you can join, such as a working, community or interest group, that writes or steers a spec, registry or policy.
+- specification: a spec, draft or proposal for one, which you can implement or comment on. How far along it is goes in the status.
+- project: a tool, dataset, registry or programme you can use or take part in.
+- regulation: a law, ruling or official code of practice you may have to follow.
 
 ## Stages
 
@@ -57,15 +67,15 @@ A card lists the public places the effort itself names. A line is left out when 
 ### AAIF Agentic Commerce WG
 
 - Id: aaif-agentic-commerce-wg
-- Type: working-group
+- Type: group
 - Status: Chartered 2026-05-15; catalogs specs rather than authoring one
 - Website: https://github.com/aaif/wg-agentic-commerce
 - Part of: [Agentic AI Foundation](#aaif)
 - Contribute: [GitHub issues](https://github.com/aaif/wg-agentic-commerce/issues)
 - Discussion: [Discord channel](https://discord.com/channels/1461090924791595243/1463637051546140918), [mailing list](https://lists.aaif.io/g/wg-agentic-commerce)
 - Meetings: [meeting schedule](https://github.com/aaif/wg-agentic-commerce#meetings), [working group calendar](https://aaif.io/working-groups/calendar)
-- Tags: type/working-group, layer/payments
-- Updated: 2026-11-21
+- Tags: type/group, layer/payments
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#aaif-agentic-commerce-wg
 
 Discovery and negotiation, checkout, delegated authority, agentic payments, fraud signals, post-purchase.
@@ -84,14 +94,14 @@ Linked from: [Agentic AI Foundation](#aaif), [Universal Commerce Protocol](#ucp)
 
 - Id: aaif-grr-wg
 - Also known as: GRR, GRRA WG, "Governance, Risk & Regulatory Alignment"
-- Type: working-group
+- Type: group
 - Website: https://github.com/aaif/wg-governance-risk-and-regulatory
 - Part of: [Agentic AI Foundation](#aaif)
 - Contribute: [GitHub issues](https://github.com/aaif/wg-governance-risk-and-regulatory/issues)
 - Discussion: [Discord channel](https://discord.com/channels/1461090924791595243/1464021069840122006), [mailing list](https://lists.aaif.io/g/wg-governance-risk-regulatory)
 - Meetings: [meeting schedule](https://github.com/aaif/wg-governance-risk-and-regulatory#meetings), [working group calendar](https://aaif.io/working-groups/calendar)
-- Tags: type/working-group, layer/governance
-- Updated: 2026-11-21
+- Tags: type/group, layer/governance
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#aaif-grr-wg
 
 Working group bridging AI policy and the foundation's technical projects.
@@ -106,15 +116,15 @@ Linked from: [Agentic AI Foundation](#aaif)
 ### AAIF Identity and Trust WG
 
 - Id: aaif-identity-trust-wg
-- Type: working-group
+- Type: group
 - Status: Chartered 2026-05-12
 - Website: https://github.com/aaif/wg-identity-and-trust
 - Part of: [Agentic AI Foundation](#aaif)
 - Contribute: [GitHub issues](https://github.com/aaif/wg-identity-and-trust/issues)
 - Discussion: [Discord channel](https://discord.com/channels/1461090924791595243/1463637083737296979), [mailing list](https://lists.aaif.io/g/wg-identity-trust)
 - Meetings: [meeting schedule](https://github.com/aaif/wg-identity-and-trust#meetings), [working group calendar](https://aaif.io/working-groups/calendar)
-- Tags: type/working-group, layer/identity, stage/trust
-- Updated: 2026-11-21
+- Tags: type/group, layer/identity, stage/trust
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#aaif-identity-trust-wg
 
 Charter: agent identity, authentication and provenance, delegation chains, consent, cross-organization trust, discovery metadata.
@@ -137,15 +147,15 @@ Linked from: [Agent Identity and Manifest Standard](#aims), [Agentic AI Foundati
 ### AAIF Observability and Traceability WG
 
 - Id: aaif-observability-traceability-wg
-- Type: working-group
+- Type: group
 - Status: Nine-task Agent Behavior Trace Model plan; provenance initiative lead named 2026-09-02; proposal joining OTel GenAI telemetry to signed action and evidence records merged as a working document 2026-11-25, still marked not adopted; trace model proposal well received at the OTel GenAI SIG 2026-11-11
 - Website: https://github.com/aaif/wg-observability-and-traceability
 - Part of: [Agentic AI Foundation](#aaif)
 - Contribute: [GitHub issues](https://github.com/aaif/wg-observability-and-traceability/issues)
 - Discussion: [Discord channel](https://discord.com/channels/1461090924791595243/1464020789350240266), [mailing list](https://lists.aaif.io/g/wg-observability-traceability)
 - Meetings: [meeting schedule](https://github.com/aaif/wg-observability-and-traceability#meetings), [working group calendar](https://aaif.io/working-groups/calendar)
-- Tags: type/working-group, layer/provenance, layer/attribution
-- Updated: 2026-12-01
+- Tags: type/group, layer/provenance, layer/attribution
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#aaif-observability-traceability-wg
 
 Working group on agent-level observability, above the OpenTelemetry GenAI telemetry conventions.
@@ -177,14 +187,14 @@ Linked from: [Agentic AI Foundation](#aaif), [OpenTelemetry for MCP](#otel-mcp)
 ### AAIF Security and Privacy WG
 
 - Id: aaif-security-privacy-wg
-- Type: working-group
+- Type: group
 - Website: https://github.com/aaif/wg-security-and-privacy
 - Part of: [Agentic AI Foundation](#aaif)
 - Contribute: [GitHub issues](https://github.com/aaif/wg-security-and-privacy/issues)
 - Discussion: [Discord channel](https://discord.com/channels/1461090924791595243/1463637113831686154), [mailing list](https://lists.aaif.io/g/wg-security-privacy)
 - Meetings: [meeting schedule](https://github.com/aaif/wg-security-and-privacy#meetings), [working group calendar](https://aaif.io/working-groups/calendar)
-- Tags: type/working-group, layer/governance, stage/trust, topic/skills
-- Updated: 2026-11-21
+- Tags: type/group, layer/governance, stage/trust, topic/skills
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#aaif-security-privacy-wg
 
 Working group drafting a security and privacy best-practices guide for agents.
@@ -324,13 +334,13 @@ Linked from: [Agent Plugins](#agent-plugins), [Agent Skills at-rest signing thre
 
 - Id: agent-skills-signing
 - Also known as: #252, #393, #588, #564, #620, #643, #651
-- Type: proposal
+- Type: specification
 - Status: Seven open discussions in Ideas, none answered by a listed maintainer, no convergence
 - Website: https://github.com/agentskills/agentskills/discussions/393
 - Part of: [Agent Skills](#agent-skills)
 - Discussion: [GitHub discussions](https://github.com/agentskills/agentskills/discussions)
-- Tags: type/proposal, layer/provenance, stage/at-rest, topic/skills, medium/code, topic/lineage
-- Updated: 2026-11-22
+- Tags: type/specification, layer/provenance, stage/at-rest, topic/skills, medium/code, topic/lineage
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#agent-skills-signing
 
 Proposals for signing, lockfiles and lineage of SKILL.md folders: signature in frontmatter ([#252](https://github.com/agentskills/agentskills/discussions/252)), SKILL.sig sidecar ([#393](https://github.com/agentskills/agentskills/discussions/393)), skills-lock.json ([#588](https://github.com/agentskills/agentskills/discussions/588)), `metadata.source` ([#564](https://github.com/agentskills/agentskills/discussions/564)), `metadata.derived-from` ([#620](https://github.com/agentskills/agentskills/discussions/620)), skill-evidence documents keyed by digest ([#643](https://github.com/agentskills/agentskills/discussions/643)), a [C2PA](#c2pa) manifest reference in a frontmatter comment with a digest of the other files in `metadata` ([#651](https://github.com/agentskills/agentskills/discussions/651)).
@@ -601,13 +611,13 @@ Linked from: [Agent Skills at-rest signing threads](#agent-skills-signing), [C2P
 
 - Id: mcp-c2pa-in-meta
 - Also known as: #3225, org.c2pa/credential
-- Type: proposal
+- Type: specification
 - Status: Discussion closed 2026-09-25 when the spec repo limited Discussions to meeting notes; no SEP filed yet
 - Website: https://github.com/modelcontextprotocol/modelcontextprotocol/discussions/3225
 - Part of: [Model Context Protocol](#mcp)
 - Discussion: [MCP community channels](https://modelcontextprotocol.io/community/communication)
-- Tags: type/proposal, layer/provenance, stage/in-transit, venue/mcp
-- Updated: 2026-11-21
+- Tags: type/specification, layer/provenance, stage/in-transit, venue/mcp
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#mcp-c2pa-in-meta
 
 Carry a [C2PA](#c2pa) credential for tool results and resources in MCP `_meta` under `org.c2pa/credential`.
@@ -634,14 +644,14 @@ Linked from: [Agent Skills at-rest signing threads](#agent-skills-signing), [C2P
 ### CC Signals
 
 - Id: cc-signals
-- Type: proposal
+- Type: specification
 - Status: Public alpha planned for early 2027, starting with SourceConnection (announced 2026-11-16); the GitHub draft is unchanged since 2025-12-04
 - Website: https://github.com/creativecommons/cc-signals
 - Part of: [Creative Commons](#creative-commons)
 - Contribute: [GitHub issues](https://github.com/creativecommons/cc-signals/issues)
 - Discussion: [GitHub discussions](https://github.com/creativecommons/cc-signals/discussions), [CC community Zulip](https://creativecommons.org/community/)
-- Tags: type/proposal, layer/permissions, layer/attribution
-- Updated: 2026-12-02
+- Tags: type/specification, layer/permissions, layer/attribution
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#cc-signals
 
 Preference signals for AI reuse with terms attached: Credit, Credit + Direct Contribution, Credit + Ecosystem Contribution, Credit + Open. Layered on [IETF AI Preferences Working Group](#ietf-aipref) vocabulary. That is the 2025 GitHub draft. CC's [page](https://creativecommons.org/ai-and-the-commons/cc-signals/) now describes a framework of legal tools and norms with two components, SourceConnection and ShareBack.
@@ -701,12 +711,12 @@ Linked from: [GEMA](#gema), [SOCAN](#socan), [STIM](#stim)
 
 - Id: cloudflare-content-signals
 - Also known as: draft-romm-aipref-contentsignals
-- Type: proposal
+- Type: specification
 - Status: Individual AIPREF draft, shown as expired on Datatracker (read 2026-11-15); parsed by policycheck
 - Website: https://contentsignals.org
 - Discussion: [ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/)
-- Tags: type/proposal, layer/permissions
-- Updated: 2026-12-02
+- Tags: type/specification, layer/permissions
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#cloudflare-content-signals
 
 Three robots.txt categories, `search`, `ai-input` and `ai-train`, proposed as [IETF AI Preferences Working Group](#ietf-aipref) vocabulary.
@@ -861,14 +871,14 @@ Linked from: [CC Signals](#cc-signals), [IETF AI Preferences Working Group](#iet
 
 - Id: cawg
 - Also known as: CAWG
-- Type: working-group
+- Type: group
 - Status: Plans to become independent of DIF, with the DIF Steering Committee's support (November 2026); consent assertion started as a placeholder draft 2026-07-12
 - Website: https://cawg.io
 - Part of: [Decentralized Identity Foundation](#dif)
 - Contribute: [spec repositories](https://github.com/orgs/decentralized-identity/repositories?q=cawg), [membership](https://cawg.io/membership/)
 - Discussion: [cawg mailing list](https://lists.identity.foundation/g/cawg)
-- Tags: type/working-group, layer/provenance, layer/identity, layer/permissions
-- Updated: 2026-12-02
+- Tags: type/group, layer/provenance, layer/identity, layer/permissions
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#cawg
 
 Assertion specs that ride inside [C2PA](#c2pa) manifests: identity, training and data mining, consent, metadata, endorsement, certificate policy.
@@ -1384,7 +1394,7 @@ Linked from: [IETF AI Preferences Working Group](#ietf-aipref), [IETF Web Bot Au
 
 - Id: ietf-aipref
 - Also known as: AIPREF
-- Type: working-group
+- Type: group
 - Status: vocab-08 (2026-09-14) without consensus; attach-05 (2026-08-19); IETF 127 sessions 2026-11-16 and 11-19; issues 245 and 246 closed 2026-11-19
 - Website: https://datatracker.ietf.org/wg/aipref/about/
 - News: https://datatracker.ietf.org/wg/aipref/history/
@@ -1393,8 +1403,8 @@ Linked from: [IETF AI Preferences Working Group](#ietf-aipref), [IETF Web Bot Au
 - Contribute: [GitHub issues](https://github.com/ietf-wg-aipref/drafts/issues)
 - Discussion: [ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/), [Zulip](https://zulip.ietf.org/#narrow/stream/aipref)
 - Meetings: [meetings](https://datatracker.ietf.org/wg/aipref/meetings/)
-- Tags: type/working-group, layer/permissions, stage/after-delivery
-- Updated: 2026-12-02
+- Tags: type/group, layer/permissions, stage/after-delivery
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#ietf-aipref
 
 Vocabulary for AI usage preferences and how they attach to content (`Content-Usage` header and robots.txt directive).
@@ -1424,7 +1434,7 @@ Linked from: [ai.robots.txt](#ai-robots-txt), [CC Signals](#cc-signals), [Cloudf
 
 - Id: ietf-web-bot-auth
 - Also known as: webbotauth
-- Type: working-group
+- Type: group
 - Status: WG draft httpsig-protocol-01 (2026-10-29); met at IETF 127 on 2026-11-17; Cloudflare libraries
 - Website: https://datatracker.ietf.org/wg/webbotauth/about/
 - News: https://datatracker.ietf.org/wg/webbotauth/history/
@@ -1433,8 +1443,8 @@ Linked from: [ai.robots.txt](#ai-robots-txt), [CC Signals](#cc-signals), [Cloudf
 - Contribute: [GitHub issues](https://github.com/webbotauth/draft-ietf-webbotauth-httpsig-protocol/issues)
 - Discussion: [web-bot-auth mailing list](https://mailarchive.ietf.org/arch/browse/web-bot-auth/), [Zulip](https://zulip.ietf.org/#narrow/stream/webbotauth)
 - Meetings: [meetings](https://datatracker.ietf.org/wg/webbotauth/meetings/)
-- Tags: type/working-group, layer/identity, layer/permissions
-- Updated: 2026-12-02
+- Tags: type/group, layer/identity, layer/permissions
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#ietf-web-bot-auth
 
 Signed bot traffic with RFC 9421 HTTP message signatures and a key directory at `/.well-known/http-message-signatures-directory`.
@@ -1628,14 +1638,14 @@ Linked from: [IETF](#ietf), [x402](#x402)
 
 - Id: mcp-fsig
 - Also known as: FSIG
-- Type: interest-group
+- Type: group
 - Status: Charter amended 2026-11-21 to a problem-first forum that routes gaps to Working Groups; data lineage and citation stays in scope
 - Part of: [Model Context Protocol](#mcp)
 - Contribute: [FSIG charter](https://modelcontextprotocol.io/community/interest-groups/financial-services), [FSIG issues](https://github.com/modelcontextprotocol/financial-services-interest-group/issues)
 - Discussion: [Discord #financial-services-ig](https://discord.gg/modelcontextprotocol)
 - Meetings: [community calendar: finance](https://meet.modelcontextprotocol.io/tag/finance)
-- Tags: type/interest-group, venue/mcp, layer/provenance, layer/attribution, topic/lineage
-- Updated: 2026-11-22
+- Tags: type/group, venue/mcp, layer/provenance, layer/attribution, topic/lineage
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#mcp-fsig
 
 Financial-services interest group. Its charter also covers auditability and operational control, which these cards do not cover.
@@ -1660,15 +1670,15 @@ Linked from: [C2PA content credentials in MCP _meta](#mcp-c2pa-in-meta), [Model 
 
 - Id: mcp-interceptors
 - Also known as: SEP-2624, experimental-ext-interceptors
-- Type: working-group
+- Type: group
 - Status: SEP open; chain concept removed 2026-10-27; `signature` on ValidationResult reserved
 - Website: https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2624
 - Part of: [Model Context Protocol](#mcp)
 - Contribute: [SEP-2624 PR](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2624), [experimental-ext-interceptors](https://github.com/modelcontextprotocol/experimental-ext-interceptors)
 - Discussion: [MCP community channels](https://modelcontextprotocol.io/community/communication)
 - Meetings: [community calendar: interceptors-wg](https://meet.modelcontextprotocol.io/tag/interceptors-wg)
-- Tags: type/working-group, venue/mcp, layer/provenance, layer/attribution, stage/boundary
-- Updated: 2026-11-24
+- Tags: type/group, venue/mcp, layer/provenance, layer/attribution, stage/boundary
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#mcp-interceptors
 
 Context middleware for clients, servers and gateways: deterministic code that sees each request and result on the way through. It is the place in MCP where a provenance or attribution check, such as a seal or citation validator, can run without a core spec change.
@@ -1763,13 +1773,13 @@ Linked from: [Really Simple Licensing](#rsl)
 
 - Id: microsoft-grounding-preference
 - Also known as: ai-grounding:disallow
-- Type: proposal
+- Type: specification
 - Status: Announced 2026-10-30; effective 2027-02-01; NoArchive and NoCache stop being read as preferences after 2027-03-01
 - Website: https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/
 - News: https://blogs.bing.com/search/
 - Feed: https://blogs.bing.com/search/feed/
-- Tags: type/proposal, layer/permissions, stage/after-delivery
-- Updated: 2026-12-02
+- Tags: type/specification, layer/permissions, stage/after-delivery
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#microsoft-grounding-preference
 
 Training via [Shared AI training robots.txt token](#aipref-training-token) or a page-level `ai-training:disallow`, plus a separate page-level grounding preference (`ai-grounding:disallow`, or `ai-grounding:disallowextended` to limit grounding to Microsoft-operated experiences) with no robots.txt form. Replaces `NoArchive` and `NoCache`.
@@ -1962,14 +1972,14 @@ Linked from: [Agent Identity and Manifest Standard](#aims), [Agentic Commerce Pr
 
 - Id: oidf-aauth-wg
 - Also known as: AAuth, Agent Auth
-- Type: working-group
+- Type: group
 - Status: Launched 2026-11-24; weekly meetings from 2026-11-30, where adopting the AAuth Protocol, AAuth Budgets and HTTP Signature Keys drafts was on the agenda; Implementers Drafts planned from Q1 2027 (HTTP Signature Keys) and Q2 2027 (AAuth Protocol)
 - Website: https://openid.net/wg/aauth/
 - Contribute: [GitHub](https://github.com/openid/aauth)
 - Discussion: [mailing list](https://lists.openid.net/mailman/listinfo/openid-specs-aauth)
 - Meetings: [meeting agendas](https://github.com/openid/aauth/tree/main/meetings)
-- Tags: type/working-group, layer/identity
-- Updated: 2026-12-01
+- Tags: type/group, layer/identity
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#oidf-aauth-wg
 
 OpenID Foundation working group writing a protocol for agents that act for people across organizations. Its scope covers identifying an agent and the provider that issued its identity, with proof of possession on every request and no pre-registration or shared secrets, and asserting to a resource who the agent acts for. The charter names [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), [W3C](#w3c) and the [Model Context Protocol](#mcp) and A2A projects among the groups it will coordinate with ([charter](https://openid.net/wg/aauth/charter/)).
@@ -2300,15 +2310,15 @@ Linked from: [Agent Plugins](#agent-plugins), [Agent Skills at-rest signing thre
 
 - Id: mcp-sep-3094-citations
 - Also known as: SEP-3094, #3094
-- Type: proposal
+- Type: specification
 - Status: Closed without merging 2026-11-08; the author plans to take it to the Core Primitives WG on 2026-11-23
 - Website: https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3094
 - Part of: [Model Context Protocol](#mcp)
 - Contribute: [Core Primitives WG repository](https://github.com/modelcontextprotocol/core-primitives-wg)
 - Discussion: [Discord #core-primitives-wg](https://discord.gg/modelcontextprotocol)
 - Meetings: [community calendar: core-primitives-wg](https://meet.modelcontextprotocol.io/tag/core-primitives-wg)
-- Tags: type/proposal, venue/mcp, layer/attribution, stage/in-transit, stage/after-delivery
-- Updated: 2026-11-21
+- Tags: type/specification, venue/mcp, layer/attribution, stage/in-transit, stage/after-delivery
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#mcp-sep-3094-citations
 
 Citations on tool results bound by CommonMark links in the text, each a flat schema.org CreativeWork, granularity via URL fragments, integrity deferred. A `citations.render` client capability.
@@ -2340,13 +2350,13 @@ Linked from: [C2PA content credentials in MCP _meta](#mcp-c2pa-in-meta), [CC Sig
 
 - Id: aipref-training-token
 - Also known as: draft-kelley-aipref-training-preference-signal, __usage_ai-training
-- Type: proposal
+- Type: specification
 - Status: Individual draft -01 posted 2026-11-16; Google, OpenAI, Microsoft and Anthropic committed to honor it; Microsoft starts 2027-02-01 and Google plans early 2027
 - Website: https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/
 - Part of: [IETF AI Preferences Working Group](#ietf-aipref)
 - Discussion: [ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/)
-- Tags: type/proposal, layer/permissions
-- Updated: 2026-12-02
+- Tags: type/specification, layer/permissions
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#aipref-training-token
 
 A robots.txt group whose `User-Agent` is the cross-vendor token `__usage_ai-training`, using ordinary `Allow` and `Disallow` rules. No new syntax. "AI Training" takes its definition from the [IETF AI Preferences Working Group](#ietf-aipref) vocab draft.
@@ -2634,14 +2644,14 @@ Linked from: [OpenID Foundation AAuth Working Group](#oidf-aauth-wg), [W3C Agent
 
 - Id: w3c-agentic-web-wg
 - Also known as: Agentic Web WG, WebMCP
-- Type: working-group
+- Type: group
 - Status: Draft charter in charter refinement ([w3c/strategy#576](https://github.com/w3c/strategy/issues/576)); accessibility, internationalization, privacy and security reviews completed by 2026-11-23, TAG review open ([w3ctag/design-reviews#1300](https://github.com/w3ctag/design-reviews/issues/1300)); Agent Identity, Agent Delegation and Agent Interaction Measurement explainers assigned 2026-11-12 for the end of November; WebMCP in origin trials, with a tools-ready signal added 2026-11-24
 - Website: https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html
 - Part of: [W3C](#w3c)
 - Contribute: [WebMCP issues](https://github.com/webmachinelearning/webmcp/issues), [Web Machine Learning Community Group](https://www.w3.org/community/webmachinelearning/)
 - Discussion: [charter review issue](https://github.com/w3c/strategy/issues/576)
-- Tags: type/working-group, layer/identity, topic/discovery
-- Updated: 2026-12-02
+- Tags: type/group, layer/identity, topic/discovery
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg
 
 Proposed W3C working group on how AI agents interact with the web. Its Agent Identity deliverable would tell a page that an agent is acting for a user, and where appropriate which agent and for whom, building on [IETF Web Bot Auth Working Group](#ietf-web-bot-auth) and OAuth without duplicating them. Its first draft is WebMCP, a browser API (`document.modelContext`) that lets a page expose tools to agents, incubated in the Web Machine Learning Community Group. WebMCP is a W3C effort, separate from the [Model Context Protocol](#mcp) project. The draft charter names Heather Flanagan, Liad Yosef and Yoav Weiss as chairs.
@@ -2675,15 +2685,15 @@ Linked from: [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), [W3C](#w3c)
 
 - Id: w3c-odrl
 - Also known as: Open Digital Rights Language
-- Type: community-group
+- Type: specification
 - Status: 2.2 is a W3C Recommendation; a draft Digital Policy WG charter covers ODRL 3.0; ai-vocab draft
 - Website: https://www.w3.org/community/odrl/
 - Feed: https://www.w3.org/community/odrl/feed/
 - Part of: [W3C](#w3c)
 - Contribute: [join the community group](https://www.w3.org/community/odrl/join), [GitHub issues](https://github.com/w3c/odrl/issues)
 - Discussion: [public-odrl mailing list](https://lists.w3.org/Archives/Public/public-odrl/)
-- Tags: type/community-group, layer/licensing
-- Updated: 2026-11-21
+- Tags: type/specification, layer/licensing
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#w3c-odrl
 
 Policy language for permissions, prohibitions and duties on content.
@@ -2699,15 +2709,15 @@ Linked from: [Dataspace Protocol](#dataspace-protocol), [Encypher](#encypher), [
 
 - Id: w3c-tdmrep
 - Also known as: TDMRep
-- Type: community-group
+- Type: group
 - Status: CG Final Report version 3 (2024-05-10); last push 2026-09
 - Website: https://www.w3.org/community/tdmrep/
 - Feed: https://www.w3.org/community/tdmrep/feed/
 - Part of: [W3C](#w3c)
 - Contribute: [join the community group](https://www.w3.org/community/tdmrep/join), [GitHub issues](https://github.com/w3c-cg/tdm-reservation-protocol/issues)
 - Discussion: [public-tdmrep mailing list](https://lists.w3.org/Archives/Public/public-tdmrep/)
-- Tags: type/community-group, layer/permissions, layer/licensing
-- Updated: 2026-12-02
+- Tags: type/group, layer/permissions, layer/licensing
+- Updated: 2026-12-04
 - Explorer: https://www.olahungerford.com/content-provenance/#w3c-tdmrep
 
 The EU DSM Article 4 text and data mining opt-out: `tdm-reservation` and `tdm-policy` by HTTP header, HTML meta or `/.well-known/tdmrep.json`.
