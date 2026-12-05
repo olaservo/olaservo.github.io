@@ -1,6 +1,6 @@
 # Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View
 
-Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (permissions, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-04. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
+Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (permissions, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-05. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
 
 Explorer for people: https://www.olahungerford.com/content-provenance/. The same cards as JSON: https://www.olahungerford.com/content-provenance/cards.json. Dated events across all cards: https://www.olahungerford.com/content-provenance/updates.md. What changed in the guide and when: https://www.olahungerford.com/content-provenance/changelog.md. Links between cards point at the card's heading in this file; each card also has an Id line.
 
@@ -540,10 +540,10 @@ Linked from: [Skills Marketplace](#skills-marketplace)
 - Contribute: [GitHub issues](https://github.com/ai-robots-txt/ai.robots.txt/issues)
 - Discussion: [GitHub discussions](https://github.com/ai-robots-txt/ai.robots.txt/discussions)
 - Tags: type/project, layer/permissions
-- Updated: 2026-12-02
+- Updated: 2026-12-05
 - Explorer: https://www.olahungerford.com/content-provenance/#ai-robots-txt
 
-Community list of AI crawlers with generated robots.txt, Apache .htaccess, nginx, Caddy, HAProxy and lighttpd blocks.
+Community list of AI-related crawlers "of all types, regardless of purpose" ([README](https://github.com/ai-robots-txt/ai.robots.txt#readme)), with generated robots.txt, Apache .htaccess, nginx, Caddy, HAProxy and lighttpd blocks. Since v2.2 its robots.txt also carries the `__usage_ai-training` group of the [Shared AI training robots.txt token](#aipref-training-token).
 
 #### Topics
 
@@ -651,10 +651,10 @@ Linked from: [Agent Skills at-rest signing threads](#agent-skills-signing), [C2P
 - Contribute: [GitHub issues](https://github.com/creativecommons/cc-signals/issues)
 - Discussion: [GitHub discussions](https://github.com/creativecommons/cc-signals/discussions), [CC community Zulip](https://creativecommons.org/community/)
 - Tags: type/specification, layer/permissions, layer/attribution
-- Updated: 2026-12-04
+- Updated: 2026-12-05
 - Explorer: https://www.olahungerford.com/content-provenance/#cc-signals
 
-Preference signals for AI reuse with terms attached: Credit, Credit + Direct Contribution, Credit + Ecosystem Contribution, Credit + Open. Layered on [IETF AI Preferences Working Group](#ietf-aipref) vocabulary. That is the 2025 GitHub draft. CC's [page](https://creativecommons.org/ai-and-the-commons/cc-signals/) now describes a framework of legal tools and norms with two components, SourceConnection and ShareBack.
+Preference signals for AI reuse with terms attached: Credit, Credit + Direct Contribution, Credit + Ecosystem Contribution, Credit + Open. Layered on [IETF AI Preferences Working Group](#ietf-aipref) vocabulary. The [README](https://github.com/creativecommons/cc-signals#readme) applies a signal to a category such as AI Training, Generative AI Training or Search, and says that to simply opt out, no CC signal is needed. That is the 2025 GitHub draft. CC's [page](https://creativecommons.org/ai-and-the-commons/cc-signals/) now describes a framework of legal tools and norms with two components, SourceConnection and ShareBack.
 
 #### Topics
 
@@ -2717,10 +2717,10 @@ Linked from: [Dataspace Protocol](#dataspace-protocol), [Encypher](#encypher), [
 - Contribute: [join the community group](https://www.w3.org/community/tdmrep/join), [GitHub issues](https://github.com/w3c-cg/tdm-reservation-protocol/issues)
 - Discussion: [public-tdmrep mailing list](https://lists.w3.org/Archives/Public/public-tdmrep/)
 - Tags: type/group, layer/permissions, layer/licensing
-- Updated: 2026-12-04
+- Updated: 2026-12-05
 - Explorer: https://www.olahungerford.com/content-provenance/#w3c-tdmrep
 
-The EU DSM Article 4 text and data mining opt-out: `tdm-reservation` and `tdm-policy` by HTTP header, HTML meta or `/.well-known/tdmrep.json`.
+The EU DSM Article 4 text and data mining opt-out, an exception the Commission says "is relevant in the context of AI training" ([consultation FAQ](https://digital-strategy.ec.europa.eu/en/faqs/stakeholder-consultation-ai-and-copyright-compliance)): `tdm-reservation` and `tdm-policy` by HTTP header, HTML meta or `/.well-known/tdmrep.json`.
 
 #### Topics
 
