@@ -908,12 +908,12 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/ai-robots-txt/ai.robots.txt/issues)",
   "discussion": "[GitHub discussions](https://github.com/ai-robots-txt/ai.robots.txt/discussions)",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-05",
   "tags": [
    "type/project",
    "layer/permissions"
   ],
-  "summary": "Community list of AI crawlers with generated robots.txt, Apache .htaccess, nginx, Caddy, HAProxy and lighttpd blocks.",
+  "summary": "Community list of AI-related crawlers \"of all types, regardless of purpose\" ([README](https://github.com/ai-robots-txt/ai.robots.txt#readme)), with generated robots.txt, Apache .htaccess, nginx, Caddy, HAProxy and lighttpd blocks. Since v2.2 its robots.txt also carries the `__usage_ai-training` group of the [[aipref-training-token]].",
   "sections": [
    {
     "title": "Topics",
@@ -929,8 +929,8 @@ window.CARDS = [
    }
   ],
   "links": [
-   "ietf-aipref",
-   "aipref-training-token"
+   "aipref-training-token",
+   "ietf-aipref"
   ],
   "compares": [],
   "backlinks": [
@@ -1116,13 +1116,13 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/creativecommons/cc-signals/issues)",
   "discussion": "[GitHub discussions](https://github.com/creativecommons/cc-signals/discussions), [CC community Zulip](https://creativecommons.org/community/)",
   "meetings": "",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "tags": [
    "type/specification",
    "layer/permissions",
    "layer/attribution"
   ],
-  "summary": "Preference signals for AI reuse with terms attached: Credit, Credit + Direct Contribution, Credit + Ecosystem Contribution, Credit + Open. Layered on [[ietf-aipref]] vocabulary. That is the 2025 GitHub draft. CC's [page](https://creativecommons.org/ai-and-the-commons/cc-signals/) now describes a framework of legal tools and norms with two components, SourceConnection and ShareBack.",
+  "summary": "Preference signals for AI reuse with terms attached: Credit, Credit + Direct Contribution, Credit + Ecosystem Contribution, Credit + Open. Layered on [[ietf-aipref]] vocabulary. The [README](https://github.com/creativecommons/cc-signals#readme) applies a signal to a category such as AI Training, Generative AI Training or Search, and says that to simply opt out, no CC signal is needed. That is the 2025 GitHub draft. CC's [page](https://creativecommons.org/ai-and-the-commons/cc-signals/) now describes a framework of legal tools and norms with two components, SourceConnection and ShareBack.",
   "sections": [
    {
     "title": "Topics",
@@ -4978,13 +4978,13 @@ window.CARDS = [
   "contribute": "[join the community group](https://www.w3.org/community/tdmrep/join), [GitHub issues](https://github.com/w3c-cg/tdm-reservation-protocol/issues)",
   "discussion": "[public-tdmrep mailing list](https://lists.w3.org/Archives/Public/public-tdmrep/)",
   "meetings": "",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "tags": [
    "type/group",
    "layer/permissions",
    "layer/licensing"
   ],
-  "summary": "The EU DSM Article 4 text and data mining opt-out: `tdm-reservation` and `tdm-policy` by HTTP header, HTML meta or `/.well-known/tdmrep.json`.",
+  "summary": "The EU DSM Article 4 text and data mining opt-out, an exception the Commission says \"is relevant in the context of AI training\" ([consultation FAQ](https://digital-strategy.ec.europa.eu/en/faqs/stakeholder-consultation-ai-and-copyright-compliance)): `tdm-reservation` and `tdm-policy` by HTTP header, HTML meta or `/.well-known/tdmrep.json`.",
   "sections": [
    {
     "title": "Topics",
@@ -5228,4 +5228,4 @@ window.VOCAB = {
   "stage/boundary": "at the boundary"
  }
 };
-window.VERSION = "2026.12.5+73";
+window.VERSION = "2026.12.5+74";
