@@ -142,6 +142,7 @@ Dated events from the History section of each card, newest first. These are thin
 - 2025-09-08 [STIM](https://www.olahungerford.com/content-provenance/#stim): Launched its AI license as a pilot with Songfox and Sureel.
 - 2025-08-29 [Dataspace Protocol](https://www.olahungerford.com/content-provenance/#dataspace-protocol): 2025-1 released.
 - 2025-06-04 [Enterprise-Managed Authorization](https://www.olahungerford.com/content-provenance/#mcp-enterprise-managed-authorization): SEP-990 created.
+- 2025-05-01 [IETF AI Preferences Working Group](https://www.olahungerford.com/content-provenance/#ietf-aipref): [draft-ietf-aipref-vocab-00](https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/00/), the WG vocabulary draft, posted as "Proposal for an Opt-Out Vocabulary". It replaces draft-keller-aipref-vocab.
 - 2025-01-21 [CISAC](https://www.olahungerford.com/content-provenance/#cisac): Its Director General said no authors' society had yet licensed a music AI service.
 - 2025-01-21 [GEMA](https://www.olahungerford.com/content-provenance/#gema): Sued Suno.
 - 2024-11-13 [GEMA](https://www.olahungerford.com/content-provenance/#gema): Sued OpenAI.

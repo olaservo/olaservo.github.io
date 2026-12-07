@@ -1257,7 +1257,7 @@ window.CARDS = [
   "contribute": "",
   "discussion": "[ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/)",
   "meetings": "",
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "tags": [
    "type/specification",
    "layer/permissions"
@@ -1266,7 +1266,7 @@ window.CARDS = [
   "sections": [
    {
     "title": "Topics",
-    "text": "- **Use categories**: separating search indexing, use as model input and training in one signal."
+    "text": "- **Use categories**: separating search indexing, use as model input and training in one signal.\n- **Reservation of rights**: the policy text says restrictions expressed through content signals \"are express reservations of rights under Article 4\" of EU Directive 2019/790 ([Cloudflare blog](https://blog.cloudflare.com/content-signals-policy/)). Article 4 is the [exception for text and data mining](https://eur-lex.europa.eu/eli/dir/2019/790/oj)."
    },
    {
     "title": "In use",
@@ -2507,7 +2507,7 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/ietf-wg-aipref/drafts/issues)",
   "discussion": "[ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/), [Zulip](https://zulip.ietf.org/#narrow/stream/aipref)",
   "meetings": "[meetings](https://datatracker.ietf.org/wg/aipref/meetings/)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "tags": [
    "type/group",
    "layer/permissions",
@@ -2525,7 +2525,7 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-11-19: Issues 245 and 246 on downstream survival closed.\n- 2026-11-17: Kevin Kelley [asked for volunteers](https://mailarchive.ietf.org/arch/msg/ai-control/mLGJnETEzXfUug-xJfjRnY27LvY/) for an attachment design team, at the chairs' request, to report before the next interim.\n- 2026-09-14: vocab-08 posted, without consensus.\n- 2026-08-19: attach-05 posted."
+    "text": "- 2026-11-19: Issues 245 and 246 on downstream survival closed.\n- 2026-11-17: Kevin Kelley [asked for volunteers](https://mailarchive.ietf.org/arch/msg/ai-control/mLGJnETEzXfUug-xJfjRnY27LvY/) for an attachment design team, at the chairs' request, to report before the next interim.\n- 2026-09-14: vocab-08 posted, without consensus.\n- 2026-08-19: attach-05 posted.\n- 2025-05-01: [draft-ietf-aipref-vocab-00](https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/00/), the WG vocabulary draft, posted as \"Proposal for an Opt-Out Vocabulary\". It replaces draft-keller-aipref-vocab."
    }
   ],
   "links": [
@@ -2570,6 +2570,10 @@ window.CARDS = [
    {
     "date": "2026-08-19",
     "text": "attach-05 posted."
+   },
+   {
+    "date": "2025-05-01",
+    "text": "[draft-ietf-aipref-vocab-00](https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/00/), the WG vocabulary draft, posted as \"Proposal for an Opt-Out Vocabulary\". It replaces draft-keller-aipref-vocab."
    }
   ]
  },
@@ -5228,4 +5232,4 @@ window.VOCAB = {
   "stage/boundary": "at the boundary"
  }
 };
-window.VERSION = "2026.12.6+76";
+window.VERSION = "2026.12.6+77";

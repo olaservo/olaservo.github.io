@@ -1,6 +1,6 @@
 # Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View
 
-Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (permissions, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-05. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
+Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (permissions, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-06. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
 
 Explorer for people: https://www.olahungerford.com/content-provenance/. The same cards as JSON: https://www.olahungerford.com/content-provenance/cards.json. Dated events across all cards: https://www.olahungerford.com/content-provenance/updates.md. What changed in the guide and when: https://www.olahungerford.com/content-provenance/changelog.md. Links between cards point at the card's heading in this file; each card also has an Id line.
 
@@ -716,7 +716,7 @@ Linked from: [GEMA](#gema), [SOCAN](#socan), [STIM](#stim)
 - Website: https://contentsignals.org
 - Discussion: [ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/)
 - Tags: type/specification, layer/permissions
-- Updated: 2026-12-04
+- Updated: 2026-12-06
 - Explorer: https://www.olahungerford.com/content-provenance/#cloudflare-content-signals
 
 Three robots.txt categories, `search`, `ai-input` and `ai-train`, proposed as [IETF AI Preferences Working Group](#ietf-aipref) vocabulary.
@@ -724,6 +724,7 @@ Three robots.txt categories, `search`, `ai-input` and `ai-train`, proposed as [I
 #### Topics
 
 - **Use categories**: separating search indexing, use as model input and training in one signal.
+- **Reservation of rights**: the policy text says restrictions expressed through content signals "are express reservations of rights under Article 4" of EU Directive 2019/790 ([Cloudflare blog](https://blog.cloudflare.com/content-signals-policy/)). Article 4 is the [exception for text and data mining](https://eur-lex.europa.eu/eli/dir/2019/790/oj).
 
 #### In use
 
@@ -1404,7 +1405,7 @@ Linked from: [IETF AI Preferences Working Group](#ietf-aipref), [IETF Web Bot Au
 - Discussion: [ai-control mailing list](https://mailarchive.ietf.org/arch/browse/ai-control/), [Zulip](https://zulip.ietf.org/#narrow/stream/aipref)
 - Meetings: [meetings](https://datatracker.ietf.org/wg/aipref/meetings/)
 - Tags: type/group, layer/permissions, stage/after-delivery
-- Updated: 2026-12-04
+- Updated: 2026-12-06
 - Explorer: https://www.olahungerford.com/content-provenance/#ietf-aipref
 
 Vocabulary for AI usage preferences and how they attach to content (`Content-Usage` header and robots.txt directive).
@@ -1427,6 +1428,7 @@ Vocabulary for AI usage preferences and how they attach to content (`Content-Usa
 - 2026-11-17: Kevin Kelley [asked for volunteers](https://mailarchive.ietf.org/arch/msg/ai-control/mLGJnETEzXfUug-xJfjRnY27LvY/) for an attachment design team, at the chairs' request, to report before the next interim.
 - 2026-09-14: vocab-08 posted, without consensus.
 - 2026-08-19: attach-05 posted.
+- 2025-05-01: [draft-ietf-aipref-vocab-00](https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/00/), the WG vocabulary draft, posted as "Proposal for an Opt-Out Vocabulary". It replaces draft-keller-aipref-vocab.
 
 Linked from: [ai.robots.txt](#ai-robots-txt), [CC Signals](#cc-signals), [Cloudflare Content Signals](#cloudflare-content-signals), [Creative Commons](#creative-commons), [Creator Assertions Working Group](#cawg), [EU AI Act and GPAI Code of Practice](#eu-ai-act-gpai-code), [IETF](#ietf), [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), [Knight-Georgetown Institute](#knight-georgetown-institute), [Microsoft training and grounding preferences](#microsoft-grounding-preference), [Model Context Protocol](#mcp), [Really Simple Licensing](#rsl), [Shared AI training robots.txt token](#aipref-training-token), [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg)
 
