@@ -2,7 +2,7 @@
  "title": "Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View: updates",
  "description": "Dated events from the History section of each card, newest first.",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "cards": "https://www.olahungerford.com/content-provenance/cards.json",
  "updates": [
   {
@@ -984,6 +984,13 @@
    "name": "Enterprise-Managed Authorization",
    "text": "SEP-990 created.",
    "url": "https://www.olahungerford.com/content-provenance/#mcp-enterprise-managed-authorization"
+  },
+  {
+   "date": "2025-05-01",
+   "card": "ietf-aipref",
+   "name": "IETF AI Preferences Working Group",
+   "text": "[draft-ietf-aipref-vocab-00](https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/00/), the WG vocabulary draft, posted as \"Proposal for an Opt-Out Vocabulary\". It replaces draft-keller-aipref-vocab.",
+   "url": "https://www.olahungerford.com/content-provenance/#ietf-aipref"
   },
   {
    "date": "2025-01-21",
