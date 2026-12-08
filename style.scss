@@ -219,6 +219,7 @@ img {
 
     // Even out the grey of the brand colors.
     &.github   { filter: grayscale(1) brightness(1.4); }
+    &.huggingface { filter: grayscale(1) brightness(.6); }
     &.linkedin { filter: grayscale(1) brightness(.85); }
     &.x        { filter: none; opacity: .42; }
     &.substack { filter: grayscale(1) brightness(.62); }
