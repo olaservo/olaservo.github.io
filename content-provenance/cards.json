@@ -3948,13 +3948,13 @@
    "contribute": "[GitHub issues](https://github.com/personal-agent-protocol/personal-agent-protocol/issues)",
    "discussion": "",
    "meetings": "",
-   "updated": "2026-12-07",
+   "updated": "2026-12-08",
    "tags": [
     "type/specification",
     "layer/identity",
     "layer/permissions"
    ],
-   "summary": "Open protocol, published by Sierra, for how a personal agent acting for one user identifies itself to a company, signs the user in and works through the company's APIs, website and company agent. A company decides which personal agents it accepts, whether they may work signed out and what they may do. The agent identifies itself with an OAuth client metadata document and signs each request with a Session JWT. The spec recommends a [[ietf-web-bot-auth]] signature so that a company's existing bot defenses can recognize the agent's operator ([spec 1.1 draft](https://personalagentprotocol.org/docs/1.1/spec)).",
+   "summary": "Open protocol that Sierra and Meta are developing with industry partners ([Sierra](https://sierra.ai/blog/introducing-personal-agent-protocol), 2026-10-06), for how a personal agent acting for one user identifies itself to a company, signs the user in and works through the company's APIs, website and company agent. A company decides which personal agents it accepts, whether they may work signed out and what they may do. The agent identifies itself with an OAuth client metadata document and signs each request with a Session JWT. The spec recommends a [[ietf-web-bot-auth]] signature so that a company's existing bot defenses can recognize the agent's operator ([spec 1.1 draft](https://personalagentprotocol.org/docs/1.1/spec)).",
    "sections": [
     {
      "title": "Topics",
@@ -3970,11 +3970,11 @@
     },
     {
      "title": "In use",
-     "text": "- [poppy-agent 2.0.0](https://github.com/descope/poppy-agent/releases/tag/poppy-agent-v2.0.0) (2026-12-01), Descope's TypeScript SDK for personal agents, implementing version 3 of the Operations extension."
+     "text": "- [poppy-agent 2.0.0](https://github.com/descope/poppy-agent/releases/tag/poppy-agent-v2.0.0) (2026-12-01), a TypeScript SDK for personal agents in Descope's GitHub organization, which its [README](https://github.com/descope/poppy-agent) calls a community SDK. The release implements version 3 of the Operations extension."
     },
     {
      "title": "History",
-     "text": "- 2026-12-02: Draft 1.1 merged optional version lists in the agent's metadata document ([#106](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/106)) and `tos_uri` links to terms of service ([#110](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/110)).\n- 2026-12-01: Descope released poppy-agent 2.0.0, in which an approval records whether the user or the agent approved.\n- 2026-11-14: Version 1.0 published ([changelog](https://personalagentprotocol.org/docs/changelog)).\n- 2026-10-09: First draft, version 0.1, published."
+     "text": "- 2026-12-02: Draft 1.1 merged optional version lists in the agent's metadata document ([#106](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/106)) and `tos_uri` links to terms of service ([#110](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/110)).\n- 2026-12-01: poppy-agent 2.0.0 released, in which an approval records whether the user or the agent approved ([release](https://github.com/descope/poppy-agent/releases/tag/poppy-agent-v2.0.0)).\n- 2026-11-14: Version 1.0 published ([changelog](https://personalagentprotocol.org/docs/changelog)).\n- 2026-10-09: Sierra shared the first draft, version 0.1 ([Sierra](https://sierra.ai/blog/poppy), [changelog](https://personalagentprotocol.org/docs/changelog))."
     }
    ],
    "links": [
@@ -3998,7 +3998,7 @@
     },
     {
      "date": "2026-12-01",
-     "text": "Descope released poppy-agent 2.0.0, in which an approval records whether the user or the agent approved."
+     "text": "poppy-agent 2.0.0 released, in which an approval records whether the user or the agent approved ([release](https://github.com/descope/poppy-agent/releases/tag/poppy-agent-v2.0.0))."
     },
     {
      "date": "2026-11-14",
@@ -4006,7 +4006,7 @@
     },
     {
      "date": "2026-10-09",
-     "text": "First draft, version 0.1, published."
+     "text": "Sierra shared the first draft, version 0.1 ([Sierra](https://sierra.ai/blog/poppy), [changelog](https://personalagentprotocol.org/docs/changelog))."
     }
    ],
    "url": "https://www.olahungerford.com/content-provenance/#poppy"

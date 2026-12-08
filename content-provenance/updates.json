@@ -58,7 +58,7 @@
    "date": "2026-12-01",
    "card": "poppy",
    "name": "Personal Agent Protocol",
-   "text": "Descope released poppy-agent 2.0.0, in which an approval records whether the user or the agent approved.",
+   "text": "poppy-agent 2.0.0 released, in which an approval records whether the user or the agent approved ([release](https://github.com/descope/poppy-agent/releases/tag/poppy-agent-v2.0.0)).",
    "url": "https://www.olahungerford.com/content-provenance/#poppy"
   },
   {
@@ -492,7 +492,7 @@
    "date": "2026-10-09",
    "card": "poppy",
    "name": "Personal Agent Protocol",
-   "text": "First draft, version 0.1, published.",
+   "text": "Sierra shared the first draft, version 0.1 ([Sierra](https://sierra.ai/blog/poppy), [changelog](https://personalagentprotocol.org/docs/changelog)).",
    "url": "https://www.olahungerford.com/content-provenance/#poppy"
   },
   {
