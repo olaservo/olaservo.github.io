@@ -5,25 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Experiment cards</title>
 <style>
-  body { font: 15px/1.5 system-ui, sans-serif; margin: 0; color: #222; background: #fff; }
-  header { padding: 12px 24px; border-bottom: 1px solid #ddd; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  :root { color-scheme: light; --fg: #222; --bg: #fff; --muted: #666; --border: #ddd; --head: #f4f4f4; --label: #f8f8f8; --code: #f2f2f2; --link: #0645ad; }
+  :root[data-theme=dark] { color-scheme: dark; --fg: #e4e4e4; --bg: #16181c; --muted: #9a9fa6; --border: #3a3e44; --head: #24272c; --label: #1e2125; --code: #2a2e33; --link: #8ab4f8; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme=light]) { color-scheme: dark; --fg: #e4e4e4; --bg: #16181c; --muted: #9a9fa6; --border: #3a3e44; --head: #24272c; --label: #1e2125; --code: #2a2e33; --link: #8ab4f8; }
+  }
+  body { font: 15px/1.5 system-ui, sans-serif; margin: 0; color: var(--fg); background: var(--bg); }
+  header { padding: 12px 24px; border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   header strong { margin-right: 12px; }
   header input[type=text] { width: 26em; padding: 4px 6px; }
+  #theme-label { margin-left: auto; }
   main { max-width: 960px; margin: 0 auto; padding: 16px 24px 64px; }
-  #status { color: #666; font-size: 13px; }
+  #status { color: var(--muted); font-size: 13px; }
   table { border-collapse: collapse; margin: 12px 0; font-size: 14px; }
-  th, td { border: 1px solid #ddd; padding: 4px 8px; vertical-align: top; text-align: left; }
-  th { background: #f4f4f4; }
-  table.card td:first-child { font-weight: 600; white-space: nowrap; background: #f8f8f8; }
+  th, td { border: 1px solid var(--border); padding: 4px 8px; vertical-align: top; text-align: left; }
+  th { background: var(--head); }
+  table.card td:first-child { font-weight: 600; white-space: nowrap; background: var(--label); }
   #index td:first-child { white-space: nowrap; }
-  code { font-size: 13px; background: #f2f2f2; padding: 0 3px; border-radius: 3px; }
-  pre { background: #f4f4f4; padding: 8px 12px; overflow-x: auto; }
+  code { font-size: 13px; background: var(--code); padding: 0 3px; border-radius: 3px; }
+  pre { background: var(--head); padding: 8px 12px; overflow-x: auto; }
   pre code { background: none; padding: 0; }
   #filter { padding: 4px 6px; width: 20em; }
-  .details { border-top: 1px solid #ddd; margin-top: 24px; }
+  .details { border-top: 1px solid var(--border); margin-top: 24px; }
   button { cursor: pointer; }
-  a { color: #0645ad; }
+  a { color: var(--link); }
 </style>
+<script>
+  // Set a saved light or dark choice before the page paints. With none saved, the CSS follows the system setting.
+  try { const t = localStorage.getItem('cards-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
 </head>
 <body>
 <header>
@@ -34,6 +44,7 @@
   <label><button id="pick" type="button">Open local folder</button>
     <input type="file" id="folder" webkitdirectory hidden></label>
   <span id="status"></span>
+  <label id="theme-label">Theme <select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
 </header>
 <main id="view"></main>
 <script>
@@ -232,6 +243,15 @@ async function load(how, arg) {
 }
 
 if (typeof document !== 'undefined') {
+  const theme = document.getElementById('theme');
+  theme.value = document.documentElement.dataset.theme || 'system';
+  theme.addEventListener('change', () => {
+    const root = document.documentElement;
+    try {
+      if (theme.value === 'system') { delete root.dataset.theme; localStorage.removeItem('cards-theme'); }
+      else { root.dataset.theme = theme.value; localStorage.setItem('cards-theme', theme.value); }
+    } catch (e) { if (theme.value === 'system') delete root.dataset.theme; else root.dataset.theme = theme.value; }
+  });
   const params = new URLSearchParams(location.search);
   src = params.get('src') || DEFAULT_SRC;
   const box = document.getElementById('repo');
