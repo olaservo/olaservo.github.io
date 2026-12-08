@@ -91,6 +91,8 @@ Where each effort in the guide posts its blog or announcements, with a feed wher
 - [OpenLineage](https://www.olahungerford.com/content-provenance/#openlineage)
   - News: https://openlineage.io/blog/
   - Feed: https://openlineage.io/blog/feed.json
+- [Personal Agent Protocol](https://www.olahungerford.com/content-provenance/#poppy)
+  - News: https://personalagentprotocol.org/docs/changelog
 - [Really Simple Licensing](https://www.olahungerford.com/content-provenance/#rsl)
   - News: https://rslstandard.org/press
 - [SOCAN](https://www.olahungerford.com/content-provenance/#socan)

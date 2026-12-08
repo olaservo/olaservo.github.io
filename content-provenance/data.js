@@ -908,7 +908,7 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/ai-robots-txt/ai.robots.txt/issues)",
   "discussion": "[GitHub discussions](https://github.com/ai-robots-txt/ai.robots.txt/discussions)",
   "meetings": "",
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "tags": [
    "type/project",
    "layer/permissions"
@@ -925,7 +925,7 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-11-16: [v2.2](https://github.com/ai-robots-txt/ai.robots.txt/releases/tag/v2.2) released with the `__usage_ai-training` token."
+    "text": "- 2026-12-06: [v2.3](https://github.com/ai-robots-txt/ai.robots.txt/releases/tag/v2.3) released. It adds GeneralRetrievalBot, Sofya bot and FreeSerpAIBot. It excludes `__usage_ai-training` from the generated server configs.\n- 2026-11-16: [v2.2](https://github.com/ai-robots-txt/ai.robots.txt/releases/tag/v2.2) released with the `__usage_ai-training` token."
    }
   ],
   "links": [
@@ -937,6 +937,10 @@ window.CARDS = [
    "aipref-training-token"
   ],
   "history": [
+   {
+    "date": "2026-12-06",
+    "text": "[v2.3](https://github.com/ai-robots-txt/ai.robots.txt/releases/tag/v2.3) released. It adds GeneralRetrievalBot, Sofya bot and FreeSerpAIBot. It excludes `__usage_ai-training` from the generated server configs."
+   },
    {
     "date": "2026-11-16",
     "text": "[v2.2](https://github.com/ai-robots-txt/ai.robots.txt/releases/tag/v2.2) released with the `__usage_ai-training` token."
@@ -1868,7 +1872,8 @@ window.CARDS = [
    "aims"
   ],
   "backlinks": [
-   "cawg"
+   "cawg",
+   "w3c-agentic-web-wg"
   ],
   "history": []
  },
@@ -1962,7 +1967,7 @@ window.CARDS = [
   "contribute": "[ext-auth issues](https://github.com/modelcontextprotocol/ext-auth/issues), [Authorization IG charter](https://modelcontextprotocol.io/community/interest-groups/auth)",
   "discussion": "[Discord #auth-ig](https://discord.com/channels/1358869848138059966/1360835991749001368)",
   "meetings": "[community calendar: auth-ig](https://meet.modelcontextprotocol.io/tag/auth-ig)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-07",
   "tags": [
    "type/specification",
    "venue/mcp",
@@ -1977,7 +1982,7 @@ window.CARDS = [
    },
    {
     "title": "Related",
-    "text": "- Written for corporate identity providers. The Authorization IG charter lists Okta, Entra ID, Ping and Keycloak.\n- The 2026-06-18 announcement names Anthropic, Microsoft and Okta as adopters."
+    "text": "- Written for corporate identity providers. The Authorization IG charter lists Okta, Entra ID, Ping and Keycloak.\n- The 2026-06-18 announcement names Anthropic, Microsoft and Okta as adopters.\n- A separate experimental extension, Workload Identity Federation, covers an MCP client that runs as a workload and acts as itself, not for a user. It gets an access token from a Workload Authorization Grant with no client registration ([ext-auth#42](https://github.com/modelcontextprotocol/ext-auth/pull/42), merged 2026-12-04)."
    },
    {
     "title": "Compare",
@@ -2280,7 +2285,7 @@ window.CARDS = [
   "contribute": "",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "tags": [
    "type/project",
    "layer/permissions",
@@ -2298,7 +2303,7 @@ window.CARDS = [
    },
    {
     "title": "In use",
-    "text": "- The [MCP service](https://docs.getfulltextresearch.com/latest/integrators/mcp-service) is at `https://mcp.prod.getft.io/mcp` and needs a GetFTR API key. Both tools are marked Available (docs read 2026-11-16)."
+    "text": "- The [MCP service](https://docs.getfulltextresearch.com/latest/integrators/mcp-service) is at `https://mcp.prod.getft.io/mcp` and needs a GetFTR API key. Both tools are marked Available (docs read 2026-11-16).\n- GetFTR has been integrated into the platform of Annals of Internal Medicine, the American College of Physicians journal, which is also a publisher partner ([GetFTR, 2026-12-04](https://www.getfulltextresearch.com/annals-of-internal-medicine))."
    },
    {
     "title": "History",
@@ -2596,7 +2601,7 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/webbotauth/draft-ietf-webbotauth-httpsig-protocol/issues)",
   "discussion": "[web-bot-auth mailing list](https://mailarchive.ietf.org/arch/browse/web-bot-auth/), [Zulip](https://zulip.ietf.org/#narrow/stream/webbotauth)",
   "meetings": "[meetings](https://datatracker.ietf.org/wg/webbotauth/meetings/)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "tags": [
    "type/group",
    "layer/identity",
@@ -2610,7 +2615,7 @@ window.CARDS = [
    },
    {
     "title": "Related",
-    "text": "- The draft charter for the [[w3c-agentic-web-wg]] says its Agent Identity work will build on this WG's mechanisms and coordinate on how HTTP-level agent identity relates to identity exposed to web pages ([draft charter](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html), checked 2026-11-24).\n- The charter of the OpenID Foundation's [[oidf-aauth-wg]] lists this WG among the groups it will coordinate with ([charter](https://openid.net/wg/aauth/charter/), checked 2026-12-01)."
+    "text": "- The draft charter for the [[w3c-agentic-web-wg]] says its Agent Identity work will build on this WG's mechanisms and coordinate on how HTTP-level agent identity relates to identity exposed to web pages ([draft charter](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html), checked 2026-11-24).\n- The charter of the OpenID Foundation's [[oidf-aauth-wg]] lists this WG among the groups it will coordinate with ([charter](https://openid.net/wg/aauth/charter/), checked 2026-12-01).\n- The [[poppy]] spec recommends a Web Bot Auth signature from a personal agent's operator, so a company's existing bot defenses can recognize it ([spec 1.1 draft](https://personalagentprotocol.org/docs/1.1/spec), read 2026-12-07)."
    },
    {
     "title": "Compare",
@@ -2629,6 +2634,7 @@ window.CARDS = [
    "ietf-aipref",
    "w3c-agentic-web-wg",
    "oidf-aauth-wg",
+   "poppy",
    "aims",
    "wikimedia",
    "ietf"
@@ -2644,6 +2650,7 @@ window.CARDS = [
    "ietf-aipref",
    "knight-georgetown-institute",
    "oidf-aauth-wg",
+   "poppy",
    "w3c-agentic-web-wg",
    "wikimedia"
   ],
@@ -2742,7 +2749,7 @@ window.CARDS = [
   "contribute": "[membership](https://iptc.org/participate/membership/)",
   "discussion": "[public discussion forums](https://iptc.org/about-iptc/working-groups/), [RightsML forum](https://groups.io/g/iptc-rightsml)",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "tags": [
    "type/organization",
    "layer/licensing",
@@ -2764,7 +2771,7 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-11-19: The new Controlled Vocabulary server took over the cv.iptc.org address, replacing the server launched in 2014 ([IPTC](https://iptc.org/news/new-controlled-vocabulary-server-now-live-at-cv-iptc-org/)). It publishes IPTC's NewsCodes, including Digital Source Type. IPTC says every vocabulary and concept keeps its identifier URI.\n- 2026-10-21: IPTC members voted at the IPTC Autumn Meeting 2026 to establish the Atomic News Working Group ([IPTC](https://iptc.org/news/iptc-launches-atomic-news-working-group/)). Its charter defines a news atom as \"the smallest storage and transport unit of news and journalism\". The group is to create a standard for machine-readable news in which each atom carries its own source, timestamp, attribution and context. Paul Kelly is to lead it."
+    "text": "- 2026-12-07: The IPTC News in JSON Working Group released ninjs 3.3, 2.4 and 1.8 ([IPTC](https://iptc.org/news/ninjs-iptcs-standard-for-news-in-json-updated-to-version-3-3/)). The IPTC Standards Committee approved all three versions at its Autumn Meeting in October 2026. They add a `contentDigitised` property for when content became digital, called `contentdigitised` in 1.8 and 2.4. They also add an `extensions` object on each rendition for a provider's own string values.\n- 2026-11-19: The new Controlled Vocabulary server took over the cv.iptc.org address, replacing the server launched in 2014 ([IPTC](https://iptc.org/news/new-controlled-vocabulary-server-now-live-at-cv-iptc-org/)). It publishes IPTC's NewsCodes, including Digital Source Type. IPTC says every vocabulary and concept keeps its identifier URI.\n- 2026-10-21: IPTC members voted at the IPTC Autumn Meeting 2026 to establish the Atomic News Working Group ([IPTC](https://iptc.org/news/iptc-launches-atomic-news-working-group/)). Its charter defines a news atom as \"the smallest storage and transport unit of news and journalism\". The group is to create a standard for machine-readable news in which each atom carries its own source, timestamp, attribution and context. Paul Kelly is to lead it."
    }
   ],
   "links": [
@@ -2782,6 +2789,10 @@ window.CARDS = [
    "w3c-odrl"
   ],
   "history": [
+   {
+    "date": "2026-12-07",
+    "text": "The IPTC News in JSON Working Group released ninjs 3.3, 2.4 and 1.8 ([IPTC](https://iptc.org/news/ninjs-iptcs-standard-for-news-in-json-updated-to-version-3-3/)). The IPTC Standards Committee approved all three versions at its Autumn Meeting in October 2026. They add a `contentDigitised` property for when content became digital, called `contentdigitised` in 1.8 and 2.4. They also add an `extensions` object on each rendition for a provider's own string values."
+   },
    {
     "date": "2026-11-19",
     "text": "The new Controlled Vocabulary server took over the cv.iptc.org address, replacing the server launched in 2014 ([IPTC](https://iptc.org/news/new-controlled-vocabulary-server-now-live-at-cv-iptc-org/)). It publishes IPTC's NewsCodes, including Digital Source Type. IPTC says every vocabulary and concept keeps its identifier URI."
@@ -3095,11 +3106,11 @@ window.CARDS = [
   "news": [],
   "feed": [],
   "part_of": "mcp",
-  "status": "In preview since 2025-09-08; registry release [v1.8.21](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.21) dated 2026-11-27",
+  "status": "In preview since 2025-09-08; registry release [v1.8.22](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.22) dated 2026-12-06",
   "contribute": "[registry issues](https://github.com/modelcontextprotocol/registry/issues), [Registry WG charter](https://modelcontextprotocol.io/community/working-groups/registry)",
   "discussion": "[Discord #registry-dev](https://discord.gg/modelcontextprotocol), [registry discussions](https://github.com/modelcontextprotocol/registry/discussions)",
   "meetings": "[community calendar: registry-dev](https://meet.modelcontextprotocol.io/tag/registry-dev)",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
    "type/project",
    "venue/mcp",
@@ -3605,11 +3616,11 @@ window.CARDS = [
   "news": [],
   "feed": [],
   "part_of": "",
-  "status": "Launched 2026-11-24; weekly meetings from 2026-11-30, where adopting the AAuth Protocol, AAuth Budgets and HTTP Signature Keys drafts was on the agenda; Implementers Drafts planned from Q1 2027 (HTTP Signature Keys) and Q2 2027 (AAuth Protocol)",
+  "status": "Launched 2026-11-24; adopted six drafts at its first meeting on 2026-11-30, each in its own repository under the openid organization; Implementers Drafts planned from Q1 2027 (HTTP Signature Keys) and Q2 2027 (AAuth Protocol)",
   "contribute": "[GitHub](https://github.com/openid/aauth)",
   "discussion": "[mailing list](https://lists.openid.net/mailman/listinfo/openid-specs-aauth)",
   "meetings": "[meeting agendas](https://github.com/openid/aauth/tree/main/meetings)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "tags": [
    "type/group",
    "layer/identity"
@@ -3622,7 +3633,7 @@ window.CARDS = [
    },
    {
     "title": "Related",
-    "text": "- The charter puts payment protocols, agent runtime and model behavior, and changes to OAuth 2.0, OpenID Connect and HTTP Message Signatures (RFC 9421) out of scope.\n- The AAuth drafts started at the [[ietf]] as individual drafts by Dick Hardt, such as [draft-hardt-oauth-aauth-protocol](https://datatracker.ietf.org/doc/draft-hardt-oauth-aauth-protocol/). The announcement says the working group will decide whether to adopt them."
+    "text": "- The charter puts payment protocols, agent runtime and model behavior, and changes to OAuth 2.0, OpenID Connect and HTTP Message Signatures (RFC 9421) out of scope.\n- Two of the adopted drafts reach past the core protocol. AAuth Rich Resource Requests (R3) expresses authorization in [[mcp]], OpenAPI, gRPC and GraphQL vocabularies, and AAuth Events delivers events to agents through their agent provider ([resources](https://github.com/openid/aauth/blob/main/resources.md), read 2026-12-07).\n- The AAuth drafts started at the [[ietf]] as individual drafts by Dick Hardt, such as [draft-hardt-oauth-aauth-protocol](https://datatracker.ietf.org/doc/draft-hardt-oauth-aauth-protocol/). The announcement says the working group will decide whether to adopt them."
    },
    {
     "title": "Compare",
@@ -3630,7 +3641,7 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-11-30: First meeting, with adoption of the AAuth Protocol, AAuth Budgets and HTTP Signature Keys drafts on the agenda ([agenda](https://github.com/openid/aauth/tree/main/meetings/2026-11-30)).\n- 2026-11-24: The OpenID Foundation announced the working group ([announcement](https://openid.net/announcing-the-agent-auth-aauth-working-group/))."
+    "text": "- 2026-11-30: First meeting. The group adopted AAuth Protocol, OpenID Signature Keys, AAuth Supervision, AAuth Events, AAuth Rich Resource Requests (R3) and AAuth Budgets. AAuth Bootstrap Guidance was contributed and not adopted ([resources](https://github.com/openid/aauth/blob/main/resources.md), [meeting](https://github.com/openid/aauth/tree/main/meetings/2026-11-30)).\n- 2026-11-24: The OpenID Foundation announced the working group ([announcement](https://openid.net/announcing-the-agent-auth-aauth-working-group/))."
    }
   ],
   "links": [
@@ -3644,12 +3655,13 @@ window.CARDS = [
    "aaif-identity-trust-wg"
   ],
   "backlinks": [
-   "ietf-web-bot-auth"
+   "ietf-web-bot-auth",
+   "poppy"
   ],
   "history": [
    {
     "date": "2026-11-30",
-    "text": "First meeting, with adoption of the AAuth Protocol, AAuth Budgets and HTTP Signature Keys drafts on the agenda ([agenda](https://github.com/openid/aauth/tree/main/meetings/2026-11-30))."
+    "text": "First meeting. The group adopted AAuth Protocol, OpenID Signature Keys, AAuth Supervision, AAuth Events, AAuth Rich Resource Requests (R3) and AAuth Budgets. AAuth Bootstrap Guidance was contributed and not adopted ([resources](https://github.com/openid/aauth/blob/main/resources.md), [meeting](https://github.com/openid/aauth/tree/main/meetings/2026-11-30))."
    },
    {
     "date": "2026-11-24",
@@ -3795,6 +3807,85 @@ window.CARDS = [
    {
     "date": "2026-10-31",
     "text": "Built-in OpenTelemetry tracing and metrics merged for the TypeScript SDK, not yet released."
+   }
+  ]
+ },
+ {
+  "id": "poppy",
+  "name": "Personal Agent Protocol",
+  "aliases": [
+   "Poppy"
+  ],
+  "type": "specification",
+  "website": "https://personalagentprotocol.org",
+  "news": [
+   "https://personalagentprotocol.org/docs/changelog"
+  ],
+  "feed": [],
+  "part_of": "",
+  "status": "Version 1.0 published 2026-11-14; draft 1.1 in progress, with agent version lists and terms of service links merged 2026-12-02; no foundation or standards body named",
+  "contribute": "[GitHub issues](https://github.com/personal-agent-protocol/personal-agent-protocol/issues)",
+  "discussion": "",
+  "meetings": "",
+  "updated": "2026-12-07",
+  "tags": [
+   "type/specification",
+   "layer/identity",
+   "layer/permissions"
+  ],
+  "summary": "Open protocol, published by Sierra, for how a personal agent acting for one user identifies itself to a company, signs the user in and works through the company's APIs, website and company agent. A company decides which personal agents it accepts, whether they may work signed out and what they may do. The agent identifies itself with an OAuth client metadata document and signs each request with a Session JWT. The spec recommends a [[ietf-web-bot-auth]] signature so that a company's existing bot defenses can recognize the agent's operator ([spec 1.1 draft](https://personalagentprotocol.org/docs/1.1/spec)).",
+  "sections": [
+   {
+    "title": "Topics",
+    "text": "- **Telling a company which agent is acting**: a personal agent's `client_id` is an HTTPS URL for its metadata document, which lists the keys it signs with. Until the user signs in, the company sees only a pseudonymous user ID that is different at each company.\n- **Recognizing agents at the bot defenses**: the spec recommends a Web Bot Auth operator signature on requests. It says a verified operator signature does not verify the session, authorize account access or decide whether the company accepts the request.\n- **Choosing what agents may do**: the company decides whether agents may work signed out or must sign the user in, which personal agents to accept, and which channels to offer.\n- **Linking terms of service**: draft 1.1 adds an optional `tos_uri` to API and company agent entries, linking human-readable terms ([#110](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/110)). The spec says linking the terms is not acceptance."
+   },
+   {
+    "title": "Related",
+    "text": "- Its UCP extension hands carts, checkout and payment to [[ucp]], while this protocol identifies the agent and signs the user in ([extension](https://personalagentprotocol.org/docs/extensions/ucp)). Sierra's 1.0 announcement says Shopify co-authored the commerce extension ([Sierra](https://sierra.ai/blog/releasing-poppy)).\n- Sierra announced the first draft with Meta, Genesys, Instinct, NiCE, Rocket, Shopify, Stripe and Walmart as design partners ([Sierra](https://sierra.ai/blog/poppy))."
+   },
+   {
+    "title": "Compare",
+    "text": "- [[oidf-aauth-wg]] also covers an agent proving who it is and whom it acts for, across organizations. Neither names the other (searched 2026-12-07).\n- The Agent Identity deliverable of the [[w3c-agentic-web-wg]] would tell a page that an agent acts for a user. The draft charter does not name this protocol (searched 2026-12-07)."
+   },
+   {
+    "title": "In use",
+    "text": "- [poppy-agent 2.0.0](https://github.com/descope/poppy-agent/releases/tag/poppy-agent-v2.0.0) (2026-12-01), Descope's TypeScript SDK for personal agents, implementing version 3 of the Operations extension."
+   },
+   {
+    "title": "History",
+    "text": "- 2026-12-02: Draft 1.1 merged optional version lists in the agent's metadata document ([#106](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/106)) and `tos_uri` links to terms of service ([#110](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/110)).\n- 2026-12-01: Descope released poppy-agent 2.0.0, in which an approval records whether the user or the agent approved.\n- 2026-11-14: Version 1.0 published ([changelog](https://personalagentprotocol.org/docs/changelog)).\n- 2026-10-09: First draft, version 0.1, published."
+   }
+  ],
+  "links": [
+   "ietf-web-bot-auth",
+   "ucp",
+   "oidf-aauth-wg",
+   "w3c-agentic-web-wg"
+  ],
+  "compares": [
+   "oidf-aauth-wg",
+   "w3c-agentic-web-wg"
+  ],
+  "backlinks": [
+   "ietf-web-bot-auth",
+   "ucp"
+  ],
+  "history": [
+   {
+    "date": "2026-12-02",
+    "text": "Draft 1.1 merged optional version lists in the agent's metadata document ([#106](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/106)) and `tos_uri` links to terms of service ([#110](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/110))."
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Descope released poppy-agent 2.0.0, in which an approval records whether the user or the agent approved."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Version 1.0 published ([changelog](https://personalagentprotocol.org/docs/changelog))."
+   },
+   {
+    "date": "2026-10-09",
+    "text": "First draft, version 0.1, published."
    }
   ]
  },
@@ -4134,11 +4225,11 @@ window.CARDS = [
   "news": [],
   "feed": [],
   "part_of": "mcp",
-  "status": "Final 2026-09-13; Beta under SEP-3392; ext-skills v0.1.0 tagged 2026-11-20; public beta in Claude and Claude Code since 2026-11-24; supported in agentgateway v1.8.0 (2026-12-01)",
+  "status": "Final 2026-09-13; Beta under SEP-3392; ext-skills v0.1.0 tagged 2026-11-20",
   "contribute": "[ext-skills issues](https://github.com/modelcontextprotocol/ext-skills/issues)",
   "discussion": "[Discord #skills-over-mcp-wg](https://discord.com/channels/1358869848138059966/1464745826629976084)",
   "meetings": "[community calendar: skills-over-mcp-wg](https://meet.modelcontextprotocol.io/tag/skills-over-mcp-wg)",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
    "type/specification",
    "venue/mcp",
@@ -4160,11 +4251,11 @@ window.CARDS = [
    },
    {
     "title": "In use",
-    "text": "- [ext-skills v0.1.0](https://github.com/modelcontextprotocol/ext-skills/releases/tag/v0.1.0) (2026-11-20), a GitHub pre-release: the Beta specification with a JSON Schema and TypeScript types, against MCP base revision 2026-07-28.\n- [Claude and Claude Code](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) (2026-11-24): public beta, on by default for Pro, Max and Ultra plans and available to Team plans once an admin enables it.\n- [GitHub MCP Server v2.2.0](https://github.com/github/github-mcp-server/releases/tag/v2.2.0) (2026-11-16) serves skills filtered to the tools on each connection.\n- [Context7 MCP 4.9.0](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.0) (2026-11-26): the hosted server serves the skills a teamspace installed in the Context7 dashboard.\n- [agentgateway v1.8.0](https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0) (2026-12-01) supports the extension, including across multiplexed targets."
+    "text": "- [ext-skills v0.1.0](https://github.com/modelcontextprotocol/ext-skills/releases/tag/v0.1.0) (2026-11-20), a GitHub pre-release: the Beta specification with a JSON Schema and TypeScript types, against MCP base revision 2026-07-28.\n- The ext-skills [implementations list](https://github.com/modelcontextprotocol/ext-skills/blob/main/docs/implementations.md) tracks SDKs, servers, gateways and hosts that implement the extension, and the MCP [extension support matrix](https://modelcontextprotocol.io/extensions/client-matrix) shows which clients support it (read 2026-12-07)."
    },
    {
     "title": "History",
-    "text": "- 2026-12-01: agentgateway v1.8.0 released with support for the extension, including across multiplexed targets ([agentgateway#4490](https://github.com/agentgateway/agentgateway/pull/4490)).\n- 2026-11-24: Anthropic put Skills over MCP into public beta in Claude and Claude Code ([announcement](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)).\n- 2026-11-20: agentgateway merged initial support for the extension, without multiplexing ([agentgateway#4214](https://github.com/agentgateway/agentgateway/pull/4214)).\n- 2026-11-20: ext-skills v0.1.0, the first tagged release, at Beta stage.\n- 2026-09-13: SEP-2640 marked Final."
+    "text": "- 2026-11-20: ext-skills v0.1.0, the first tagged release, at Beta stage.\n- 2026-09-13: SEP-2640 marked Final."
    }
   ],
   "links": [
@@ -4179,18 +4270,6 @@ window.CARDS = [
    "mcp"
   ],
   "history": [
-   {
-    "date": "2026-12-01",
-    "text": "agentgateway v1.8.0 released with support for the extension, including across multiplexed targets ([agentgateway#4490](https://github.com/agentgateway/agentgateway/pull/4490))."
-   },
-   {
-    "date": "2026-11-24",
-    "text": "Anthropic put Skills over MCP into public beta in Claude and Claude Code ([announcement](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more))."
-   },
-   {
-    "date": "2026-11-20",
-    "text": "agentgateway merged initial support for the extension, without multiplexing ([agentgateway#4214](https://github.com/agentgateway/agentgateway/pull/4214))."
-   },
    {
     "date": "2026-11-20",
     "text": "ext-skills v0.1.0, the first tagged release, at Beta stage."
@@ -4213,11 +4292,11 @@ window.CARDS = [
   "news": [],
   "feed": [],
   "part_of": "mcp",
-  "status": "Closed without merging 2026-11-08; the author plans to take it to the Core Primitives WG on 2026-11-23",
+  "status": "Closed without merging 2026-11-08. On 2026-12-07 the Core Primitives WG proposed drafting a problem statement and proposal in the WG, then signing up to present it to the core maintainers",
   "contribute": "[Core Primitives WG repository](https://github.com/modelcontextprotocol/core-primitives-wg)",
   "discussion": "[Discord #core-primitives-wg](https://discord.gg/modelcontextprotocol)",
   "meetings": "[community calendar: core-primitives-wg](https://meet.modelcontextprotocol.io/tag/core-primitives-wg)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "tags": [
    "type/specification",
    "venue/mcp",
@@ -4241,7 +4320,7 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-11-08: Closed without merging.\n- 2026-09-04: Revised."
+    "text": "- 2026-12-07: The Core Primitives WG discussed it and proposed drafting a problem statement and proposal in the WG, then signing up to present it to the core maintainers.\n- 2026-11-08: Closed without merging.\n- 2026-09-04: Revised."
    }
   ],
   "links": [
@@ -4267,6 +4346,10 @@ window.CARDS = [
    "wikimedia"
   ],
   "history": [
+   {
+    "date": "2026-12-07",
+    "text": "The Core Primitives WG discussed it and proposed drafting a problem statement and proposal in the WG, then signing up to present it to the core maintainers."
+   },
    {
     "date": "2026-11-08",
     "text": "Closed without merging."
@@ -4736,7 +4819,7 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/Universal-Commerce-Protocol/ucp/issues)",
   "discussion": "[GitHub discussions](https://github.com/Universal-Commerce-Protocol/ucp/discussions)",
   "meetings": "",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
    "type/specification",
    "layer/payments"
@@ -4748,21 +4831,31 @@ window.CARDS = [
     "text": "- **Cross-merchant commerce**: agent commerce across merchants, compared with [[acp]] in [[aaif-agentic-commerce-wg]]."
    },
    {
+    "title": "Related",
+    "text": "- [[poppy]] has a UCP extension: Poppy identifies the personal agent and signs the user in, and UCP handles carts, checkout and payment ([extension](https://personalagentprotocol.org/docs/extensions/ucp), read 2026-12-07)."
+   },
+   {
     "title": "History",
-    "text": "- 2026-11-20: Nominations opened for Regional Domain Working Groups for APAC, EMEA and LATAM, sponsored by the Shopping and Payments Tech Councils. Each runs for eight weeks after the Governing Council approves its charter and roster ([ucp#1120](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1120)).\n- 2026-11-14: Nominations opened until 2026-11-27 for the [B2B Procurement](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1094) and [Local Services](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1093) Tech Councils.\n- 2026-11-11: Shopify [deprecated](https://shopify.dev/changelog/posts/storefront-mcp-policies-and-faqs-tool-is-being-deprecated-in-favor-of-ucp-mcp-ask-tool) its Storefront MCP `search_shop_policies_and_faqs` tool in favour of the UCP MCP `ask_business` tool, with migration due by 2027-01-15.\n- 2026-11-05: The Governing Council approved the B2B Procurement Tech Council charter ([ucp#947](https://github.com/Universal-Commerce-Protocol/ucp/issues/947)).\n- 2026-11-04: The Governing Council approved the Local Services Tech Council charter ([ucp#922](https://github.com/Universal-Commerce-Protocol/ucp/issues/922)).\n- 2026-08-25: Release v2026-08-25.\n- 2026-04-28: Stripe joined Google and Shopify on the Governing Council."
+    "text": "- 2026-12-01: A feed capability (`dev.ucp.common.feed`) lets a business publish its catalog as point-in-time files, such as a daily base feed and an hourly price feed, for platforms to index offline ([ucp#866](https://github.com/Universal-Commerce-Protocol/ucp/pull/866)).\n- 2026-11-20: Nominations opened for Regional Domain Working Groups for APAC, EMEA and LATAM, sponsored by the Shopping and Payments Tech Councils. Each runs for eight weeks after the Governing Council approves its charter and roster ([ucp#1120](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1120)).\n- 2026-11-14: Nominations opened until 2026-11-27 for the [B2B Procurement](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1094) and [Local Services](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1093) Tech Councils.\n- 2026-11-11: Shopify [deprecated](https://shopify.dev/changelog/posts/storefront-mcp-policies-and-faqs-tool-is-being-deprecated-in-favor-of-ucp-mcp-ask-tool) its Storefront MCP `search_shop_policies_and_faqs` tool in favour of the UCP MCP `ask_business` tool, with migration due by 2027-01-15.\n- 2026-11-05: The Governing Council approved the B2B Procurement Tech Council charter ([ucp#947](https://github.com/Universal-Commerce-Protocol/ucp/issues/947)).\n- 2026-11-04: The Governing Council approved the Local Services Tech Council charter ([ucp#922](https://github.com/Universal-Commerce-Protocol/ucp/issues/922)).\n- 2026-08-25: Release v2026-08-25.\n- 2026-04-28: Stripe joined Google and Shopify on the Governing Council."
    }
   ],
   "links": [
    "openattribution",
    "acp",
-   "aaif-agentic-commerce-wg"
+   "aaif-agentic-commerce-wg",
+   "poppy"
   ],
   "compares": [],
   "backlinks": [
    "aaif-agentic-commerce-wg",
-   "openattribution"
+   "openattribution",
+   "poppy"
   ],
   "history": [
+   {
+    "date": "2026-12-01",
+    "text": "A feed capability (`dev.ucp.common.feed`) lets a business publish its catalog as point-in-time files, such as a daily base feed and an hourly price feed, for platforms to index offline ([ucp#866](https://github.com/Universal-Commerce-Protocol/ucp/pull/866))."
+   },
    {
     "date": "2026-11-20",
     "text": "Nominations opened for Regional Domain Working Groups for APAC, EMEA and LATAM, sponsored by the Shopping and Payments Tech Councils. Each runs for eight weeks after the Governing Council approves its charter and roster ([ucp#1120](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1120))."
@@ -4854,11 +4947,11 @@ window.CARDS = [
   "news": [],
   "feed": [],
   "part_of": "w3c",
-  "status": "Draft charter in charter refinement ([w3c/strategy#576](https://github.com/w3c/strategy/issues/576)); accessibility, internationalization, privacy and security reviews completed by 2026-11-23, TAG review open ([w3ctag/design-reviews#1300](https://github.com/w3ctag/design-reviews/issues/1300)); Agent Identity, Agent Delegation and Agent Interaction Measurement explainers assigned 2026-11-12 for the end of November; WebMCP in origin trials, with a tools-ready signal added 2026-11-24",
+  "status": "Draft charter in charter refinement ([w3c/strategy#576](https://github.com/w3c/strategy/issues/576)), with its mission and Out of Scope list rewritten 2026-11-30 and its Scope made a closed list 2026-12-07; accessibility, internationalization, privacy and security reviews completed by 2026-11-23, TAG review open ([w3ctag/design-reviews#1300](https://github.com/w3ctag/design-reviews/issues/1300)); Agent Identity, Agent Delegation and Agent Interaction Measurement explainers assigned 2026-11-12 for the end of November; WebMCP in origin trials, with a tools-ready signal added 2026-11-24",
   "contribute": "[WebMCP issues](https://github.com/webmachinelearning/webmcp/issues), [Web Machine Learning Community Group](https://www.w3.org/community/webmachinelearning/)",
   "discussion": "[charter review issue](https://github.com/w3c/strategy/issues/576)",
   "meetings": "",
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "tags": [
    "type/group",
    "layer/identity",
@@ -4872,7 +4965,7 @@ window.CARDS = [
    },
    {
     "title": "Related",
-    "text": "- The draft charter lists crawler controls and content provenance as out of scope, and names [[ietf-aipref]] and [[c2pa]] as liaisons. It also names [[ietf-web-bot-auth]] and [[aaif]], and says it will coordinate with AAIF on how its specifications relate to MCP."
+    "text": "- The draft charter puts out of scope site-wide files or headers that tell crawlers and agents which pages they may fetch, such as robots.txt, and content provenance and disclosures. It names [[ietf-aipref]] and [[c2pa]] as liaisons, and says it will coordinate with C2PA where agents consume or produce content whose provenance matters. It also names [[ietf-web-bot-auth]], the [[dif]] Trusted AI Agents Working Group and [[aaif]], and says it will coordinate with AAIF on how its specifications relate to MCP ([draft charter](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html), read 2026-12-07).\n- Yoav Weiss, one of the proposed chairs, writes for Shopify Engineering that the platform still needs a way for agents to identify themselves. He says an agent in a cloud browser can sign its requests with Web Bot Auth, and an agent in the user's own browser has no safe place to keep a private key ([Shopify Engineering](https://shopify.engineering/webmcp), 2026-12-01)."
    },
    {
     "title": "In use",
@@ -4880,7 +4973,7 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-11-24: WebMCP added `waitForToolsUntil()`, which lets a page tell the browser when its tools are ready before the browser observes it ([webmcp#373](https://github.com/webmachinelearning/webmcp/pull/373)).\n- 2026-11-23: Accessibility review of the draft charter completed, after security on 2026-11-12 and internationalization and privacy on 2026-11-19. The TAG review is still open.\n- 2026-11-19: WebMCP replaced the `RegisteredTool` dictionary with a `Tool` interface keyed by a UUID, a breaking change ([webmcp#348](https://github.com/webmachinelearning/webmcp/pull/348)).\n- 2026-11-12: The Web Machine Learning Community Group assigned explainers for Agent Identity, Agent Delegation and Agent Interaction Measurement, due by the end of November so the charter can go to Advisory Committee review ([minutes](https://www.w3.org/2026/11/12-webmachinelearning-minutes.html)).\n- 2026-09-28: Charter review issue opened ([w3c/strategy#576](https://github.com/w3c/strategy/issues/576))."
+    "text": "- 2026-12-07: The draft charter made its Scope a closed list ([#944](https://github.com/w3c/charter-drafts/pull/944)) and defined agent, user agent, site capability and invocation ([#942](https://github.com/w3c/charter-drafts/pull/942)).\n- 2026-12-04: The draft charter added coordination with the Agent Identity Community Group, on agent identity and recorded delegation of authority ([#966](https://github.com/w3c/charter-drafts/pull/966)).\n- 2026-12-02: WebMCP merged an explainer for generic tool calling, with three API changes answering Mozilla's feedback ([webmcp#375](https://github.com/webmachinelearning/webmcp/pull/375)).\n- 2026-11-30: The draft charter's mission was rewritten around how web pages and installed web applications expose functionality to agents ([#938](https://github.com/w3c/charter-drafts/pull/938)), and its Out of Scope list was rewritten ([#950](https://github.com/w3c/charter-drafts/pull/950)).\n- 2026-11-24: WebMCP added `waitForToolsUntil()`, which lets a page tell the browser when its tools are ready before the browser observes it ([webmcp#373](https://github.com/webmachinelearning/webmcp/pull/373)).\n- 2026-11-23: Accessibility review of the draft charter completed, after security on 2026-11-12 and internationalization and privacy on 2026-11-19. The TAG review is still open.\n- 2026-11-19: WebMCP replaced the `RegisteredTool` dictionary with a `Tool` interface keyed by a UUID, a breaking change ([webmcp#348](https://github.com/webmachinelearning/webmcp/pull/348)).\n- 2026-11-12: The Web Machine Learning Community Group assigned explainers for Agent Identity, Agent Delegation and Agent Interaction Measurement, due by the end of November so the charter can go to Advisory Committee review ([minutes](https://www.w3.org/2026/11/12-webmachinelearning-minutes.html)).\n- 2026-09-28: Charter review issue opened ([w3c/strategy#576](https://github.com/w3c/strategy/issues/576))."
    }
   ],
   "links": [
@@ -4888,15 +4981,33 @@ window.CARDS = [
    "mcp",
    "ietf-aipref",
    "c2pa",
+   "dif",
    "aaif",
    "w3c"
   ],
   "compares": [],
   "backlinks": [
    "ietf-web-bot-auth",
+   "poppy",
    "w3c"
   ],
   "history": [
+   {
+    "date": "2026-12-07",
+    "text": "The draft charter made its Scope a closed list ([#944](https://github.com/w3c/charter-drafts/pull/944)) and defined agent, user agent, site capability and invocation ([#942](https://github.com/w3c/charter-drafts/pull/942))."
+   },
+   {
+    "date": "2026-12-04",
+    "text": "The draft charter added coordination with the Agent Identity Community Group, on agent identity and recorded delegation of authority ([#966](https://github.com/w3c/charter-drafts/pull/966))."
+   },
+   {
+    "date": "2026-12-02",
+    "text": "WebMCP merged an explainer for generic tool calling, with three API changes answering Mozilla's feedback ([webmcp#375](https://github.com/webmachinelearning/webmcp/pull/375))."
+   },
+   {
+    "date": "2026-11-30",
+    "text": "The draft charter's mission was rewritten around how web pages and installed web applications expose functionality to agents ([#938](https://github.com/w3c/charter-drafts/pull/938)), and its Out of Scope list was rewritten ([#950](https://github.com/w3c/charter-drafts/pull/950))."
+   },
    {
     "date": "2026-11-24",
     "text": "WebMCP added `waitForToolsUntil()`, which lets a page tell the browser when its tools are ready before the browser observes it ([webmcp#373](https://github.com/webmachinelearning/webmcp/pull/373))."
@@ -5115,7 +5226,7 @@ window.CARDS = [
   "contribute": "[GitHub](https://github.com/x402-foundation/x402)",
   "discussion": "[Slack and mailing lists](https://x402.org/get-involved/)",
   "meetings": "[meeting calendar](https://x402.org/get-involved/#calendar)",
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "tags": [
    "type/specification",
    "layer/payments"
@@ -5140,7 +5251,7 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-11-20: USDC became the default stablecoin on eight more EVM networks in the TypeScript, Go and Python SDKs ([x402#4337](https://github.com/x402-foundation/x402/pull/4337)).\n- 2026-11-19: AWS added AWS Billing to AgentCore payments for x402 products on AWS Marketplace ([AWS](https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/)).\n- 2026-11-18: Advisory [GHSA-5cgh-j82v-jvrj](https://github.com/x402-foundation/x402/security/advisories/GHSA-5cgh-j82v-jvrj) (moderate): the SDKs' batch-settlement voucher verifiers accepted signatures the settlement contract cannot recover, so a receiver could hold a voucher whose claim reverts. The advisory lists no patched version. The fixes merged in [x402#4316](https://github.com/x402-foundation/x402/pull/4316) and [x402#4319](https://github.com/x402-foundation/x402/pull/4319).\n- 2026-10-01: The Linux Foundation appointed Michael Hursta as Executive Director of the x402 Foundation.\n- 2026-07-14: x402 Foundation (Linux Foundation) operational."
+    "text": "- 2026-11-20: USDC became the default stablecoin on eight more EVM networks in the TypeScript, Go and Python SDKs ([x402#4337](https://github.com/x402-foundation/x402/pull/4337)).\n- 2026-11-19: Circle published its Funded Agent Index, which gave agents on seven models a USDC budget and tools paid through x402. Circle reports that across 21 tasks they passed 84.5% of task checks, against 53.7% without the budget. Its disclaimer says Circle's facilitator service verifies signed payment authorizations and does not confirm the scope of the agent's authority ([Circle](https://agentic-works.circle.com/experiments/funded-agent-index)).\n- 2026-11-19: AWS added AWS Billing to AgentCore payments for x402 products on AWS Marketplace ([AWS](https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/)).\n- 2026-11-18: Advisory [GHSA-5cgh-j82v-jvrj](https://github.com/x402-foundation/x402/security/advisories/GHSA-5cgh-j82v-jvrj) (moderate): the SDKs' batch-settlement voucher verifiers accepted signatures the settlement contract cannot recover, so a receiver could hold a voucher whose claim reverts. The advisory lists no patched version. The fixes merged in [x402#4316](https://github.com/x402-foundation/x402/pull/4316) and [x402#4319](https://github.com/x402-foundation/x402/pull/4319).\n- 2026-10-01: The Linux Foundation appointed Michael Hursta as Executive Director of the x402 Foundation.\n- 2026-07-14: x402 Foundation (Linux Foundation) operational."
    }
   ],
   "links": [
@@ -5165,6 +5276,10 @@ window.CARDS = [
    {
     "date": "2026-11-20",
     "text": "USDC became the default stablecoin on eight more EVM networks in the TypeScript, Go and Python SDKs ([x402#4337](https://github.com/x402-foundation/x402/pull/4337))."
+   },
+   {
+    "date": "2026-11-19",
+    "text": "Circle published its Funded Agent Index, which gave agents on seven models a USDC budget and tools paid through x402. Circle reports that across 21 tasks they passed 84.5% of task checks, against 53.7% without the budget. Its disclaimer says Circle's facilitator service verifies signed payment authorizations and does not confirm the scope of the agent's authority ([Circle](https://agentic-works.circle.com/experiments/funded-agent-index))."
    },
    {
     "date": "2026-11-19",
@@ -5232,4 +5347,4 @@ window.VOCAB = {
   "stage/boundary": "at the boundary"
  }
 };
-window.VERSION = "2026.12.6+79";
+window.VERSION = "2026.12.8+83";
