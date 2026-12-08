@@ -2,22 +2,85 @@
  "title": "Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View: updates",
  "description": "Dated events from the History section of each card, newest first.",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "as_of": "2026-12-06",
+ "as_of": "2026-12-08",
  "cards": "https://www.olahungerford.com/content-provenance/cards.json",
  "updates": [
   {
+   "date": "2026-12-07",
+   "card": "iptc",
+   "name": "IPTC",
+   "text": "The IPTC News in JSON Working Group released ninjs 3.3, 2.4 and 1.8 ([IPTC](https://iptc.org/news/ninjs-iptcs-standard-for-news-in-json-updated-to-version-3-3/)). The IPTC Standards Committee approved all three versions at its Autumn Meeting in October 2026. They add a `contentDigitised` property for when content became digital, called `contentdigitised` in 1.8 and 2.4. They also add an `extensions` object on each rendition for a provider's own string values.",
+   "url": "https://www.olahungerford.com/content-provenance/#iptc"
+  },
+  {
+   "date": "2026-12-07",
+   "card": "mcp-sep-3094-citations",
+   "name": "SEP-3094 Granular Citations",
+   "text": "The Core Primitives WG discussed it and proposed drafting a problem statement and proposal in the WG, then signing up to present it to the core maintainers.",
+   "url": "https://www.olahungerford.com/content-provenance/#mcp-sep-3094-citations"
+  },
+  {
+   "date": "2026-12-07",
+   "card": "w3c-agentic-web-wg",
+   "name": "W3C Agentic Web Working Group (proposed)",
+   "text": "The draft charter made its Scope a closed list ([#944](https://github.com/w3c/charter-drafts/pull/944)) and defined agent, user agent, site capability and invocation ([#942](https://github.com/w3c/charter-drafts/pull/942)).",
+   "url": "https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg"
+  },
+  {
+   "date": "2026-12-06",
+   "card": "ai-robots-txt",
+   "name": "ai.robots.txt",
+   "text": "[v2.3](https://github.com/ai-robots-txt/ai.robots.txt/releases/tag/v2.3) released. It adds GeneralRetrievalBot, Sofya bot and FreeSerpAIBot. It excludes `__usage_ai-training` from the generated server configs.",
+   "url": "https://www.olahungerford.com/content-provenance/#ai-robots-txt"
+  },
+  {
+   "date": "2026-12-04",
+   "card": "w3c-agentic-web-wg",
+   "name": "W3C Agentic Web Working Group (proposed)",
+   "text": "The draft charter added coordination with the Agent Identity Community Group, on agent identity and recorded delegation of authority ([#966](https://github.com/w3c/charter-drafts/pull/966)).",
+   "url": "https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg"
+  },
+  {
+   "date": "2026-12-02",
+   "card": "poppy",
+   "name": "Personal Agent Protocol",
+   "text": "Draft 1.1 merged optional version lists in the agent's metadata document ([#106](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/106)) and `tos_uri` links to terms of service ([#110](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/110)).",
+   "url": "https://www.olahungerford.com/content-provenance/#poppy"
+  },
+  {
+   "date": "2026-12-02",
+   "card": "w3c-agentic-web-wg",
+   "name": "W3C Agentic Web Working Group (proposed)",
+   "text": "WebMCP merged an explainer for generic tool calling, with three API changes answering Mozilla's feedback ([webmcp#375](https://github.com/webmachinelearning/webmcp/pull/375)).",
+   "url": "https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg"
+  },
+  {
    "date": "2026-12-01",
-   "card": "mcp-skills-extension",
-   "name": "SEP-2640 Skills Extension",
-   "text": "agentgateway v1.8.0 released with support for the extension, including across multiplexed targets ([agentgateway#4490](https://github.com/agentgateway/agentgateway/pull/4490)).",
-   "url": "https://www.olahungerford.com/content-provenance/#mcp-skills-extension"
+   "card": "poppy",
+   "name": "Personal Agent Protocol",
+   "text": "Descope released poppy-agent 2.0.0, in which an approval records whether the user or the agent approved.",
+   "url": "https://www.olahungerford.com/content-provenance/#poppy"
+  },
+  {
+   "date": "2026-12-01",
+   "card": "ucp",
+   "name": "Universal Commerce Protocol",
+   "text": "A feed capability (`dev.ucp.common.feed`) lets a business publish its catalog as point-in-time files, such as a daily base feed and an hourly price feed, for platforms to index offline ([ucp#866](https://github.com/Universal-Commerce-Protocol/ucp/pull/866)).",
+   "url": "https://www.olahungerford.com/content-provenance/#ucp"
   },
   {
    "date": "2026-11-30",
    "card": "oidf-aauth-wg",
    "name": "OpenID Foundation AAuth Working Group",
-   "text": "First meeting, with adoption of the AAuth Protocol, AAuth Budgets and HTTP Signature Keys drafts on the agenda ([agenda](https://github.com/openid/aauth/tree/main/meetings/2026-11-30)).",
+   "text": "First meeting. The group adopted AAuth Protocol, OpenID Signature Keys, AAuth Supervision, AAuth Events, AAuth Rich Resource Requests (R3) and AAuth Budgets. AAuth Bootstrap Guidance was contributed and not adopted ([resources](https://github.com/openid/aauth/blob/main/resources.md), [meeting](https://github.com/openid/aauth/tree/main/meetings/2026-11-30)).",
    "url": "https://www.olahungerford.com/content-provenance/#oidf-aauth-wg"
+  },
+  {
+   "date": "2026-11-30",
+   "card": "w3c-agentic-web-wg",
+   "name": "W3C Agentic Web Working Group (proposed)",
+   "text": "The draft charter's mission was rewritten around how web pages and installed web applications expose functionality to agents ([#938](https://github.com/w3c/charter-drafts/pull/938)), and its Out of Scope list was rewritten ([#950](https://github.com/w3c/charter-drafts/pull/950)).",
+   "url": "https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg"
   },
   {
    "date": "2026-11-27",
@@ -63,13 +126,6 @@
   },
   {
    "date": "2026-11-24",
-   "card": "mcp-skills-extension",
-   "name": "SEP-2640 Skills Extension",
-   "text": "Anthropic put Skills over MCP into public beta in Claude and Claude Code ([announcement](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)).",
-   "url": "https://www.olahungerford.com/content-provenance/#mcp-skills-extension"
-  },
-  {
-   "date": "2026-11-24",
    "card": "w3c-agentic-web-wg",
    "name": "W3C Agentic Web Working Group (proposed)",
    "text": "WebMCP added `waitForToolsUntil()`, which lets a page tell the browser when its tools are ready before the browser observes it ([webmcp#373](https://github.com/webmachinelearning/webmcp/pull/373)).",
@@ -88,13 +144,6 @@
    "name": "MCP Financial Services Interest Group",
    "text": "Charter amended to problem-first scope and Working Group referrals ([#3572](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3572)). The earlier text listed \"source attribution, citation, and consent metadata\" and finance-specific extensions.",
    "url": "https://www.olahungerford.com/content-provenance/#mcp-fsig"
-  },
-  {
-   "date": "2026-11-20",
-   "card": "mcp-skills-extension",
-   "name": "SEP-2640 Skills Extension",
-   "text": "agentgateway merged initial support for the extension, without multiplexing ([agentgateway#4214](https://github.com/agentgateway/agentgateway/pull/4214)).",
-   "url": "https://www.olahungerford.com/content-provenance/#mcp-skills-extension"
   },
   {
    "date": "2026-11-20",
@@ -137,6 +186,13 @@
    "name": "W3C Agentic Web Working Group (proposed)",
    "text": "WebMCP replaced the `RegisteredTool` dictionary with a `Tool` interface keyed by a UUID, a breaking change ([webmcp#348](https://github.com/webmachinelearning/webmcp/pull/348)).",
    "url": "https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg"
+  },
+  {
+   "date": "2026-11-19",
+   "card": "x402",
+   "name": "x402",
+   "text": "Circle published its Funded Agent Index, which gave agents on seven models a USDC budget and tools paid through x402. Circle reports that across 21 tasks they passed 84.5% of task checks, against 53.7% without the budget. Its disclaimer says Circle's facilitator service verifies signed payment authorizations and does not confirm the scope of the agent's authority ([Circle](https://agentic-works.circle.com/experiments/funded-agent-index)).",
+   "url": "https://www.olahungerford.com/content-provenance/#x402"
   },
   {
    "date": "2026-11-19",
@@ -193,6 +249,13 @@
    "name": "Shared AI training robots.txt token",
    "text": "-01 posted.",
    "url": "https://www.olahungerford.com/content-provenance/#aipref-training-token"
+  },
+  {
+   "date": "2026-11-14",
+   "card": "poppy",
+   "name": "Personal Agent Protocol",
+   "text": "Version 1.0 published ([changelog](https://personalagentprotocol.org/docs/changelog)).",
+   "url": "https://www.olahungerford.com/content-provenance/#poppy"
   },
   {
    "date": "2026-11-14",
@@ -424,6 +487,13 @@
    "name": "Agent Plugins",
    "text": "Proposed to [[aaif]].",
    "url": "https://www.olahungerford.com/content-provenance/#agent-plugins"
+  },
+  {
+   "date": "2026-10-09",
+   "card": "poppy",
+   "name": "Personal Agent Protocol",
+   "text": "First draft, version 0.1, published.",
+   "url": "https://www.olahungerford.com/content-provenance/#poppy"
   },
   {
    "date": "2026-10-08",

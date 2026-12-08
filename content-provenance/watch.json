@@ -2,7 +2,7 @@
  "title": "Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View: watch list",
  "description": "Where each effort in the guide posts its blog or announcements, with a feed where it has one, and sources that have no card. A source with a card has the card's id under card.",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "as_of": "2026-12-06",
+ "as_of": "2026-12-08",
  "cards": "https://www.olahungerford.com/content-provenance/cards.json",
  "sources": [
   {
@@ -372,6 +372,16 @@
    "feed": [
     "https://openlineage.io/blog/feed.json"
    ]
+  },
+  {
+   "id": "poppy",
+   "name": "Personal Agent Protocol",
+   "card": "poppy",
+   "url": "https://www.olahungerford.com/content-provenance/#poppy",
+   "news": [
+    "https://personalagentprotocol.org/docs/changelog"
+   ],
+   "feed": []
   },
   {
    "id": "rsl",

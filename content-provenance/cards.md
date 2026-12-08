@@ -1,6 +1,6 @@
 # Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View
 
-Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (permissions, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-06. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
+Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (permissions, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-08. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
 
 Explorer for people: https://www.olahungerford.com/content-provenance/. The same cards as JSON: https://www.olahungerford.com/content-provenance/cards.json. Dated events across all cards: https://www.olahungerford.com/content-provenance/updates.md. What changed in the guide and when: https://www.olahungerford.com/content-provenance/changelog.md. Links between cards point at the card's heading in this file; each card also has an Id line.
 
@@ -540,7 +540,7 @@ Linked from: [Skills Marketplace](#skills-marketplace)
 - Contribute: [GitHub issues](https://github.com/ai-robots-txt/ai.robots.txt/issues)
 - Discussion: [GitHub discussions](https://github.com/ai-robots-txt/ai.robots.txt/discussions)
 - Tags: type/project, layer/permissions
-- Updated: 2026-12-05
+- Updated: 2026-12-08
 - Explorer: https://www.olahungerford.com/content-provenance/#ai-robots-txt
 
 Community list of AI-related crawlers "of all types, regardless of purpose" ([README](https://github.com/ai-robots-txt/ai.robots.txt#readme)), with generated robots.txt, Apache .htaccess, nginx, Caddy, HAProxy and lighttpd blocks. Since v2.2 its robots.txt also carries the `__usage_ai-training` group of the [Shared AI training robots.txt token](#aipref-training-token).
@@ -555,6 +555,7 @@ Community list of AI-related crawlers "of all types, regardless of purpose" ([RE
 
 #### History
 
+- 2026-12-06: [v2.3](https://github.com/ai-robots-txt/ai.robots.txt/releases/tag/v2.3) released. It adds GeneralRetrievalBot, Sofya bot and FreeSerpAIBot. It excludes `__usage_ai-training` from the generated server configs.
 - 2026-11-16: [v2.2](https://github.com/ai-robots-txt/ai.robots.txt/releases/tag/v2.2) released with the `__usage_ai-training` token.
 
 Linked from: [Shared AI training robots.txt token](#aipref-training-token)
@@ -1058,7 +1059,7 @@ Standards body for decentralized identifiers and verifiable credentials. Hosts [
 
 - [Agent Identity and Manifest Standard](#aims) builds on W3C DIDs and Verifiable Credentials. It names DIF only as the host of CAWG (searched 2026-11-15).
 
-Linked from: [Creator Assertions Working Group](#cawg)
+Linked from: [Creator Assertions Working Group](#cawg), [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg)
 
 ### Encypher
 
@@ -1112,7 +1113,7 @@ Linked from: [C2PA](#c2pa)
 - Discussion: [Discord #auth-ig](https://discord.com/channels/1358869848138059966/1360835991749001368)
 - Meetings: [community calendar: auth-ig](https://meet.modelcontextprotocol.io/tag/auth-ig)
 - Tags: type/specification, venue/mcp, layer/identity, layer/permissions
-- Updated: 2026-12-02
+- Updated: 2026-12-07
 - Explorer: https://www.olahungerford.com/content-provenance/#mcp-enterprise-managed-authorization
 
 An MCP authorization extension (`io.modelcontextprotocol/enterprise-managed-authorization`) that lets an organization's identity provider decide which MCP servers its users can reach. The user signs in once. The client exchanges that sign-in at the identity provider for an Identity Assertion JWT Authorization Grant (ID-JAG), and the MCP server's authorization server exchanges the grant for an access token.
@@ -1128,6 +1129,7 @@ An MCP authorization extension (`io.modelcontextprotocol/enterprise-managed-auth
 
 - Written for corporate identity providers. The Authorization IG charter lists Okta, Entra ID, Ping and Keycloak.
 - The 2026-06-18 announcement names Anthropic, Microsoft and Okta as adopters.
+- A separate experimental extension, Workload Identity Federation, covers an MCP client that runs as a workload and acts as itself, not for a user. It gets an access token from a Workload Authorization Grant with no client registration ([ext-auth#42](https://github.com/modelcontextprotocol/ext-auth/pull/42), merged 2026-12-04).
 
 #### Compare
 
@@ -1278,7 +1280,7 @@ Linked from: [CISAC](#cisac), [SOCAN](#socan), [STIM](#stim), [W3C TDM Reservati
 - News: https://www.getfulltextresearch.com/blog
 - Feed: https://www.getfulltextresearch.com/feed
 - Tags: type/project, layer/permissions, medium/text
-- Updated: 2026-12-02
+- Updated: 2026-12-08
 - Explorer: https://www.olahungerford.com/content-provenance/#getftr
 
 A service that asks the publisher whether a given user is entitled to a given article and returns a link to the right version. It is funded by participating publishers and free for discovery tools to integrate. Since January 2026 AI tools can call it over [Model Context Protocol](#mcp).
@@ -1296,6 +1298,7 @@ A service that asks the publisher whether a given user is entitled to a given ar
 #### In use
 
 - The [MCP service](https://docs.getfulltextresearch.com/latest/integrators/mcp-service) is at `https://mcp.prod.getft.io/mcp` and needs a GetFTR API key. Both tools are marked Available (docs read 2026-11-16).
+- GetFTR has been integrated into the platform of Annals of Internal Medicine, the American College of Physicians journal, which is also a publisher partner ([GetFTR, 2026-12-04](https://www.getfulltextresearch.com/annals-of-internal-medicine)).
 
 #### History
 
@@ -1446,7 +1449,7 @@ Linked from: [ai.robots.txt](#ai-robots-txt), [CC Signals](#cc-signals), [Cloudf
 - Discussion: [web-bot-auth mailing list](https://mailarchive.ietf.org/arch/browse/web-bot-auth/), [Zulip](https://zulip.ietf.org/#narrow/stream/webbotauth)
 - Meetings: [meetings](https://datatracker.ietf.org/wg/webbotauth/meetings/)
 - Tags: type/group, layer/identity, layer/permissions
-- Updated: 2026-12-04
+- Updated: 2026-12-07
 - Explorer: https://www.olahungerford.com/content-provenance/#ietf-web-bot-auth
 
 Signed bot traffic with RFC 9421 HTTP message signatures and a key directory at `/.well-known/http-message-signatures-directory`.
@@ -1459,6 +1462,7 @@ Signed bot traffic with RFC 9421 HTTP message signatures and a key directory at 
 
 - The draft charter for the [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg) says its Agent Identity work will build on this WG's mechanisms and coordinate on how HTTP-level agent identity relates to identity exposed to web pages ([draft charter](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html), checked 2026-11-24).
 - The charter of the OpenID Foundation's [OpenID Foundation AAuth Working Group](#oidf-aauth-wg) lists this WG among the groups it will coordinate with ([charter](https://openid.net/wg/aauth/charter/), checked 2026-12-01).
+- The [Personal Agent Protocol](#poppy) spec recommends a Web Bot Auth signature from a personal agent's operator, so a company's existing bot defenses can recognize it ([spec 1.1 draft](https://personalagentprotocol.org/docs/1.1/spec), read 2026-12-07).
 
 #### Compare
 
@@ -1472,7 +1476,7 @@ Signed bot traffic with RFC 9421 HTTP message signatures and a key directory at 
 
 - 2026-11-17: At IETF 127 ([session](https://datatracker.ietf.org/meeting/127/session/webbotauth), 16:30 in San Francisco, 00:30 UTC on 2026-11-18) the WG re-confirmed that tracking or reputation for sub-agents, sessions or end users is out of scope under the charter, in discussion of the Signed Agent Metadata and PACE proposals. The authors will update the httpsig-protocol draft to replace the `tag` parameter, define a minimal set of signed components and add signature-failure response headers ([minutes](https://datatracker.ietf.org/meeting/127/materials/minutes-127-webbotauth-00)).
 
-Linked from: [AAIF Identity and Trust WG](#aaif-identity-trust-wg), [Agent Identity and Manifest Standard](#aims), [IETF](#ietf), [IETF AI Preferences Working Group](#ietf-aipref), [Knight-Georgetown Institute](#knight-georgetown-institute), [OpenID Foundation AAuth Working Group](#oidf-aauth-wg), [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg), [Wikimedia](#wikimedia)
+Linked from: [AAIF Identity and Trust WG](#aaif-identity-trust-wg), [Agent Identity and Manifest Standard](#aims), [IETF](#ietf), [IETF AI Preferences Working Group](#ietf-aipref), [Knight-Georgetown Institute](#knight-georgetown-institute), [OpenID Foundation AAuth Working Group](#oidf-aauth-wg), [Personal Agent Protocol](#poppy), [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg), [Wikimedia](#wikimedia)
 
 ### Internet Licensing Collective
 
@@ -1529,7 +1533,7 @@ Linked from: [CISAC](#cisac), [GEMA](#gema), [Really Simple Licensing](#rsl)
 - Contribute: [membership](https://iptc.org/participate/membership/)
 - Discussion: [public discussion forums](https://iptc.org/about-iptc/working-groups/), [RightsML forum](https://groups.io/g/iptc-rightsml)
 - Tags: type/organization, layer/licensing, layer/permissions, layer/provenance, stage/trust, medium/image, medium/video
-- Updated: 2026-12-02
+- Updated: 2026-12-08
 - Explorer: https://www.olahungerford.com/content-provenance/#iptc
 
 News-media standards body. RightsML is a profile of [W3C ODRL](#w3c-odrl). Its photo metadata standard has a Data Mining property. [Creator Assertions Working Group](#cawg)'s metadata assertion can bind IPTC metadata to a C2PA manifest. With Project Origin it runs the Origin Verified News Publishers List for [C2PA](#c2pa) signing.
@@ -1547,6 +1551,7 @@ News-media standards body. RightsML is a profile of [W3C ODRL](#w3c-odrl). Its p
 
 #### History
 
+- 2026-12-07: The IPTC News in JSON Working Group released ninjs 3.3, 2.4 and 1.8 ([IPTC](https://iptc.org/news/ninjs-iptcs-standard-for-news-in-json-updated-to-version-3-3/)). The IPTC Standards Committee approved all three versions at its Autumn Meeting in October 2026. They add a `contentDigitised` property for when content became digital, called `contentdigitised` in 1.8 and 2.4. They also add an `extensions` object on each rendition for a provider's own string values.
 - 2026-11-19: The new Controlled Vocabulary server took over the cv.iptc.org address, replacing the server launched in 2014 ([IPTC](https://iptc.org/news/new-controlled-vocabulary-server-now-live-at-cv-iptc-org/)). It publishes IPTC's NewsCodes, including Digital Source Type. IPTC says every vocabulary and concept keeps its identifier URI.
 - 2026-10-21: IPTC members voted at the IPTC Autumn Meeting 2026 to establish the Atomic News Working Group ([IPTC](https://iptc.org/news/iptc-launches-atomic-news-working-group/)). Its charter defines a news atom as "the smallest storage and transport unit of news and journalism". The group is to create a standard for machine-readable news in which each atom carries its own source, timestamp, attribution and context. Paul Kelly is to lead it.
 
@@ -1706,14 +1711,14 @@ Linked from: [C2PA content credentials in MCP _meta](#mcp-c2pa-in-meta), [Model 
 - Id: mcp-registry
 - Also known as: server.json, Registry WG
 - Type: project
-- Status: In preview since 2025-09-08; registry release [v1.8.21](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.21) dated 2026-11-27
+- Status: In preview since 2025-09-08; registry release [v1.8.22](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.22) dated 2026-12-06
 - Website: https://modelcontextprotocol.io/registry/about
 - Part of: [Model Context Protocol](#mcp)
 - Contribute: [registry issues](https://github.com/modelcontextprotocol/registry/issues), [Registry WG charter](https://modelcontextprotocol.io/community/working-groups/registry)
 - Discussion: [Discord #registry-dev](https://discord.gg/modelcontextprotocol), [registry discussions](https://github.com/modelcontextprotocol/registry/discussions)
 - Meetings: [community calendar: registry-dev](https://meet.modelcontextprotocol.io/tag/registry-dev)
 - Tags: type/project, venue/mcp, layer/identity, topic/discovery, topic/quality
-- Updated: 2026-12-01
+- Updated: 2026-12-07
 - Explorer: https://www.olahungerford.com/content-provenance/#mcp-registry
 
 The official metadata catalog for publicly accessible MCP servers, run by the MCP Registry Working Group. Each entry is a `server.json` with the server's name, where to find it and how to run it.
@@ -1975,13 +1980,13 @@ Linked from: [Agent Identity and Manifest Standard](#aims), [Agentic Commerce Pr
 - Id: oidf-aauth-wg
 - Also known as: AAuth, Agent Auth
 - Type: group
-- Status: Launched 2026-11-24; weekly meetings from 2026-11-30, where adopting the AAuth Protocol, AAuth Budgets and HTTP Signature Keys drafts was on the agenda; Implementers Drafts planned from Q1 2027 (HTTP Signature Keys) and Q2 2027 (AAuth Protocol)
+- Status: Launched 2026-11-24; adopted six drafts at its first meeting on 2026-11-30, each in its own repository under the openid organization; Implementers Drafts planned from Q1 2027 (HTTP Signature Keys) and Q2 2027 (AAuth Protocol)
 - Website: https://openid.net/wg/aauth/
 - Contribute: [GitHub](https://github.com/openid/aauth)
 - Discussion: [mailing list](https://lists.openid.net/mailman/listinfo/openid-specs-aauth)
 - Meetings: [meeting agendas](https://github.com/openid/aauth/tree/main/meetings)
 - Tags: type/group, layer/identity
-- Updated: 2026-12-04
+- Updated: 2026-12-07
 - Explorer: https://www.olahungerford.com/content-provenance/#oidf-aauth-wg
 
 OpenID Foundation working group writing a protocol for agents that act for people across organizations. Its scope covers identifying an agent and the provider that issued its identity, with proof of possession on every request and no pre-registration or shared secrets, and asserting to a resource who the agent acts for. The charter names [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), [W3C](#w3c) and the [Model Context Protocol](#mcp) and A2A projects among the groups it will coordinate with ([charter](https://openid.net/wg/aauth/charter/)).
@@ -1994,6 +1999,7 @@ OpenID Foundation working group writing a protocol for agents that act for peopl
 #### Related
 
 - The charter puts payment protocols, agent runtime and model behavior, and changes to OAuth 2.0, OpenID Connect and HTTP Message Signatures (RFC 9421) out of scope.
+- Two of the adopted drafts reach past the core protocol. AAuth Rich Resource Requests (R3) expresses authorization in [Model Context Protocol](#mcp), OpenAPI, gRPC and GraphQL vocabularies, and AAuth Events delivers events to agents through their agent provider ([resources](https://github.com/openid/aauth/blob/main/resources.md), read 2026-12-07).
 - The AAuth drafts started at the [IETF](#ietf) as individual drafts by Dick Hardt, such as [draft-hardt-oauth-aauth-protocol](https://datatracker.ietf.org/doc/draft-hardt-oauth-aauth-protocol/). The announcement says the working group will decide whether to adopt them.
 
 #### Compare
@@ -2002,10 +2008,10 @@ OpenID Foundation working group writing a protocol for agents that act for peopl
 
 #### History
 
-- 2026-11-30: First meeting, with adoption of the AAuth Protocol, AAuth Budgets and HTTP Signature Keys drafts on the agenda ([agenda](https://github.com/openid/aauth/tree/main/meetings/2026-11-30)).
+- 2026-11-30: First meeting. The group adopted AAuth Protocol, OpenID Signature Keys, AAuth Supervision, AAuth Events, AAuth Rich Resource Requests (R3) and AAuth Budgets. AAuth Bootstrap Guidance was contributed and not adopted ([resources](https://github.com/openid/aauth/blob/main/resources.md), [meeting](https://github.com/openid/aauth/tree/main/meetings/2026-11-30)).
 - 2026-11-24: The OpenID Foundation announced the working group ([announcement](https://openid.net/announcing-the-agent-auth-aauth-working-group/)).
 
-Linked from: [IETF Web Bot Auth Working Group](#ietf-web-bot-auth)
+Linked from: [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), [Personal Agent Protocol](#poppy)
 
 ### OpenLineage
 
@@ -2086,6 +2092,51 @@ OpenTelemetry semantic conventions for MCP spans and metrics, and the SDKs that 
 - 2026-10-31: Built-in OpenTelemetry tracing and metrics merged for the TypeScript SDK, not yet released.
 
 Linked from: [AAIF Observability and Traceability WG](#aaif-observability-traceability-wg), [Content Telemetry](#content-telemetry), [Model Context Protocol](#mcp)
+
+### Personal Agent Protocol
+
+- Id: poppy
+- Also known as: Poppy
+- Type: specification
+- Status: Version 1.0 published 2026-11-14; draft 1.1 in progress, with agent version lists and terms of service links merged 2026-12-02; no foundation or standards body named
+- Website: https://personalagentprotocol.org
+- News: https://personalagentprotocol.org/docs/changelog
+- Contribute: [GitHub issues](https://github.com/personal-agent-protocol/personal-agent-protocol/issues)
+- Tags: type/specification, layer/identity, layer/permissions
+- Updated: 2026-12-07
+- Explorer: https://www.olahungerford.com/content-provenance/#poppy
+
+Open protocol, published by Sierra, for how a personal agent acting for one user identifies itself to a company, signs the user in and works through the company's APIs, website and company agent. A company decides which personal agents it accepts, whether they may work signed out and what they may do. The agent identifies itself with an OAuth client metadata document and signs each request with a Session JWT. The spec recommends a [IETF Web Bot Auth Working Group](#ietf-web-bot-auth) signature so that a company's existing bot defenses can recognize the agent's operator ([spec 1.1 draft](https://personalagentprotocol.org/docs/1.1/spec)).
+
+#### Topics
+
+- **Telling a company which agent is acting**: a personal agent's `client_id` is an HTTPS URL for its metadata document, which lists the keys it signs with. Until the user signs in, the company sees only a pseudonymous user ID that is different at each company.
+- **Recognizing agents at the bot defenses**: the spec recommends a Web Bot Auth operator signature on requests. It says a verified operator signature does not verify the session, authorize account access or decide whether the company accepts the request.
+- **Choosing what agents may do**: the company decides whether agents may work signed out or must sign the user in, which personal agents to accept, and which channels to offer.
+- **Linking terms of service**: draft 1.1 adds an optional `tos_uri` to API and company agent entries, linking human-readable terms ([#110](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/110)). The spec says linking the terms is not acceptance.
+
+#### Related
+
+- Its UCP extension hands carts, checkout and payment to [Universal Commerce Protocol](#ucp), while this protocol identifies the agent and signs the user in ([extension](https://personalagentprotocol.org/docs/extensions/ucp)). Sierra's 1.0 announcement says Shopify co-authored the commerce extension ([Sierra](https://sierra.ai/blog/releasing-poppy)).
+- Sierra announced the first draft with Meta, Genesys, Instinct, NiCE, Rocket, Shopify, Stripe and Walmart as design partners ([Sierra](https://sierra.ai/blog/poppy)).
+
+#### Compare
+
+- [OpenID Foundation AAuth Working Group](#oidf-aauth-wg) also covers an agent proving who it is and whom it acts for, across organizations. Neither names the other (searched 2026-12-07).
+- The Agent Identity deliverable of the [W3C Agentic Web Working Group (proposed)](#w3c-agentic-web-wg) would tell a page that an agent acts for a user. The draft charter does not name this protocol (searched 2026-12-07).
+
+#### In use
+
+- [poppy-agent 2.0.0](https://github.com/descope/poppy-agent/releases/tag/poppy-agent-v2.0.0) (2026-12-01), Descope's TypeScript SDK for personal agents, implementing version 3 of the Operations extension.
+
+#### History
+
+- 2026-12-02: Draft 1.1 merged optional version lists in the agent's metadata document ([#106](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/106)) and `tos_uri` links to terms of service ([#110](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/110)).
+- 2026-12-01: Descope released poppy-agent 2.0.0, in which an approval records whether the user or the agent approved.
+- 2026-11-14: Version 1.0 published ([changelog](https://personalagentprotocol.org/docs/changelog)).
+- 2026-10-09: First draft, version 0.1, published.
+
+Linked from: [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), [Universal Commerce Protocol](#ucp)
 
 ### Podcast Namespace
 
@@ -2270,14 +2321,14 @@ Linked from: [AI Catalog](#ai-catalog), [KBART](#kbart), [MCP Registry](#mcp-reg
 - Id: mcp-skills-extension
 - Also known as: SEP-2640, ext-skills
 - Type: specification
-- Status: Final 2026-09-13; Beta under SEP-3392; ext-skills v0.1.0 tagged 2026-11-20; public beta in Claude and Claude Code since 2026-11-24; supported in agentgateway v1.8.0 (2026-12-01)
+- Status: Final 2026-09-13; Beta under SEP-3392; ext-skills v0.1.0 tagged 2026-11-20
 - Website: https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2640
 - Part of: [Model Context Protocol](#mcp)
 - Contribute: [ext-skills issues](https://github.com/modelcontextprotocol/ext-skills/issues)
 - Discussion: [Discord #skills-over-mcp-wg](https://discord.com/channels/1358869848138059966/1464745826629976084)
 - Meetings: [community calendar: skills-over-mcp-wg](https://meet.modelcontextprotocol.io/tag/skills-over-mcp-wg)
 - Tags: type/specification, venue/mcp, layer/provenance, layer/licensing, stage/at-rest, topic/skills, medium/code
-- Updated: 2026-12-01
+- Updated: 2026-12-07
 - Explorer: https://www.olahungerford.com/content-provenance/#mcp-skills-extension
 
 Serves [Agent Skills](#agent-skills) over MCP. Each skill entry carries its `SKILL.md` frontmatter verbatim, including any `license`, and a manifest of its files with SHA-256 digests that a client checks when it reads them ([spec](https://github.com/modelcontextprotocol/ext-skills/blob/main/specification/beta/skills.mdx)).
@@ -2293,16 +2344,10 @@ Serves [Agent Skills](#agent-skills) over MCP. Each skill entry carries its `SKI
 #### In use
 
 - [ext-skills v0.1.0](https://github.com/modelcontextprotocol/ext-skills/releases/tag/v0.1.0) (2026-11-20), a GitHub pre-release: the Beta specification with a JSON Schema and TypeScript types, against MCP base revision 2026-07-28.
-- [Claude and Claude Code](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) (2026-11-24): public beta, on by default for Pro, Max and Ultra plans and available to Team plans once an admin enables it.
-- [GitHub MCP Server v2.2.0](https://github.com/github/github-mcp-server/releases/tag/v2.2.0) (2026-11-16) serves skills filtered to the tools on each connection.
-- [Context7 MCP 4.9.0](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.0) (2026-11-26): the hosted server serves the skills a teamspace installed in the Context7 dashboard.
-- [agentgateway v1.8.0](https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0) (2026-12-01) supports the extension, including across multiplexed targets.
+- The ext-skills [implementations list](https://github.com/modelcontextprotocol/ext-skills/blob/main/docs/implementations.md) tracks SDKs, servers, gateways and hosts that implement the extension, and the MCP [extension support matrix](https://modelcontextprotocol.io/extensions/client-matrix) shows which clients support it (read 2026-12-07).
 
 #### History
 
-- 2026-12-01: agentgateway v1.8.0 released with support for the extension, including across multiplexed targets ([agentgateway#4490](https://github.com/agentgateway/agentgateway/pull/4490)).
-- 2026-11-24: Anthropic put Skills over MCP into public beta in Claude and Claude Code ([announcement](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)).
-- 2026-11-20: agentgateway merged initial support for the extension, without multiplexing ([agentgateway#4214](https://github.com/agentgateway/agentgateway/pull/4214)).
 - 2026-11-20: ext-skills v0.1.0, the first tagged release, at Beta stage.
 - 2026-09-13: SEP-2640 marked Final.
 
@@ -2313,14 +2358,14 @@ Linked from: [Agent Plugins](#agent-plugins), [Agent Skills at-rest signing thre
 - Id: mcp-sep-3094-citations
 - Also known as: SEP-3094, #3094
 - Type: specification
-- Status: Closed without merging 2026-11-08; the author plans to take it to the Core Primitives WG on 2026-11-23
+- Status: Closed without merging 2026-11-08. On 2026-12-07 the Core Primitives WG proposed drafting a problem statement and proposal in the WG, then signing up to present it to the core maintainers
 - Website: https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3094
 - Part of: [Model Context Protocol](#mcp)
 - Contribute: [Core Primitives WG repository](https://github.com/modelcontextprotocol/core-primitives-wg)
 - Discussion: [Discord #core-primitives-wg](https://discord.gg/modelcontextprotocol)
 - Meetings: [community calendar: core-primitives-wg](https://meet.modelcontextprotocol.io/tag/core-primitives-wg)
 - Tags: type/specification, venue/mcp, layer/attribution, stage/in-transit, stage/after-delivery
-- Updated: 2026-12-04
+- Updated: 2026-12-07
 - Explorer: https://www.olahungerford.com/content-provenance/#mcp-sep-3094-citations
 
 Citations on tool results bound by CommonMark links in the text, each a flat schema.org CreativeWork, granularity via URL fragments, integrity deferred. A `citations.render` client capability.
@@ -2343,6 +2388,7 @@ Citations on tool results bound by CommonMark links in the text, each a flat sch
 
 #### History
 
+- 2026-12-07: The Core Primitives WG discussed it and proposed drafting a problem statement and proposal in the WG, then signing up to present it to the core maintainers.
 - 2026-11-08: Closed without merging.
 - 2026-09-04: Revised.
 
@@ -2599,7 +2645,7 @@ Linked from: [COUNTER Metrics](#counter), [NISO](#niso)
 - Contribute: [GitHub issues](https://github.com/Universal-Commerce-Protocol/ucp/issues)
 - Discussion: [GitHub discussions](https://github.com/Universal-Commerce-Protocol/ucp/discussions)
 - Tags: type/specification, layer/payments
-- Updated: 2026-12-01
+- Updated: 2026-12-07
 - Explorer: https://www.olahungerford.com/content-provenance/#ucp
 
 Merchant commerce protocol. [OpenAttribution.org](#openattribution) has an `org.openattribution.telemetry` vendor extension for it.
@@ -2608,8 +2654,13 @@ Merchant commerce protocol. [OpenAttribution.org](#openattribution) has an `org.
 
 - **Cross-merchant commerce**: agent commerce across merchants, compared with [Agentic Commerce Protocol](#acp) in [AAIF Agentic Commerce WG](#aaif-agentic-commerce-wg).
 
+#### Related
+
+- [Personal Agent Protocol](#poppy) has a UCP extension: Poppy identifies the personal agent and signs the user in, and UCP handles carts, checkout and payment ([extension](https://personalagentprotocol.org/docs/extensions/ucp), read 2026-12-07).
+
 #### History
 
+- 2026-12-01: A feed capability (`dev.ucp.common.feed`) lets a business publish its catalog as point-in-time files, such as a daily base feed and an hourly price feed, for platforms to index offline ([ucp#866](https://github.com/Universal-Commerce-Protocol/ucp/pull/866)).
 - 2026-11-20: Nominations opened for Regional Domain Working Groups for APAC, EMEA and LATAM, sponsored by the Shopping and Payments Tech Councils. Each runs for eight weeks after the Governing Council approves its charter and roster ([ucp#1120](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1120)).
 - 2026-11-14: Nominations opened until 2026-11-27 for the [B2B Procurement](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1094) and [Local Services](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1093) Tech Councils.
 - 2026-11-11: Shopify [deprecated](https://shopify.dev/changelog/posts/storefront-mcp-policies-and-faqs-tool-is-being-deprecated-in-favor-of-ucp-mcp-ask-tool) its Storefront MCP `search_shop_policies_and_faqs` tool in favour of the UCP MCP `ask_business` tool, with migration due by 2027-01-15.
@@ -2618,7 +2669,7 @@ Merchant commerce protocol. [OpenAttribution.org](#openattribution) has an `org.
 - 2026-08-25: Release v2026-08-25.
 - 2026-04-28: Stripe joined Google and Shopify on the Governing Council.
 
-Linked from: [AAIF Agentic Commerce WG](#aaif-agentic-commerce-wg), [OpenAttribution.org](#openattribution)
+Linked from: [AAIF Agentic Commerce WG](#aaif-agentic-commerce-wg), [OpenAttribution.org](#openattribution), [Personal Agent Protocol](#poppy)
 
 ### W3C
 
@@ -2647,13 +2698,13 @@ Linked from: [OpenID Foundation AAuth Working Group](#oidf-aauth-wg), [W3C Agent
 - Id: w3c-agentic-web-wg
 - Also known as: Agentic Web WG, WebMCP
 - Type: group
-- Status: Draft charter in charter refinement ([w3c/strategy#576](https://github.com/w3c/strategy/issues/576)); accessibility, internationalization, privacy and security reviews completed by 2026-11-23, TAG review open ([w3ctag/design-reviews#1300](https://github.com/w3ctag/design-reviews/issues/1300)); Agent Identity, Agent Delegation and Agent Interaction Measurement explainers assigned 2026-11-12 for the end of November; WebMCP in origin trials, with a tools-ready signal added 2026-11-24
+- Status: Draft charter in charter refinement ([w3c/strategy#576](https://github.com/w3c/strategy/issues/576)), with its mission and Out of Scope list rewritten 2026-11-30 and its Scope made a closed list 2026-12-07; accessibility, internationalization, privacy and security reviews completed by 2026-11-23, TAG review open ([w3ctag/design-reviews#1300](https://github.com/w3ctag/design-reviews/issues/1300)); Agent Identity, Agent Delegation and Agent Interaction Measurement explainers assigned 2026-11-12 for the end of November; WebMCP in origin trials, with a tools-ready signal added 2026-11-24
 - Website: https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html
 - Part of: [W3C](#w3c)
 - Contribute: [WebMCP issues](https://github.com/webmachinelearning/webmcp/issues), [Web Machine Learning Community Group](https://www.w3.org/community/webmachinelearning/)
 - Discussion: [charter review issue](https://github.com/w3c/strategy/issues/576)
 - Tags: type/group, layer/identity, topic/discovery
-- Updated: 2026-12-04
+- Updated: 2026-12-07
 - Explorer: https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg
 
 Proposed W3C working group on how AI agents interact with the web. Its Agent Identity deliverable would tell a page that an agent is acting for a user, and where appropriate which agent and for whom, building on [IETF Web Bot Auth Working Group](#ietf-web-bot-auth) and OAuth without duplicating them. Its first draft is WebMCP, a browser API (`document.modelContext`) that lets a page expose tools to agents, incubated in the Web Machine Learning Community Group. WebMCP is a W3C effort, separate from the [Model Context Protocol](#mcp) project. The draft charter names Heather Flanagan, Liad Yosef and Yoav Weiss as chairs.
@@ -2666,7 +2717,8 @@ Proposed W3C working group on how AI agents interact with the web. Its Agent Ide
 
 #### Related
 
-- The draft charter lists crawler controls and content provenance as out of scope, and names [IETF AI Preferences Working Group](#ietf-aipref) and [C2PA](#c2pa) as liaisons. It also names [IETF Web Bot Auth Working Group](#ietf-web-bot-auth) and [Agentic AI Foundation](#aaif), and says it will coordinate with AAIF on how its specifications relate to MCP.
+- The draft charter puts out of scope site-wide files or headers that tell crawlers and agents which pages they may fetch, such as robots.txt, and content provenance and disclosures. It names [IETF AI Preferences Working Group](#ietf-aipref) and [C2PA](#c2pa) as liaisons, and says it will coordinate with C2PA where agents consume or produce content whose provenance matters. It also names [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), the [Decentralized Identity Foundation](#dif) Trusted AI Agents Working Group and [Agentic AI Foundation](#aaif), and says it will coordinate with AAIF on how its specifications relate to MCP ([draft charter](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html), read 2026-12-07).
+- Yoav Weiss, one of the proposed chairs, writes for Shopify Engineering that the platform still needs a way for agents to identify themselves. He says an agent in a cloud browser can sign its requests with Web Bot Auth, and an agent in the user's own browser has no safe place to keep a private key ([Shopify Engineering](https://shopify.engineering/webmcp), 2026-12-01).
 
 #### In use
 
@@ -2675,13 +2727,17 @@ Proposed W3C working group on how AI agents interact with the web. Its Agent Ide
 
 #### History
 
+- 2026-12-07: The draft charter made its Scope a closed list ([#944](https://github.com/w3c/charter-drafts/pull/944)) and defined agent, user agent, site capability and invocation ([#942](https://github.com/w3c/charter-drafts/pull/942)).
+- 2026-12-04: The draft charter added coordination with the Agent Identity Community Group, on agent identity and recorded delegation of authority ([#966](https://github.com/w3c/charter-drafts/pull/966)).
+- 2026-12-02: WebMCP merged an explainer for generic tool calling, with three API changes answering Mozilla's feedback ([webmcp#375](https://github.com/webmachinelearning/webmcp/pull/375)).
+- 2026-11-30: The draft charter's mission was rewritten around how web pages and installed web applications expose functionality to agents ([#938](https://github.com/w3c/charter-drafts/pull/938)), and its Out of Scope list was rewritten ([#950](https://github.com/w3c/charter-drafts/pull/950)).
 - 2026-11-24: WebMCP added `waitForToolsUntil()`, which lets a page tell the browser when its tools are ready before the browser observes it ([webmcp#373](https://github.com/webmachinelearning/webmcp/pull/373)).
 - 2026-11-23: Accessibility review of the draft charter completed, after security on 2026-11-12 and internationalization and privacy on 2026-11-19. The TAG review is still open.
 - 2026-11-19: WebMCP replaced the `RegisteredTool` dictionary with a `Tool` interface keyed by a UUID, a breaking change ([webmcp#348](https://github.com/webmachinelearning/webmcp/pull/348)).
 - 2026-11-12: The Web Machine Learning Community Group assigned explainers for Agent Identity, Agent Delegation and Agent Interaction Measurement, due by the end of November so the charter can go to Advisory Committee review ([minutes](https://www.w3.org/2026/11/12-webmachinelearning-minutes.html)).
 - 2026-09-28: Charter review issue opened ([w3c/strategy#576](https://github.com/w3c/strategy/issues/576)).
 
-Linked from: [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), [W3C](#w3c)
+Linked from: [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), [Personal Agent Protocol](#poppy), [W3C](#w3c)
 
 ### W3C ODRL
 
@@ -2790,7 +2846,7 @@ Linked from: [IETF Web Bot Auth Working Group](#ietf-web-bot-auth), [Internet Li
 - Discussion: [Slack and mailing lists](https://x402.org/get-involved/)
 - Meetings: [meeting calendar](https://x402.org/get-involved/#calendar)
 - Tags: type/specification, layer/payments
-- Updated: 2026-11-23
+- Updated: 2026-12-07
 - Explorer: https://www.olahungerford.com/content-provenance/#x402
 
 HTTP 402 payments in headers, with schemes `exact`, `upto`, `auth-capture` and `batch-settlement` and transports for HTTP, MCP and A2A. Successor in spirit to L402 (Lightning). Sibling of [Agentic AI Foundation](#aaif) under the Linux Foundation, not part of it.
@@ -2816,6 +2872,7 @@ HTTP 402 payments in headers, with schemes `exact`, `upto`, `auth-capture` and `
 #### History
 
 - 2026-11-20: USDC became the default stablecoin on eight more EVM networks in the TypeScript, Go and Python SDKs ([x402#4337](https://github.com/x402-foundation/x402/pull/4337)).
+- 2026-11-19: Circle published its Funded Agent Index, which gave agents on seven models a USDC budget and tools paid through x402. Circle reports that across 21 tasks they passed 84.5% of task checks, against 53.7% without the budget. Its disclaimer says Circle's facilitator service verifies signed payment authorizations and does not confirm the scope of the agent's authority ([Circle](https://agentic-works.circle.com/experiments/funded-agent-index)).
 - 2026-11-19: AWS added AWS Billing to AgentCore payments for x402 products on AWS Marketplace ([AWS](https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/)).
 - 2026-11-18: Advisory [GHSA-5cgh-j82v-jvrj](https://github.com/x402-foundation/x402/security/advisories/GHSA-5cgh-j82v-jvrj) (moderate): the SDKs' batch-settlement voucher verifiers accepted signatures the settlement contract cannot recover, so a receiver could hold a voucher whose claim reverts. The advisory lists no patched version. The fixes merged in [x402#4316](https://github.com/x402-foundation/x402/pull/4316) and [x402#4319](https://github.com/x402-foundation/x402/pull/4319).
 - 2026-10-01: The Linux Foundation appointed Michael Hursta as Executive Director of the x402 Foundation.

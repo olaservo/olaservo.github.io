@@ -2,6 +2,18 @@
 
 Changes to the cards and the explorer, newest first. Dates are when the change was made in the source repo. The site is rebuilt from it afterwards.
 
+## 2026-12-08
+
+- The [ai.robots.txt](https://www.olahungerford.com/content-provenance/#ai-robots-txt) card records v2.3, released 2026-12-06, which adds GeneralRetrievalBot, Sofya bot and FreeSerpAIBot and excludes `__usage_ai-training` from the generated server configs.
+- The [GetFTR](https://www.olahungerford.com/content-provenance/#getftr) card lists GetFTR's integration on the Annals of Internal Medicine platform, announced 2026-12-04, under In use.
+- The [IPTC](https://www.olahungerford.com/content-provenance/#iptc) card records the 2026-12-07 release of ninjs 3.3, 2.4 and 1.8, which add a `contentDigitised` property and a rendition `extensions` object.
+
+## 2026-12-07
+
+- From the AAIF newsletter of 2026-12-07: the [OpenID Foundation AAuth Working Group](https://www.olahungerford.com/content-provenance/#oidf-aauth-wg) card records the six drafts adopted on 2026-11-30, and the [W3C Agentic Web Working Group (proposed)](https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg) card the rewritten mission, Out of Scope list and Scope of the draft charter, the WebMCP generic tool calling explainer and Shopify's post on agent identity. The [Universal Commerce Protocol](https://www.olahungerford.com/content-provenance/#ucp) card records the catalog feed capability, [x402](https://www.olahungerford.com/content-provenance/#x402) Circle's Funded Agent Index, [MCP Registry](https://www.olahungerford.com/content-provenance/#mcp-registry) release v1.8.22, [SEP-2640 Skills Extension](https://www.olahungerford.com/content-provenance/#mcp-skills-extension) links to the ext-skills implementations list and the extension support matrix in place of individual implementations, and [Enterprise-Managed Authorization](https://www.olahungerford.com/content-provenance/#mcp-enterprise-managed-authorization) the experimental Workload Identity Federation extension.
+- New card: [Personal Agent Protocol](https://www.olahungerford.com/content-provenance/#poppy), the Personal Agent Protocol, on how a personal agent identifies itself to a company and what the company lets it do. The [IETF Web Bot Auth Working Group](https://www.olahungerford.com/content-provenance/#ietf-web-bot-auth) and [Universal Commerce Protocol](https://www.olahungerford.com/content-provenance/#ucp) cards link to it.
+- The [SEP-3094 Granular Citations](https://www.olahungerford.com/content-provenance/#mcp-sep-3094-citations) card records the Core Primitives WG's 2026-12-07 plan to draft a problem statement and proposal in the WG, then present it to the core maintainers.
+
 ## 2026-12-06
 
 - The [IETF AI Preferences Working Group](https://www.olahungerford.com/content-provenance/#ietf-aipref) card records that the WG vocabulary draft was first posted as "Proposal for an Opt-Out Vocabulary", and the [Cloudflare Content Signals](https://www.olahungerford.com/content-provenance/#cloudflare-content-signals) card quotes its policy text, which calls restrictions expressed through content signals express reservations of rights under Article 4 of the EU text and data mining exception.
