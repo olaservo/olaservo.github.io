@@ -208,7 +208,7 @@ function showCard(slug, anchor) {
   const view = document.getElementById('view');
   if (!c) { view.innerHTML = `<p>No card named ${esc(slug)}. <a href="#/">All cards</a></p>`; return; }
   const i = cards.indexOf(c), prev = cards[i - 1], next = cards[i + 1];
-  const nav = `<p><a href="#/">All cards</a>${prev ? ` · <a href="#/${prev.slug}">Previous</a>` : ''}${next ? ` · <a href="#/${next.slug}">Next</a>` : ''}${
+  const nav = `<p><a href="#/">All cards</a>${prev ? ` · <a href="#/${prev.slug}">Newer</a>` : ''}${next ? ` · <a href="#/${next.slug}">Older</a>` : ''}${
     src ? ` · <a href="https://github.com/${repoOf()}/blob/${refOf()}/${c.path}" target="_blank" rel="noopener">On GitHub</a>` : ''}</p>`;
   view.innerHTML = nav + `<h1>${inline(c.title, c.path)}</h1>` + (c.card ? md(c.card, c.path, 'card') : '<p>This file has no card.</p>') +
     (c.details.trim() ? `<div class="details"><p><button id="more">Show details</button></p><div id="rest" hidden>${md(c.details, c.path)}</div></div>` : '');
@@ -234,7 +234,7 @@ async function load(how, arg) {
   const status = document.getElementById('status');
   status.textContent = 'Loading...';
   try {
-    cards = (how === 'folder' ? await loadFolder(arg) : await loadGitHub()).sort((a, b) => a.slug.localeCompare(b.slug));
+    cards = (how === 'folder' ? await loadFolder(arg) : await loadGitHub()).sort((a, b) => b.slug.localeCompare(a.slug));
     status.textContent = `${how === 'folder' ? 'Local folder' : src}: ${cards.length} files`;
     route();
   } catch (e) {
