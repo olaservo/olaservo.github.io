@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Experiment cards</title>
+<meta name="description" content="Experiment cards for the MCP progressive disclosure evals: each experiment's question, setup, results and limits.">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="For agents: the experiment files as Markdown">
 <style>
   :root { color-scheme: light; --fg: #222; --bg: #fff; --muted: #666; --border: #ddd; --head: #f4f4f4; --label: #f8f8f8; --code: #f2f2f2; --link: #0645ad; }
   :root[data-theme=dark] { color-scheme: dark; --fg: #e4e4e4; --bg: #16181c; --muted: #9a9fa6; --border: #3a3e44; --head: #24272c; --label: #1e2125; --code: #2a2e33; --link: #8ab4f8; }
@@ -44,9 +46,10 @@
   <label><button id="pick" type="button">Open local folder</button>
     <input type="file" id="folder" webkitdirectory hidden></label>
   <span id="status"></span>
+  <a href="llms.txt">For agents</a>
   <label id="theme-label">Theme <select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
 </header>
-<main id="view"></main>
+<main id="view"><p>This page renders the experiment files with JavaScript. Agents and readers without JavaScript can read <a href="llms.txt">llms.txt</a>, which links every experiment file as plain Markdown, or the <a href="https://github.com/olaservo/mcp-progressive-disclosure-evals/blob/main/docs/results.md">results index</a> on GitHub.</p></main>
 <script>
 // Reads the experiment files in docs/experiments/ and shows each file's card, with the rest behind a button.
 // Sources: a GitHub repo and branch, or a local folder (the repo's docs folder or docs/experiments).

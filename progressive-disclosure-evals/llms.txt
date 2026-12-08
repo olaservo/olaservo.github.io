@@ -1,0 +1,44 @@
+# Progressive disclosure experiment cards
+
+> Measurements of the MCP working group's draft Groups extension and its alternatives (tool search, flat listings, deferred loading) on Cloudflare's API MCP server and other catalogs. Each experiment is one Markdown file that opens with a card.
+
+The page at https://www.olahungerford.com/progressive-disclosure-evals/ renders these files with JavaScript. Agents can read the same files as plain Markdown from GitHub, at the links below.
+
+Each experiment file opens with `## Card`: a two-column table (Question, Compared, Catalog, Tasks and samples, Models, Measured, Versions, Plan, Check, Raw data), then `Results:` and `Main limits:` bullets. The setup, tables, notes, full limits and the Check command follow under `## Details`. The Check commands recompute the figures from the committed results without calling a model. The repo is https://github.com/olaservo/mcp-progressive-disclosure-evals.
+
+## Start here
+
+- [Results index](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/results.md): every experiment in run order, one row per run, always current
+- [Terms](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/terms.md): the shorthand the files use, such as `opt2`, arms A to D, the subset and the full catalog
+- [README](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/README.md): one line per finding, with the command that checks it
+- [Results files](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/results-files.md): what each file under `results/` holds
+
+## Experiments, newest first
+
+As of 2026-12-08. The results index above lists any added since.
+
+- [Real Cloudflare API calls through a #19 client, 2026-12-06](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-12-06-cloudflare-real-api.md): With a client that implements the working group's draft Groups extension (#19) and real Cloudflare API calls, do direct groups, groups under programmatic tool calling, and search under programmatic tool calling differ?
+- [Book sections as resources, 2026-12-02](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-12-02-bookshelf-resources.md): Does a chapter listing reach the right book section among many, against a flat listing and a search?
+- [Three servers with the same tools, 2026-11-26](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-26-three-servers.md): Does either arm call the right server's copy when three servers serve the same tools?
+- [How the search splits and ranks, 2026-11-26](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-26-search-splits-and-ranks.md): What does the Messages API's BM25 tool search index, how does it split words, and how does it break ties?
+- [How many tools a search returns, 2026-11-26](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-26-search-limit.md): How much does the number of tools a search returns change what it finds?
+- [Descriptions that start with the tool's name, 2026-11-26](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-26-descriptions-with-tool-name.md): Would starting every tool description with the tool's name in words let the Messages API's tool search return the list tools it missed in the workflow runs?
+- [A second server with real execution, 2026-11-25](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-25-second-server.md): Do the search and groups arms differ with two servers attached and calls that run? Does either arm fail to find one narrow database tool among 3,064?
+- [Workflow tasks, search against groups, 2026-11-24](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-24-workflow-tasks.md): On a job of three or four calls, does tool search or a group listing get more of the steps done? Why did searches for a list or lookup tool come back without one?
+- [Tool search on the held-out tasks, 2026-11-23](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-23-tool-search-held-out.md): Does a vendor's tool search find the tool on the full Cloudflare catalog with no groups? How much do the queries rest on product names in the tool text?
+- [Listing each workflow once, 2026-11-23](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-23-listing-each-workflow-once.md): The server lists three Cloudflare skills twice: as a workflow group of the skill's tools and as a skill of the same name. What changes when a host shows each once, as the group?
+- [Deferred loading on Baseten direct, 2026-11-19 to 2026-11-21](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-19-deferred-loading.md): Which endpoints can load a deferred tool, declared with its schema kept out of the prompt, mid-session and still read the earlier prompt from cache? What does a session cost when opening a group loads its tools by reference?
+- [More 30-turn sessions on DeepSeek, 2026-11-14](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-14-thirty-turn-deepseek.md): Does the 2026-11-13 30-turn result, where appending tools cost more than all schemas up front from turn 12 or 13 with padded results, hold with more sessions, and with arm A's tool block already cached?
+- [Follow-up runs, 2026-11-13](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-13-follow-up-runs.md): How many of arm C's misses came from the loop's strict `call_tool` wrapper? Does appending tools on open cost more on the full catalog or in long sessions? Where do the endpoints put tools relative to the system prompt?
+- [Open-model agent run, 2026-11-12](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-12-open-model-agent-run.md): What do group opens cost when the client cannot load tools mid-session and must re-send a longer `tools` list? Does a fixed tool set still finish the tasks?
+- [Held-out task set, 2026-11-10](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-10-held-out-tasks.md): Does the rewritten groups build still lead on tasks written by models that never saw the groups or tools?
+- [Second round, 2026-11-09: the rewritten build, a client without tool search, and the duplicate listing](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-09-second-round.md): Does a groups server rebuilt to the guidance in the working group's draft Groups extension (#19) behave differently? What do groups cost without tool search? Does listing a workflow as both group and skill cost anything?
+- [Task completion through a real client](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-08-claude-code-completion.md): Does an agent finish the task, and at what cost?
+- [Token measurements](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-07-tokens.md): How much does a client read before and after it commits to a task?
+- [Selection trial, v2 tasks: the job without the product name](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-07-selection-v2.md): Does a model still pick the right group when the task does not name the product?
+- [Selection trial, v1 tasks](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/2026-11-07-selection-v1.md): Shown a list of tool groups, does a model pick the right group at 13 and at 139 groups?
+
+## Optional
+
+- [How to run](https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/running.md): the servers, variants and runners. Runners other than the Check commands call paid APIs.
+- [All files in the folder](https://api.github.com/repos/olaservo/mcp-progressive-disclosure-evals/contents/docs/experiments): the GitHub API listing of `docs/experiments/`. One file is at https://raw.githubusercontent.com/olaservo/mcp-progressive-disclosure-evals/main/docs/experiments/<name>.md
