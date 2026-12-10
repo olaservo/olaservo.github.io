@@ -46,6 +46,25 @@ jobs:
           # name-with-owner; the classic Pages env sets this automatically.
           PAGES_REPO_NWO: ${{ github.repository }}
 
+      - name: Check out the published experiment room
+        uses: actions/checkout@v6
+        with:
+          repository: olaservo/mcp-experiments
+          ref: 0cda8673949a94368ac6d4afd97772c5550f17f4
+          path: _experiment-source
+          sparse-checkout: room
+          persist-credentials: false
+
+      - name: Install the room and agent index at /experiments/
+        run: |
+          mkdir -p _site/experiments
+          cp _experiment-source/room/{catalog.js,search.js,room.js,room.css} _site/experiments/
+          cp _experiment-source/llms.txt _site/experiments/
+          sed -e 's|href="../cards.json"|href="https://raw.githubusercontent.com/olaservo/mcp-experiments/main/cards.json"|g' \
+              -e 's|href="../README.md"|href="https://github.com/olaservo/mcp-experiments"|g' \
+              -e 's|href="../llms.txt"|href="llms.txt"|g' \
+              _experiment-source/room/index.html > _site/experiments/index.html
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
 
