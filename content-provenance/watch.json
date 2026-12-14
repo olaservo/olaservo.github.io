@@ -2,7 +2,7 @@
  "title": "Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View: watch list",
  "description": "Where each effort in the guide posts its blog or announcements, with a feed where it has one, and sources that have no card. A source with a card has the card's id under card.",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-14",
  "cards": "https://www.olahungerford.com/content-provenance/cards.json",
  "sources": [
   {
@@ -649,6 +649,28 @@
    "feed": [
     "https://seamlessaccess.org/feed"
    ]
+  },
+  {
+   "id": "craft-sharing-protocol",
+   "name": "Craft Sharing Protocol",
+   "card": null,
+   "note": "ServiceNow's Apache 2.0 spec for sharing lessons from real work between agents, public since 2026-12-09. Each craft carries a required provenance list of who created and revised it, which the spec says does not authenticate anyone (https://github.com/craftsharingprotocol/craftsharingprotocol/blob/main/specification/spec/data-model.md). Its feed lists version tags, which the feed watch skips unless they name a card, so check it by hand. Not a card until it is implemented or adopted beyond ServiceNow",
+   "news": [
+    "https://github.com/craftsharingprotocol/craftsharingprotocol/tags"
+   ],
+   "feed": [
+    "https://github.com/craftsharingprotocol/craftsharingprotocol/tags.atom"
+   ]
+  },
+  {
+   "id": "agentic-commerce-commons",
+   "name": "Agentic Commerce Commons",
+   "card": null,
+   "note": "Not-for-profit announced 2026-12-09 for buyer and seller agents, with first standards planned for mid-January 2027. Its 2026-12-04 workshop had a news and media group (https://agenticcommercecommons.org/events.html). Not a card until it publishes a charter or spec",
+   "news": [
+    "https://agenticcommercecommons.org/media.html"
+   ],
+   "feed": []
   }
  ]
 }
