@@ -79,7 +79,7 @@
 <p>Every host in this sample implements a baseline of:</p>
 
 <ul>
-  <li><code>name</code> and <code>description</code> from the skill frontmatter gets injected into context</li>
+  <li><code>name</code> from the skill frontmatter gets injected into context, and in every host but codex the <code>description</code> by default</li>
   <li>Most hosts below also include the file path for the SKILL.md in their catalog/manifest</li>
 </ul>
 
@@ -91,7 +91,7 @@ make your skills and tools trigger less reliably.</p>
   and more generalized progressive discovery patterns haven't been standardized yet.
 </p>
 
-<p>None of the sampled hosts ranks skills by relevance to the current task<a href="#fn-relevance" id="fnref-relevance">*</a>. The budgeted hosts decide what stays in the catalog by size, not by fit.</p>
+<p>None of the sampled hosts ranks skills by relevance to the current task. The budgeted hosts decide what stays in the catalog by size, not by fit.</p>
 
 <p>The creature below represents an agent and its context window; each column shows one of the 3 approaches observed in this sample:</p>
 
@@ -109,7 +109,7 @@ make your skills and tools trigger less reliably.</p>
     <div class="scf-svg" id="scf-svg-slot"></div>
     <div class="scf-note scf-note--nowrap" style="left:12.9%;top:12%;transform:none;text-align:left">= a skill (name + description)</div>
     <div class="scf-note scf-note--nowrap" style="left:47%;top:4.5%;font-size:16px">an open source agentic entity</div>
-    <div class="scf-note" style="left:77%;top:4%">none of the sampled hosts ranked skills by relevance<a href="#fn-relevance">*</a></div>
+    <div class="scf-note" style="left:77%;top:4%">none of the sampled hosts ranked skills by relevance</div>
     <div class="scf-note scf-note--nowrap" style="left:68.8%;top:36%">e.g. a % of context, or a max character count</div>
   </div>
   <div class="scf-labels">
@@ -165,7 +165,7 @@ make your skills and tools trigger less reliably.</p>
     <input id="scv-n-clip" type="range" min="4" max="60" value="4">
     <output for="scv-n-clip"></output>
   </div>
-  <figcaption><strong>clip</strong> (hermes) &#8212; every description is cut at 60 characters from the very first skill. Entries are smaller, so the pile grows slower, but it still grows by one entry per skill.</figcaption>
+  <figcaption><strong>clip</strong> (hermes) &#8212; every description is cut at 60 characters by default from the very first skill. Entries are smaller, so the pile grows slower, but it still grows by one entry per skill.</figcaption>
 </figure>
 
 <figure class="scv" data-regime="ladder">
@@ -175,7 +175,7 @@ make your skills and tools trigger less reliably.</p>
     <input id="scv-n-ladder" type="range" min="4" max="60" value="4">
     <output for="scv-n-ladder"></output>
   </div>
-  <figcaption><strong>budget + ladder</strong> (codex &#183; openclaw) &#8212; the catalog gets a fixed budget (the dashed box). As skills pile up it degrades in stages: shortened descriptions, then names only, then omitting skills with a visible warning. Total spend stays pinned at the budget &#8212; degrading buys room for more skills, not fewer tokens &#8212; and the rest of context keeps its room.</figcaption>
+  <figcaption><strong>budget + ladder</strong> (codex &#183; openclaw) &#8212; the catalog gets a fixed budget (the dashed box). As skills pile up, openclaw shortens descriptions, then lists names only, then omits skills. codex lists names and paths without descriptions from the start, so it shortens paths, then omits skills. Both say so in the catalog when skills are left out. Total spend stays pinned at the budget &#8212; degrading buys room for more skills, not fewer tokens &#8212; and the rest of context keeps its room.</figcaption>
 </figure>
 
 <script>
@@ -373,20 +373,18 @@ make your skills and tools trigger less reliably.</p>
     <tr><th>Host</th><th>Revision studied</th><th>Notes</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="https://github.com/openai/codex" target="_blank">codex</a></td><td><a href="https://github.com/openai/codex/tree/6107b98" target="_blank"><code>6107b98</code></a></td><td>budget asserted by running render tests</td></tr>
-    <tr><td><a href="https://github.com/evalstate/fast-agent" target="_blank">fast-agent</a></td><td><a href="https://github.com/evalstate/fast-agent/tree/d89956d" target="_blank"><code>d89956d</code></a></td><td>verified against a captured request fixture</td></tr>
-    <tr><td><a href="https://github.com/aaif-goose/goose" target="_blank">goose</a></td><td><a href="https://github.com/aaif-goose/goose/tree/2900d88" target="_blank"><code>2900d88</code></a></td><td>state machine (the only loop) checked</td></tr>
-    <tr><td><a href="https://github.com/NousResearch/hermes-agent" target="_blank">hermes-agent</a></td><td><a href="https://github.com/NousResearch/hermes-agent/tree/5ab38b99" target="_blank"><code>5ab38b99</code></a></td><td>rendered output produced by running repo code</td></tr>
-    <tr><td><a href="https://github.com/openclaw/openclaw" target="_blank">openclaw</a></td><td><a href="https://github.com/openclaw/openclaw/tree/df13b6b8" target="_blank"><code>df13b6b8</code></a></td><td>formatter run directly via tsx</td></tr>
-    <tr><td><a href="https://github.com/anomalyco/opencode" target="_blank">opencode</a></td><td><a href="https://github.com/anomalyco/opencode/tree/adb0053" target="_blank"><code>adb0053</code></a> (dev branch)</td><td>v2 core path (the binary&#8217;s only one)</td></tr>
-    <tr><td><a href="https://github.com/badlogic/pi-mono" target="_blank">pi</a></td><td><a href="https://github.com/badlogic/pi-mono/tree/7d07332" target="_blank"><code>7d07332</code></a> (read 2026-11-08)</td><td>formatter run directly via tsx</td></tr>
+    <tr><td><a href="https://github.com/openai/codex" target="_blank">codex</a></td><td><a href="https://github.com/openai/codex/tree/a7bb008" target="_blank"><code>a7bb008</code></a></td><td>budget asserted by running render tests</td></tr>
+    <tr><td><a href="https://github.com/evalstate/fast-agent" target="_blank">fast-agent</a></td><td><a href="https://github.com/evalstate/fast-agent/tree/cb757cc" target="_blank"><code>cb757cc</code></a></td><td>verified against a captured request fixture</td></tr>
+    <tr><td><a href="https://github.com/aaif-goose/goose" target="_blank">goose</a></td><td><a href="https://github.com/aaif-goose/goose/tree/b87aff2" target="_blank"><code>b87aff2</code></a></td><td>state machine (the only loop) checked</td></tr>
+    <tr><td><a href="https://github.com/NousResearch/hermes-agent" target="_blank">hermes-agent</a></td><td><a href="https://github.com/NousResearch/hermes-agent/tree/c2269ee7" target="_blank"><code>c2269ee7</code></a></td><td>rendered output produced by running repo code</td></tr>
+    <tr><td><a href="https://github.com/openclaw/openclaw" target="_blank">openclaw</a></td><td><a href="https://github.com/openclaw/openclaw/tree/8244f3991" target="_blank"><code>8244f3991</code></a></td><td>formatter run directly via tsx</td></tr>
+    <tr><td><a href="https://github.com/anomalyco/opencode" target="_blank">opencode</a></td><td><a href="https://github.com/anomalyco/opencode/tree/4fae53fc" target="_blank"><code>4fae53fc</code></a> (dev branch)</td><td>v2 core path (the binary&#8217;s only one)</td></tr>
+    <tr><td><a href="https://github.com/badlogic/pi-mono" target="_blank">pi</a></td><td><a href="https://github.com/badlogic/pi-mono/tree/455dd48" target="_blank"><code>455dd48</code></a> (read 2026-12-13)</td><td>formatter run directly via tsx</td></tr>
   </tbody>
 </table>
 
 <h3>bonus: what a constructed catalog actually looks like</h3>
-<p>Rendered out, the catalogs from these harnesses fell into two syntax families: XML elements per skill (pi, opencode, fast-agent, openclaw) or one plain line per skill (codex, goose, hermes). Verbatim examples from each host, and the degraded forms under budget pressure, are on <a href="skills_catalog_constructed.html">a companion page</a>.</p>
-
-<p class="footnote" id="fn-relevance">* (according to the source code, codex is testing ranking skills by relevance, in shadow mode) <a href="#fnref-relevance" aria-label="Back to reference">&#8617;</a></p>
+<p>Rendered out, the catalogs from these harnesses fell into two syntax families: XML elements per skill (pi, opencode, fast-agent, openclaw) or one plain line per skill (codex, goose, hermes). openclaw switches to one line per skill when its <code>skills_read</code> tool is available. Verbatim examples from each host, and the degraded forms under budget pressure, are on <a href="skills_catalog_constructed.html">a companion page</a>.</p>
 
 <footer>
 <nav aria-label="Pages in this series">
@@ -396,7 +394,7 @@ make your skills and tools trigger less reliably.</p>
     <li><a href="skills_catalog_constructed.html">What a constructed skills catalog actually looks like</a></li>
   </ul>
 </nav>
-<p>Version 0.2.60 &#183; Last verified 2026-11-08 &#183; <a href="https://www.olahungerford.com" target="_blank">olahungerford.com</a></p>
+<p>Version 0.3.0 &#183; Last verified 2026-12-13 &#183; <a href="https://www.olahungerford.com" target="_blank">olahungerford.com</a></p>
 </footer>
 
 </main>
