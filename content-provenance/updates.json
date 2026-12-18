@@ -2,7 +2,7 @@
  "title": "Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View: updates",
  "description": "Dated events from the History section of each card, newest first.",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-17",
  "cards": "https://www.olahungerford.com/content-provenance/cards.json",
  "updates": [
   {
@@ -550,6 +550,13 @@
    "name": "Agent Skills",
    "text": "Joined AAIF.",
    "url": "https://www.olahungerford.com/content-provenance/#agent-skills"
+  },
+  {
+   "date": "2026-10-21",
+   "card": "cawg",
+   "name": "Creator Assertions Working Group",
+   "text": "DIF reported that the official decision had been made for CAWG to graduate from DIF into a separate entity and take a new name, with an announcement to follow once the details are worked out. CAWG is checking that contributions to its GitHub repository are covered by IP agreements before the repository is transferred ([DIF Newsletter #66](https://blog.identity.foundation/dif-newsletter-66/)).",
+   "url": "https://www.olahungerford.com/content-provenance/#cawg"
   },
   {
    "date": "2026-10-21",
