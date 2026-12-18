@@ -50,7 +50,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           repository: olaservo/mcp-experiments
-          ref: ff1ab48d9a0310d813e4b8d565a6682de939ab98
+          ref: 359601b0af466152d0eeff65bb24d664e11ba26e
           path: _experiment-source
           sparse-checkout: room
           persist-credentials: false
