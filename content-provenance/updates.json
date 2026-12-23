@@ -2,9 +2,16 @@
  "title": "Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View: updates",
  "description": "Dated events from the History section of each card, newest first.",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-23",
  "cards": "https://www.olahungerford.com/content-provenance/cards.json",
  "updates": [
+  {
+   "date": "2026-12-21",
+   "card": "okfn",
+   "name": "Open Knowledge Foundation",
+   "text": "OKFN [reported](https://blog.okfn.org/2026/12/21/igf-2026-recap-what-we-took-away-from-nairobi/) that it shared the framework at the Internet Governance Forum in Nairobi.",
+   "url": "https://www.olahungerford.com/content-provenance/#okfn"
+  },
   {
    "date": "2026-12-14",
    "card": "oidf-aauth-wg",
@@ -126,6 +133,13 @@
   },
   {
    "date": "2026-12-02",
+   "card": "dpga",
+   "name": "Digital Public Goods Alliance",
+   "text": "Corrected the open licensing guide's row for AI systems after a [comment on the review issue](https://github.com/DPGAlliance/dpg-standard/issues/216). The row had asked for Open Definition licences only for model parameters, and now asks for them for the data.",
+   "url": "https://www.olahungerford.com/content-provenance/#dpga"
+  },
+  {
+   "date": "2026-12-02",
    "card": "poppy",
    "name": "Personal Agent Protocol",
    "text": "Draft 1.1 merged optional version lists in the agent's metadata document ([#106](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/106)) and `tos_uri` links to terms of service ([#110](https://github.com/personal-agent-protocol/personal-agent-protocol/pull/110)).",
@@ -137,6 +151,13 @@
    "name": "W3C Agentic Web Working Group (proposed)",
    "text": "WebMCP merged an explainer for generic tool calling, with three API changes answering Mozilla's feedback ([webmcp#375](https://github.com/webmachinelearning/webmcp/pull/375)).",
    "url": "https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg"
+  },
+  {
+   "date": "2026-12-01",
+   "card": "dpga",
+   "name": "Digital Public Goods Alliance",
+   "text": "Published [Rethinking Friction in the Age of AI](https://www.digitalpublicgoods.net/blog/rethinking-friction-in-the-age-of-ai), which says more than 25 owners of digital public goods have reported or shown a rise in bot traffic. The review issue for the training data rule closed the same day, with the outcome to be announced in a follow-up.",
+   "url": "https://www.olahungerford.com/content-provenance/#dpga"
   },
   {
    "date": "2026-12-01",
@@ -154,6 +175,13 @@
   },
   {
    "date": "2026-11-30",
+   "card": "okfn",
+   "name": "Open Knowledge Foundation",
+   "text": "OKFN [called on governments](https://blog.okfn.org/2026/11/30/a-call-to-treat-open-knowledge-as-critical-infrastructure/) to give eligible open knowledge systems critical digital infrastructure status, and said the report was launched at the DPGA meeting in Paris.",
+   "url": "https://www.olahungerford.com/content-provenance/#okfn"
+  },
+  {
+   "date": "2026-11-30",
    "card": "oidf-aauth-wg",
    "name": "OpenID Foundation AAuth Working Group",
    "text": "First meeting. The group adopted AAuth Protocol, OpenID Signature Keys, AAuth Supervision, AAuth Events, AAuth Rich Resource Requests (R3) and AAuth Budgets. AAuth Bootstrap Guidance was contributed and not adopted ([resources](https://github.com/openid/aauth/blob/main/resources.md), [meeting](https://github.com/openid/aauth/tree/main/meetings/2026-11-30)).",
@@ -165,6 +193,13 @@
    "name": "W3C Agentic Web Working Group (proposed)",
    "text": "The draft charter's mission was rewritten around how web pages and installed web applications expose functionality to agents ([#938](https://github.com/w3c/charter-drafts/pull/938)), and its Out of Scope list was rewritten ([#950](https://github.com/w3c/charter-drafts/pull/950)).",
    "url": "https://www.olahungerford.com/content-provenance/#w3c-agentic-web-wg"
+  },
+  {
+   "date": "2026-11-30",
+   "card": "wikimedia",
+   "name": "Wikimedia",
+   "text": "The Wikimedia Foundation [asked](https://wikimediafoundation.org/news/2026/11/30/in-the-ai-era-wikipedia-has-never-been-more-valuable/) AI developers for attribution and financial support.",
+   "url": "https://www.olahungerford.com/content-provenance/#wikimedia"
   },
   {
    "date": "2026-11-27",
@@ -273,6 +308,13 @@
   },
   {
    "date": "2026-11-19",
+   "card": "wikimedia",
+   "name": "Wikimedia",
+   "text": "The Wikimedia Foundation said Wikipedia and Wikidata are part of the DPGs for AI collection.",
+   "url": "https://www.olahungerford.com/content-provenance/#wikimedia"
+  },
+  {
+   "date": "2026-11-19",
    "card": "x402",
    "name": "x402",
    "text": "Circle published its Funded Agent Index, which gave agents on seven models a USDC budget and tools paid through x402. Circle reports that across 21 tasks they passed 84.5% of task checks, against 53.7% without the budget. Its disclaimer says Circle's facilitator service verifies signed payment authorizations and does not confirm the scope of the agent's authority ([Circle](https://agentic-works.circle.com/experiments/funded-agent-index)).",
@@ -298,6 +340,13 @@
    "name": "x402",
    "text": "Advisory [GHSA-5cgh-j82v-jvrj](https://github.com/x402-foundation/x402/security/advisories/GHSA-5cgh-j82v-jvrj) (moderate): the SDKs' batch-settlement voucher verifiers accepted signatures the settlement contract cannot recover, so a receiver could hold a voucher whose claim reverts. The advisory lists no patched version. The fixes merged in [x402#4316](https://github.com/x402-foundation/x402/pull/4316) and [x402#4319](https://github.com/x402-foundation/x402/pull/4319).",
    "url": "https://www.olahungerford.com/content-provenance/#x402"
+  },
+  {
+   "date": "2026-11-17",
+   "card": "dpga",
+   "name": "Digital Public Goods Alliance",
+   "text": "Held its Annual Members Meeting in Paris, 17 to 19 November.",
+   "url": "https://www.olahungerford.com/content-provenance/#dpga"
   },
   {
    "date": "2026-11-17",
@@ -329,10 +378,24 @@
   },
   {
    "date": "2026-11-16",
+   "card": "okfn",
+   "name": "Open Knowledge Foundation",
+   "text": "The policy report [Recognizing Open Knowledge Systems as Critical Digital Infrastructure](https://commons.wikimedia.org/wiki/File:Recognizing_Open_Knowledge_Systems_as_Critical_Digital_Infrastructure.pdf), by three Wikimedia Foundation authors and Renata Ávila of OKFN, was published on Wikimedia Commons.",
+   "url": "https://www.olahungerford.com/content-provenance/#okfn"
+  },
+  {
+   "date": "2026-11-16",
    "card": "aipref-training-token",
    "name": "Shared AI training robots.txt token",
    "text": "-01 posted.",
    "url": "https://www.olahungerford.com/content-provenance/#aipref-training-token"
+  },
+  {
+   "date": "2026-11-16",
+   "card": "wikimedia",
+   "name": "Wikimedia",
+   "text": "The policy report [Recognizing Open Knowledge Systems as Critical Digital Infrastructure](https://commons.wikimedia.org/wiki/File:Recognizing_Open_Knowledge_Systems_as_Critical_Digital_Infrastructure.pdf), written with the Open Knowledge Foundation, was published on Wikimedia Commons.",
+   "url": "https://www.olahungerford.com/content-provenance/#wikimedia"
   },
   {
    "date": "2026-11-14",
@@ -494,6 +557,13 @@
    "name": "Shared AI training robots.txt token",
    "text": "Individual draft posted.",
    "url": "https://www.olahungerford.com/content-provenance/#aipref-training-token"
+  },
+  {
+   "date": "2026-10-29",
+   "card": "dpga",
+   "name": "Digital Public Goods Alliance",
+   "text": "[Launched](https://www.digitalpublicgoods.net/blog/dpg4ai-collection-launch) the DPGs for AI collection with the United Nations International Computing Centre, the Open Data Institute and Digital Futures Lab, and opened the review of the training data rule for AI systems.",
+   "url": "https://www.olahungerford.com/content-provenance/#dpga"
   },
   {
    "date": "2026-10-29",
@@ -874,6 +944,13 @@
    "url": "https://www.olahungerford.com/content-provenance/#spur-coalition"
   },
   {
+   "date": "2026-07",
+   "card": "dpga",
+   "name": "Digital Public Goods Alliance",
+   "text": "Published version 1.0 of the DPG Defence Playbook.",
+   "url": "https://www.olahungerford.com/content-provenance/#dpga"
+  },
+  {
    "date": "2026-06-25",
    "card": "mcp-fsig",
    "name": "MCP Financial Services Interest Group",
@@ -1091,6 +1168,13 @@
    "url": "https://www.olahungerford.com/content-provenance/#gema"
   },
   {
+   "date": "2025-11-06",
+   "card": "knight-georgetown-institute",
+   "name": "Knight-Georgetown Institute",
+   "text": "Published [Better Access: Data for the Common Good](https://kgi.georgetown.edu/research-and-commentary/better-access/).",
+   "url": "https://www.olahungerford.com/content-provenance/#knight-georgetown-institute"
+  },
+  {
    "date": "2025-11",
    "card": "ddex",
    "name": "DDEX",
@@ -1145,6 +1229,13 @@
    "name": "Enterprise-Managed Authorization",
    "text": "SEP-990 created.",
    "url": "https://www.olahungerford.com/content-provenance/#mcp-enterprise-managed-authorization"
+  },
+  {
+   "date": "2025-05-21",
+   "card": "dpga",
+   "name": "Digital Public Goods Alliance",
+   "text": "Set out the components an AI system must release openly to be recognised as a digital public good.",
+   "url": "https://www.olahungerford.com/content-provenance/#dpga"
   },
   {
    "date": "2025-05-01",
