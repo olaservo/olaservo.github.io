@@ -1030,6 +1030,7 @@ window.CARDS = [
    "cawg",
    "croissant",
    "ddex",
+   "dpga",
    "encypher",
    "eu-ai-act-gpai-code",
    "iptc",
@@ -1159,6 +1160,7 @@ window.CARDS = [
   ],
   "backlinks": [
    "creative-commons",
+   "dpga",
    "ietf-aipref",
    "niso",
    "okfn"
@@ -1490,7 +1492,7 @@ window.CARDS = [
   "contribute": "",
   "discussion": "[community Zulip](https://creativecommons.org/community/)",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-23",
   "tags": [
    "type/organization",
    "layer/licensing",
@@ -1509,18 +1511,20 @@ window.CARDS = [
    },
    {
     "title": "Related",
-    "text": "- CC, [[okfn]], [[open-future]], the Open Source Initiative and the Digital Public Goods Alliance were announced for a session on attribution through DPG Standard indicators at the DPGA Annual Members Meeting in Paris ([OKFN, 2026-11-11](https://blog.okfn.org/2026/11/11/attribution-commons-and-open-source-ai-okfn-in-paris-for-the-dpga-annual-members-meeting/))."
+    "text": "- CC, [[okfn]], [[open-future]], the Open Source Initiative and the [[dpga]] were announced for a session on attribution through DPG Standard indicators at the DPGA Annual Members Meeting in Paris ([OKFN, 2026-11-11](https://blog.okfn.org/2026/11/11/attribution-commons-and-open-source-ai-okfn-in-paris-for-the-dpga-annual-members-meeting/)). The DPGA's [post of 2025-05-21](https://www.digitalpublicgoods.net/blog/ai-systems-as-dpgs) names Creative Commons among the members it consulted on its rules for AI systems."
    }
   ],
   "links": [
    "cc-signals",
    "ietf-aipref",
    "okfn",
-   "open-future"
+   "open-future",
+   "dpga"
   ],
   "compares": [],
   "backlinks": [
    "cc-signals",
+   "dpga",
    "ietf-aipref",
    "open-future",
    "okfn",
@@ -1623,7 +1627,7 @@ window.CARDS = [
   "contribute": "[GitHub issues](https://github.com/mlcommons/croissant/issues), [join the working group](https://mlcommons.org/community/subscribe/)",
   "discussion": "[Discord](https://discord.gg/59UkrvQAbh), [users forum](https://groups.google.com/a/mlcommons.org/g/croissant-users)",
   "meetings": "[working group meetings](https://mlcommons.org/working-groups/data/croissant/)",
-  "updated": "2026-11-21",
+  "updated": "2026-12-23",
   "tags": [
    "type/specification",
    "layer/provenance",
@@ -1642,7 +1646,7 @@ window.CARDS = [
    },
    {
     "title": "In use",
-    "text": "- The NeurIPS 2026 Evaluations and Datasets Track required a Croissant file with every dataset submission, including Responsible AI fields ([NeurIPS blog](https://blog.neurips.cc/2026/05/04/responsible-ai-metadata-requirements-for-the-evaluations-and-datasets-track-neurips-2026/), 2026-05-04).\n- Hugging Face, Kaggle, OpenML and Harvard Dataverse generate a Croissant file for the datasets they host, according to the [NeurIPS 2026 hosting guidelines](https://neurips.cc/Conferences/2026/EvaluationsDatasetsHosting)."
+    "text": "- The NeurIPS 2026 Evaluations and Datasets Track required a Croissant file with every dataset submission, including Responsible AI fields ([NeurIPS blog](https://blog.neurips.cc/2026/05/04/responsible-ai-metadata-requirements-for-the-evaluations-and-datasets-track-neurips-2026/), 2026-05-04).\n- Hugging Face, Kaggle, OpenML and Harvard Dataverse generate a Croissant file for the datasets they host, according to the [NeurIPS 2026 hosting guidelines](https://neurips.cc/Conferences/2026/EvaluationsDatasetsHosting).\n- The [[dpga]]'s [criteria](https://github.com/DPGAlliance/dpg-standard/blob/main/collections/dpgs-for-ai/criteria.md) for its DPGs for AI collection require machine-readable metadata for an open dataset, with \"Croissant preferred\" (version 0.1.0, read 2026-12-23)."
    },
    {
     "title": "History",
@@ -1650,12 +1654,15 @@ window.CARDS = [
    }
   ],
   "links": [
-   "c2pa"
+   "c2pa",
+   "dpga"
   ],
   "compares": [
    "c2pa"
   ],
-  "backlinks": [],
+  "backlinks": [
+   "dpga"
+  ],
   "history": [
    {
     "date": "2026-02-12",
@@ -1886,6 +1893,104 @@ window.CARDS = [
    "w3c-agentic-web-wg"
   ],
   "history": []
+ },
+ {
+  "id": "dpga",
+  "name": "Digital Public Goods Alliance",
+  "aliases": [
+   "DPGA",
+   "DPG Standard",
+   "DPG Registry",
+   "DPGs for AI",
+   "DPG4AI",
+   "DPG Defence Playbook"
+  ],
+  "type": "organization",
+  "website": "https://www.digitalpublicgoods.net",
+  "news": [
+   "https://www.digitalpublicgoods.net/blog"
+  ],
+  "feed": [],
+  "part_of": "",
+  "status": "Review of the training data rule for AI systems took comments until 2026-11-18, and its outcome is still to be announced; the open licensing guide's row for AI systems was corrected on 2026-12-02; DPGs for AI collection launched 2026-10-29",
+  "contribute": "[DPG Standard issues](https://github.com/DPGAlliance/dpg-standard/issues)",
+  "discussion": "",
+  "meetings": "",
+  "updated": "2026-12-23",
+  "tags": [
+   "type/organization",
+   "layer/licensing",
+   "layer/permissions",
+   "layer/governance",
+   "topic/quality"
+  ],
+  "summary": "Alliance of governments, multilateral bodies and other organisations. Its secretariat maintains the DPG Standard and a registry of the open-source software, open data, open AI systems and open content collections reviewed against it. Its rules say which licences an AI system's training data needs, and which access controls an open dataset or content collection may use. Its secretariat's Defence Playbook assesses defences against AI crawlers and scraping against the Standard.",
+  "sections": [
+   {
+    "title": "Topics",
+    "text": "- **Open training data**: what an AI system must release to be recognised as a digital public good. The [rules set out on 2025-05-21](https://www.digitalpublicgoods.net/blog/ai-systems-as-dpgs) require the datasets used to train, validate and test the system to carry licences that conform to the Open Definition. The post says \"all data used in an AI system must be open and available\". The Standard's [changelog](https://github.com/DPGAlliance/dpg-standard/blob/main/CHANGELOG.md) records the rule as version 1.1.7, dated 2025-06-26. A [public review](https://github.com/DPGAlliance/dpg-standard/issues/216) of the rule took comments from 2026-10-29 to 2026-11-18, and describes itself as \"not a review premised on relaxing or changing the openness requirement\". The text of the indicators on the [Standard's page](https://www.digitalpublicgoods.net/standard) does not mention AI systems (read 2026-12-23).\n- **Access controls on open data**: how far an open dataset or content collection can limit automated access and keep its listing. The [open licensing guide](https://github.com/DPGAlliance/dpg-resources/wiki/2.-Open-Licensing) allows \"logins, registrations, API keys, and API throttling\", provided they \"do not discriminate against any users\".\n- **Defences against AI scraping**: telling owners of open data and content which defences are compatible with staying open. The [DPG Defence Playbook](https://content.digitalpublicgoods.net/The_DPG_Defence_Playbook_90d076d138.pdf) (version 1.0, July 2026) rates 27 mechanisms as Acceptable, Grey Area or Fails against the Open Definition and the DPG Standard, in an overview it calls \"by no means complete\". It rates as Acceptable a robots.txt policy, preference signals such as the TDM reservation protocol ([[w3c-tdmrep]]) and attribution standards, for which it gives [[c2pa]] as an example. It rates blocking named AI crawlers, API keys and API rate limiting as Grey Area, and paywalls and data poisoning as Fails. The two documents differ on API keys and rate limits: the open licensing guide, which the Playbook quotes, allows API keys and API throttling for open data and content. The Playbook rates paid API deals, with Wikimedia Enterprise ([[wikimedia]]) as its example, as Fails, or \"Acceptable if used in parallel\" with free access.\n- **What AI developers owe open projects**: getting AI developers to credit and support the open projects whose content they use. A [concept note](https://dpgalliance.github.io/dpg-public-letters/dpg-open-content-data/en) by owners of open data and open content digital public goods, in the DPGA's public letters repository since July 2026, says LLM companies \"should be encouraged to publish, at a high level, the major sources of scraped data used in their training corpora\". It asks LLM companies and research organisations to commit to safeguards for complying with robots.txt, and asks commercial LLM companies to set up a fund or other mechanism for the projects whose content they rely on. It asks for standards under which \"AI outputs must link back to and cite the original source datasets\". Wikipedia is among the projects it acknowledges.\n- **Documented AI datasets**: knowing how a dataset offered for AI use was collected and what its limits are. The [criteria](https://github.com/DPGAlliance/dpg-standard/blob/main/collections/dpgs-for-ai/criteria.md) for the DPGs for AI collection (version 0.1.0, which their own text calls a working draft) require an open dataset to have machine-readable metadata, with [[croissant]] preferred, and documentation of bias, limitations and how the data was collected. A copyright attestation, an \"explicit statement of the legal basis for source inputs\", is recommended and not required."
+   },
+   {
+    "title": "Related",
+    "text": "- The licensing guide describes the Open Definition as \"recommended by the Open Knowledge Foundation\" ([[okfn]]). The Playbook says the definition \"was developed in 2005, in a pre-AI era\", and rates a tiered licence with benefit-sharing terms, the Nwulite Obodo Open Data Licence, as Fails under it.\n- The Playbook, dated July 2026, rates designating open data as critical digital infrastructure as Acceptable, and gives the \"Policy proposal by the Open Knowledge Foundation and the Wikimedia Foundation\" as its example ([[okfn]]). The two published their [policy report](https://commons.wikimedia.org/wiki/File:Recognizing_Open_Knowledge_Systems_as_Critical_Digital_Infrastructure.pdf) on 2026-11-16. It asks the DPGA, the G20 Digital Economy Working Group and the United Nations to \"expand the global definition of DPI\" to take in open knowledge systems.\n- The Playbook says DPGA members are developing attribution frameworks under [[cc-signals]].\n- The 2025-05-21 post names [[open-future]], [[creative-commons]] and the Open Knowledge Foundation as members the DPGA consulted on the AI rules.\n- The preliminary [programme](https://amm.digitalpublicgoods.net/2026/event-information) of its 2026 Annual Members Meeting listed a roundtable on 2026-11-18, \"Enabling Attribution for AI Systems through DPGA Standard Indicators\", coordinated by Creative Commons, the Open Knowledge Foundation, Open Future, the DPGA and the Open Source Initiative. Its description also names the Wikimedia Foundation. The DPGA's [recap](https://www.digitalpublicgoods.net/blog/dpga-amm-2026-paris) says workshops covered \"the need for attribution\" and reports no outcome (read 2026-12-23)."
+   },
+   {
+    "title": "Compare",
+    "text": "- The Playbook (page 11, read 2026-12-23) describes attribution standards as \"Forcing a behavioural loop where AI outputs must link back to and cite the original source datasets that informed them\", with C2PA as its example. [[c2pa]] specifies signed manifests bound to an asset."
+   },
+   {
+    "title": "In use",
+    "text": "- The [DPG Registry](https://www.digitalpublicgoods.net/registry) listed 259 digital public goods on 2026-12-23. Recognition is valid for one year and is then reassessed.\n- The [DPGs for AI collection](https://www.digitalpublicgoods.net/dpgs-for-ai) listed six digital public goods on 2026-12-23, among them Wikipedia, Wikidata and the Mozilla Common Voice dataset.\n- The [Biomass Prediction Model](https://www.digitalpublicgoods.net/r/biomass-prediction-model) is the first AI system recognised under the AI rules, according to the review issue of 2026-10-29. Its registry page says \"DPG since 01.09.2026\" (read 2026-12-23)."
+   },
+   {
+    "title": "History",
+    "text": "- 2026-12-02: Corrected the open licensing guide's row for AI systems after a [comment on the review issue](https://github.com/DPGAlliance/dpg-standard/issues/216). The row had asked for Open Definition licences only for model parameters, and now asks for them for the data.\n- 2026-12-01: Published [Rethinking Friction in the Age of AI](https://www.digitalpublicgoods.net/blog/rethinking-friction-in-the-age-of-ai), which says more than 25 owners of digital public goods have reported or shown a rise in bot traffic. The review issue for the training data rule closed the same day, with the outcome to be announced in a follow-up.\n- 2026-11-17: Held its Annual Members Meeting in Paris, 17 to 19 November.\n- 2026-10-29: [Launched](https://www.digitalpublicgoods.net/blog/dpg4ai-collection-launch) the DPGs for AI collection with the United Nations International Computing Centre, the Open Data Institute and Digital Futures Lab, and opened the review of the training data rule for AI systems.\n- 2026-07: Published version 1.0 of the DPG Defence Playbook.\n- 2025-05-21: Set out the components an AI system must release openly to be recognised as a digital public good."
+   }
+  ],
+  "links": [
+   "w3c-tdmrep",
+   "c2pa",
+   "wikimedia",
+   "croissant",
+   "okfn",
+   "cc-signals",
+   "open-future",
+   "creative-commons"
+  ],
+  "compares": [],
+  "backlinks": [
+   "creative-commons",
+   "croissant",
+   "open-future",
+   "okfn",
+   "wikimedia"
+  ],
+  "history": [
+   {
+    "date": "2026-12-02",
+    "text": "Corrected the open licensing guide's row for AI systems after a [comment on the review issue](https://github.com/DPGAlliance/dpg-standard/issues/216). The row had asked for Open Definition licences only for model parameters, and now asks for them for the data."
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Published [Rethinking Friction in the Age of AI](https://www.digitalpublicgoods.net/blog/rethinking-friction-in-the-age-of-ai), which says more than 25 owners of digital public goods have reported or shown a rise in bot traffic. The review issue for the training data rule closed the same day, with the outcome to be announced in a follow-up."
+   },
+   {
+    "date": "2026-11-17",
+    "text": "Held its Annual Members Meeting in Paris, 17 to 19 November."
+   },
+   {
+    "date": "2026-10-29",
+    "text": "[Launched](https://www.digitalpublicgoods.net/blog/dpg4ai-collection-launch) the DPGs for AI collection with the United Nations International Computing Centre, the Open Data Institute and Digital Futures Lab, and opened the review of the training data rule for AI systems."
+   },
+   {
+    "date": "2026-07",
+    "text": "Published version 1.0 of the DPG Defence Playbook."
+   },
+   {
+    "date": "2025-05-21",
+    "text": "Set out the components an AI system must release openly to be recognised as a digital public good."
+   }
+  ]
  },
  {
   "id": "encypher",
@@ -2903,7 +3008,7 @@ window.CARDS = [
   "contribute": "",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-23",
   "tags": [
    "type/organization",
    "layer/governance",
@@ -2913,11 +3018,11 @@ window.CARDS = [
   "sections": [
    {
     "title": "Topics",
-    "text": "- **Crawler and training controls**: Alissa Cooper's [commentary](https://kgi.georgetown.edu/research-and-commentary/what-the-new-ai-training-opt-out-really-means/) of 2026-11-06 places the shared training opt-out in the AIPREF standards process.\n- **Map of technical responses to AI crawling**: [Automated Web Content Access: A Technical Primer](https://kgi.georgetown.edu/automated-web-content-access/), by Nick Jones, Elaine Ly, Mari Verulashvili, Alissa Cooper and Richard Barnes, describes deployed and proposed approaches in five areas: expression of preferences, rights or licensing terms; bot identity, authentication and authorization; payment mechanisms; mechanisms for agentic access; and attribution, telemetry and provenance. It focuses on what these approaches mean for news and knowledge publishers. Its pages cover [[ietf-aipref]] ([extending robots.txt](https://kgi.georgetown.edu/automated-web-content-access/expression-of-preferences-rights-or-licensing-terms/extending-and-evolving-robots-txt/)), [[rsl]] ([licensing expression schemes](https://kgi.georgetown.edu/automated-web-content-access/expression-of-preferences-rights-or-licensing-terms/licensing-expression-schemes/)), [[ietf-web-bot-auth]] ([Web Bot Auth](https://kgi.georgetown.edu/automated-web-content-access/bot-identity-authentication-and-authorization/web-bot-auth-explicit-bot-identification/)), [[x402]] ([payment protocols](https://kgi.georgetown.edu/automated-web-content-access/payment-mechanisms/payment-protocols/)), [[mcp]] ([MCP](https://kgi.georgetown.edu/automated-web-content-access/mechanisms-for-agentic-access/model-context-protocol-mcp/)) and [[c2pa]] ([provenance](https://kgi.georgetown.edu/automated-web-content-access/attribution-telemetry-and-provenance/provenance/))."
+    "text": "- **Crawler and training controls**: Alissa Cooper's [commentary](https://kgi.georgetown.edu/research-and-commentary/what-the-new-ai-training-opt-out-really-means/) of 2026-11-06 places the shared training opt-out in the AIPREF standards process.\n- **Map of technical responses to AI crawling**: [Automated Web Content Access: A Technical Primer](https://kgi.georgetown.edu/automated-web-content-access/), by Nick Jones, Elaine Ly, Mari Verulashvili, Alissa Cooper and Richard Barnes, describes deployed and proposed approaches in five areas: expression of preferences, rights or licensing terms; bot identity, authentication and authorization; payment mechanisms; mechanisms for agentic access; and attribution, telemetry and provenance. It focuses on what these approaches mean for news and knowledge publishers. Its pages cover [[ietf-aipref]] ([extending robots.txt](https://kgi.georgetown.edu/automated-web-content-access/expression-of-preferences-rights-or-licensing-terms/extending-and-evolving-robots-txt/)), [[rsl]] ([licensing expression schemes](https://kgi.georgetown.edu/automated-web-content-access/expression-of-preferences-rights-or-licensing-terms/licensing-expression-schemes/)), [[ietf-web-bot-auth]] ([Web Bot Auth](https://kgi.georgetown.edu/automated-web-content-access/bot-identity-authentication-and-authorization/web-bot-auth-explicit-bot-identification/)), [[x402]] ([payment protocols](https://kgi.georgetown.edu/automated-web-content-access/payment-mechanisms/payment-protocols/)), [[mcp]] ([MCP](https://kgi.georgetown.edu/automated-web-content-access/mechanisms-for-agentic-access/model-context-protocol-mcp/)) and [[c2pa]] ([provenance](https://kgi.georgetown.edu/automated-web-content-access/attribution-telemetry-and-provenance/provenance/)).\n- **Research access to platform data**: [Better Access: Data for the Common Good](https://kgi.georgetown.edu/research-and-commentary/better-access/) (2025-11-06), from KGI's expert working group on public platform data, sets a baseline for independent researchers' access to what it calls \"high-influence public platform data\", including their own collection by scraping or crawling. Its [report](https://kgi.georgetown.edu/wp-content/uploads/2025/11/Better-Access_Data-for-the-Common-Good_Knight-Georgetown-Institute_November2025.pdf) says (page 13) that platforms' actions \"to limit public data harvesting and funnel data collectors towards licensing agreements are creating barriers for independent researcher access as well\"."
    },
    {
     "title": "History",
-    "text": "- 2026-11-24: KGI [launched](https://kgi.georgetown.edu/news/inside-the-agentic-information-future-kgi-launches-new-resources-to-understand-whats-next-for-the-web/) a resource hub on the agentic information future, including the technical primer."
+    "text": "- 2026-11-24: KGI [launched](https://kgi.georgetown.edu/news/inside-the-agentic-information-future-kgi-launches-new-resources-to-understand-whats-next-for-the-web/) a resource hub on the agentic information future, including the technical primer.\n- 2025-11-06: Published [Better Access: Data for the Common Good](https://kgi.georgetown.edu/research-and-commentary/better-access/)."
    }
   ],
   "links": [
@@ -2935,6 +3040,10 @@ window.CARDS = [
    {
     "date": "2026-11-24",
     "text": "KGI [launched](https://kgi.georgetown.edu/news/inside-the-agentic-information-future-kgi-launches-new-resources-to-understand-whats-next-for-the-web/) a resource hub on the agentic information future, including the technical primer."
+   },
+   {
+    "date": "2025-11-06",
+    "text": "Published [Better Access: Data for the Common Good](https://kgi.georgetown.edu/research-and-commentary/better-access/)."
    }
   ]
  },
@@ -3369,12 +3478,14 @@ window.CARDS = [
    "mcp-fsig",
    "mcp-interceptors",
    "mcp-registry",
+   "okfn",
    "oidf-aauth-wg",
    "otel-mcp",
    "mcp-server-cards",
    "mcp-skills-extension",
    "mcp-sep-3094-citations",
-   "w3c-agentic-web-wg"
+   "w3c-agentic-web-wg",
+   "wikimedia"
   ],
   "history": []
  },
@@ -3465,7 +3576,7 @@ window.CARDS = [
   "contribute": "",
   "discussion": "",
   "meetings": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-23",
   "tags": [
    "type/organization",
    "layer/governance",
@@ -3479,7 +3590,7 @@ window.CARDS = [
    },
    {
     "title": "Related",
-    "text": "- Open Future, [[okfn]], [[creative-commons]], the Open Source Initiative and the Digital Public Goods Alliance were announced for a session on attribution through DPG Standard indicators at the DPGA Annual Members Meeting in Paris ([OKFN, 2026-11-11](https://blog.okfn.org/2026/11/11/attribution-commons-and-open-source-ai-okfn-in-paris-for-the-dpga-annual-members-meeting/)).\n- Its Public Digital Infrastructure work is listed as a connected effort on the [about page](https://sharingshift.okfn.org/about/) of [[okfn]]'s The Sharing Shift."
+    "text": "- Open Future, [[okfn]], [[creative-commons]], the Open Source Initiative and the [[dpga]] were announced for a session on attribution through DPG Standard indicators at the DPGA Annual Members Meeting in Paris ([OKFN, 2026-11-11](https://blog.okfn.org/2026/11/11/attribution-commons-and-open-source-ai-okfn-in-paris-for-the-dpga-annual-members-meeting/)). The DPGA's [post of 2025-05-21](https://www.digitalpublicgoods.net/blog/ai-systems-as-dpgs) names Open Future among the members it consulted on its rules for AI systems.\n- Its Public Digital Infrastructure work is listed as a connected effort on the [about page](https://sharingshift.okfn.org/about/) of [[okfn]]'s The Sharing Shift."
    }
   ],
   "links": [
@@ -3487,11 +3598,13 @@ window.CARDS = [
    "wikimedia",
    "aaif",
    "okfn",
-   "creative-commons"
+   "creative-commons",
+   "dpga"
   ],
   "compares": [],
   "backlinks": [
    "creative-commons",
+   "dpga",
    "eu-ai-act-gpai-code",
    "okfn",
    "wikimedia"
@@ -3516,14 +3629,15 @@ window.CARDS = [
    "https://blog.okfn.org/feed/"
   ],
   "part_of": "",
-  "status": "MCP Labs (mcp.okfn.org) live; okfn/mcp-server uses structuredContent.sources",
+  "status": "Shared its framework for treating open knowledge systems as critical digital infrastructure, written with the Wikimedia Foundation, at the Internet Governance Forum (recap 2026-12-21); policy report published 2026-11-16; MCP Labs (mcp.okfn.org) live",
   "contribute": "[okfn/mcp-server on GitHub](https://github.com/okfn/mcp-server)",
   "discussion": "[forum](https://discuss.okfn.org/)",
   "meetings": "",
-  "updated": "2026-11-22",
+  "updated": "2026-12-23",
   "tags": [
    "type/organization",
    "layer/attribution",
+   "layer/governance",
    "stage/in-transit",
    "venue/mcp"
   ],
@@ -3531,15 +3645,15 @@ window.CARDS = [
   "sections": [
    {
     "title": "Topics",
-    "text": "- **Attributable open-data answers**: linking every answer to its dataset, which open licenses can make a legal requirement.\n- **Interim convention to standard**: its required `structuredContent.sources` list has no standard citation format to map onto.\n- **Attribution in the DPG Standard**: asking how the Digital Public Goods Alliance's DPG Standard could make attribution for AI systems \"the norm rather than an afterthought\"."
+    "text": "- **Attributable open-data answers**: linking every answer to its dataset, which open licenses can make a legal requirement.\n- **Interim convention to standard**: its required `structuredContent.sources` list has no standard citation format to map onto.\n- **Attribution in the DPG Standard**: asking how the DPG Standard of the [[dpga]] could make attribution for AI systems \"the norm rather than an afterthought\".\n- **Open knowledge as critical infrastructure**: getting governments to protect and fund open knowledge systems as AI companies scrape them. A [policy report](https://commons.wikimedia.org/wiki/File:Recognizing_Open_Knowledge_Systems_as_Critical_Digital_Infrastructure.pdf) written with the Wikimedia Foundation ([[wikimedia]]) asks for legal status as critical digital infrastructure for qualifying systems, and for backing to demand reciprocity from \"large-scale data extractors\". It names the Model Context Protocol ([[mcp]]) among the technical standards states should help these systems adopt. OKFN's [announcement](https://blog.okfn.org/2026/11/30/a-call-to-treat-open-knowledge-as-critical-infrastructure/) says \"open knowledge repositories are being overwhelmed by aggressive scraping\"."
    },
    {
     "title": "Related",
-    "text": "- The Sharing Shift's [about page](https://sharingshift.okfn.org/about/) lists [[cc-signals]] and [[open-future]]'s Public Digital Infrastructure as connected efforts.\n- OKFN, [[creative-commons]], [[open-future]], the Open Source Initiative and the DPGA were announced for a session on attribution through DPG Standard indicators at the DPGA Annual Members Meeting in Paris ([OKFN, 2026-11-11](https://blog.okfn.org/2026/11/11/attribution-commons-and-open-source-ai-okfn-in-paris-for-the-dpga-annual-members-meeting/))."
+    "text": "- The Sharing Shift's [about page](https://sharingshift.okfn.org/about/) lists [[cc-signals]] and [[open-future]]'s Public Digital Infrastructure as connected efforts.\n- OKFN, [[creative-commons]], [[open-future]], the Open Source Initiative and the [[dpga]] were announced for a session on attribution through DPG Standard indicators at the DPGA Annual Members Meeting in Paris ([OKFN, 2026-11-11](https://blog.okfn.org/2026/11/11/attribution-commons-and-open-source-ai-okfn-in-paris-for-the-dpga-annual-members-meeting/)). The meeting's preliminary [programme](https://amm.digitalpublicgoods.net/2026/event-information) listed it for 2026-11-18, and its description also names the Wikimedia Foundation. Neither OKFN nor the DPGA has published an outcome (searched 2026-12-23).\n- The [[dpga]] requires an AI system recognised as a digital public good to release its training data under licences that conform to OKFN's [Open Definition](https://opendefinition.org/). Its [DPG Defence Playbook](https://content.digitalpublicgoods.net/The_DPG_Defence_Playbook_90d076d138.pdf) (July 2026) says the definition \"was developed in 2005, in a pre-AI era\". It rates designating open data as critical digital infrastructure as Acceptable against the Open Definition and the DPG Standard, with the OKFN and Wikimedia policy proposal as its example.\n- The policy report thanks Alek Tarkowski of [[open-future]] and Lea Gimpel of the [[dpga]] among its peer reviewers."
    },
    {
     "title": "Compare",
-    "text": "- Its `sources` list could map onto [[mcp-sep-3094-citations]], which closed unmerged on 2026-11-08. An OKFN developer reviewed the SEP, and no OKFN page names it (searched 2026-11-15).\n- A [[wikimedia]] contributor reviewed the same SEP. No source connects the two organisations (searched 2026-11-15).\n- A natural early adopter for the [[creative-commons]] SourceConnection component of CC Signals. No OKFN page names SourceConnection, and no CC page names OKFN's MCP server (searched 2026-11-22)."
+    "text": "- Its `sources` list could map onto [[mcp-sep-3094-citations]], which closed unmerged on 2026-11-08. An OKFN developer reviewed the SEP, and no OKFN page names it (searched 2026-11-15).\n- A natural early adopter for the [[creative-commons]] SourceConnection component of CC Signals. No OKFN page names SourceConnection, and no CC page names OKFN's MCP server (searched 2026-11-22)."
    },
    {
     "title": "In use",
@@ -3547,26 +3661,41 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-11-12: OKFN [announced](https://www.linkedin.com/pulse/shift-how-knowledge-shared-okfn-mhfof/) the launch of The Sharing Shift website and its white paper, [Envisioning Digital Public Infrastructures as Commons](https://doi.org/10.5281/zenodo.23033612).\n- 2026-11-11: OKFN [said](https://blog.okfn.org/2026/11/11/attribution-commons-and-open-source-ai-okfn-in-paris-for-the-dpga-annual-members-meeting/) it would join Creative Commons, Open Future, the Open Source Initiative and the DPGA in a session at the DPGA Annual Members Meeting, \"Enabling Attribution for AI Systems through DPGA Standard Indicators\", and share lessons from its MCP pilot with Brazil and Uruguay."
+    "text": "- 2026-12-21: OKFN [reported](https://blog.okfn.org/2026/12/21/igf-2026-recap-what-we-took-away-from-nairobi/) that it shared the framework at the Internet Governance Forum in Nairobi.\n- 2026-11-30: OKFN [called on governments](https://blog.okfn.org/2026/11/30/a-call-to-treat-open-knowledge-as-critical-infrastructure/) to give eligible open knowledge systems critical digital infrastructure status, and said the report was launched at the DPGA meeting in Paris.\n- 2026-11-16: The policy report [Recognizing Open Knowledge Systems as Critical Digital Infrastructure](https://commons.wikimedia.org/wiki/File:Recognizing_Open_Knowledge_Systems_as_Critical_Digital_Infrastructure.pdf), by three Wikimedia Foundation authors and Renata Ávila of OKFN, was published on Wikimedia Commons.\n- 2026-11-12: OKFN [announced](https://www.linkedin.com/pulse/shift-how-knowledge-shared-okfn-mhfof/) the launch of The Sharing Shift website and its white paper, [Envisioning Digital Public Infrastructures as Commons](https://doi.org/10.5281/zenodo.23033612).\n- 2026-11-11: OKFN [said](https://blog.okfn.org/2026/11/11/attribution-commons-and-open-source-ai-okfn-in-paris-for-the-dpga-annual-members-meeting/) it would join Creative Commons, Open Future, the Open Source Initiative and the DPGA in a session at the DPGA Annual Members Meeting, \"Enabling Attribution for AI Systems through DPGA Standard Indicators\", and share lessons from its MCP pilot with Brazil and Uruguay."
    }
   ],
   "links": [
+   "dpga",
+   "wikimedia",
+   "mcp",
    "cc-signals",
    "open-future",
    "creative-commons",
-   "mcp-sep-3094-citations",
-   "wikimedia"
+   "mcp-sep-3094-citations"
   ],
   "compares": [
-   "mcp-sep-3094-citations",
-   "wikimedia"
+   "mcp-sep-3094-citations"
   ],
   "backlinks": [
    "creative-commons",
+   "dpga",
    "open-future",
-   "mcp-sep-3094-citations"
+   "mcp-sep-3094-citations",
+   "wikimedia"
   ],
   "history": [
+   {
+    "date": "2026-12-21",
+    "text": "OKFN [reported](https://blog.okfn.org/2026/12/21/igf-2026-recap-what-we-took-away-from-nairobi/) that it shared the framework at the Internet Governance Forum in Nairobi."
+   },
+   {
+    "date": "2026-11-30",
+    "text": "OKFN [called on governments](https://blog.okfn.org/2026/11/30/a-call-to-treat-open-knowledge-as-critical-infrastructure/) to give eligible open knowledge systems critical digital infrastructure status, and said the report was launched at the DPGA meeting in Paris."
+   },
+   {
+    "date": "2026-11-16",
+    "text": "The policy report [Recognizing Open Knowledge Systems as Critical Digital Infrastructure](https://commons.wikimedia.org/wiki/File:Recognizing_Open_Knowledge_Systems_as_Critical_Digital_Infrastructure.pdf), by three Wikimedia Foundation authors and Renata Ávila of OKFN, was published on Wikimedia Commons."
+   },
    {
     "date": "2026-11-12",
     "text": "OKFN [announced](https://www.linkedin.com/pulse/shift-how-knowledge-shared-okfn-mhfof/) the launch of The Sharing Shift website and its white paper, [Envisioning Digital Public Infrastructures as Commons](https://doi.org/10.5281/zenodo.23033612)."
@@ -5185,6 +5314,7 @@ window.CARDS = [
   ],
   "backlinks": [
    "cawg",
+   "dpga",
    "eu-ai-act-gpai-code",
    "gema",
    "openattribution",
@@ -5211,21 +5341,26 @@ window.CARDS = [
    "https://wikimediafoundation.org/news/feed/"
   ],
   "part_of": "",
-  "status": "Published investigation of OpenAI-run agents 2026-10-05; a WikiCite contributor reviewed SEP-3094, which closed 2026-11-08",
+  "status": "Asked AI developers for attribution and financial support on 2026-11-30; policy report with the Open Knowledge Foundation on open knowledge as critical digital infrastructure published 2026-11-16",
   "contribute": "[Phabricator (WikiCite)](https://phabricator.wikimedia.org/tag/wikicite/)",
   "discussion": "[wikimedia-l](https://lists.wikimedia.org/postorius/lists/wikimedia-l.lists.wikimedia.org/), [WikiCite group](https://groups.google.com/a/wikimedia.org/g/wikicite-discuss)",
   "meetings": "",
-  "updated": "2026-11-21",
+  "updated": "2026-12-23",
   "tags": [
    "type/organization",
    "layer/attribution",
-   "layer/identity"
+   "layer/identity",
+   "layer/governance"
   ],
   "summary": "Movement behind Wikipedia and Wikidata. Wikimedia Enterprise sells companies API access to the projects. A WikiCite contributor reviewed an MCP citation proposal.",
   "sections": [
    {
     "title": "Topics",
-    "text": "- **Identifiable agents**: knowing which agents are reading the projects.\n- **Attribution for reuse**: meeting attribution requirements in agent answers. A WikiCite contributor listed six functions of citation on [[mcp-sep-3094-citations]], including provenance chains to primary sources.\n- **A seat at the table**: [[open-future]] argued in December 2025 that Wikimedia needs one where agent standards are set."
+    "text": "- **Identifiable agents**: knowing which agents are reading the projects.\n- **Attribution for reuse**: meeting attribution requirements in agent answers. A WikiCite contributor listed six functions of citation on [[mcp-sep-3094-citations]], including provenance chains to primary sources.\n- **A seat at the table**: [[open-future]] argued in December 2025 that Wikimedia needs one where agent standards are set.\n- **Reciprocity from AI developers**: making large-scale commercial reuse pay toward the projects it draws on. A [policy report](https://commons.wikimedia.org/wiki/File:Recognizing_Open_Knowledge_Systems_as_Critical_Digital_Infrastructure.pdf) written with [[okfn]] says AI is \"extracting more than it gives back\". It asks governments to recognise qualifying open knowledge systems as critical digital infrastructure, so that \"commercial access to public infrastructure is legally tied to mandatory resource replenishment and civic governance\". It asks states to support voluntary adoption of technical standards \"such as the FAIR and CARE principles and the Model Context Protocol\" ([[mcp]]). On 2026-11-30 the Foundation [asked](https://wikimediafoundation.org/news/2026/11/30/in-the-ai-era-wikipedia-has-never-been-more-valuable/) AI developers for \"attribution and financial support\", and said most of them should reach Wikipedia's content through Wikimedia Enterprise."
+   },
+   {
+    "title": "Related",
+    "text": "- Wikipedia and Wikidata are recognised as digital public goods by the [[dpga]], and are in its DPGs for AI collection ([Wikimedia Foundation, updated 2026-11-19](https://wikimediafoundation.org/news/2026/11/19/wikipedia-recognized-as-a-digital-public-good/)).\n- The DPGA's [DPG Defence Playbook](https://content.digitalpublicgoods.net/The_DPG_Defence_Playbook_90d076d138.pdf) (July 2026) rates designating open data as critical digital infrastructure as Acceptable against the Open Definition and the DPG Standard, with the OKFN and Wikimedia policy proposal as its example. It rates paid API deals, with Wikimedia Enterprise as its example, as Fails, or \"Acceptable if used in parallel\" with free access.\n- The preliminary [programme](https://amm.digitalpublicgoods.net/2026/event-information) of the DPGA Annual Members Meeting listed Wikimedia and OKFN for a workshop on 2026-11-18, \"Shielding the Commons: Policy Responses to Urgent Risks and AI Extraction\", introducing \"a policy framework for recognising open knowledge systems as critical digital infrastructure\". The description of the attribution roundtable held the same day also names the Wikimedia Foundation."
    },
    {
     "title": "Compare",
@@ -5237,12 +5372,15 @@ window.CARDS = [
    },
    {
     "title": "History",
-    "text": "- 2026-10-05: Published its investigation of OpenAI-run agents."
+    "text": "- 2026-11-30: The Wikimedia Foundation [asked](https://wikimediafoundation.org/news/2026/11/30/in-the-ai-era-wikipedia-has-never-been-more-valuable/) AI developers for attribution and financial support.\n- 2026-11-19: The Wikimedia Foundation said Wikipedia and Wikidata are part of the DPGs for AI collection.\n- 2026-11-16: The policy report [Recognizing Open Knowledge Systems as Critical Digital Infrastructure](https://commons.wikimedia.org/wiki/File:Recognizing_Open_Knowledge_Systems_as_Critical_Digital_Infrastructure.pdf), written with the Open Knowledge Foundation, was published on Wikimedia Commons.\n- 2026-10-05: Published its investigation of OpenAI-run agents."
    }
   ],
   "links": [
    "mcp-sep-3094-citations",
    "open-future",
+   "okfn",
+   "mcp",
+   "dpga",
    "ietf-web-bot-auth",
    "aims",
    "aaif"
@@ -5253,6 +5391,7 @@ window.CARDS = [
    "aaif"
   ],
   "backlinks": [
+   "dpga",
    "ietf-web-bot-auth",
    "internet-licensing-collective",
    "open-future",
@@ -5260,6 +5399,18 @@ window.CARDS = [
    "mcp-sep-3094-citations"
   ],
   "history": [
+   {
+    "date": "2026-11-30",
+    "text": "The Wikimedia Foundation [asked](https://wikimediafoundation.org/news/2026/11/30/in-the-ai-era-wikipedia-has-never-been-more-valuable/) AI developers for attribution and financial support."
+   },
+   {
+    "date": "2026-11-19",
+    "text": "The Wikimedia Foundation said Wikipedia and Wikidata are part of the DPGs for AI collection."
+   },
+   {
+    "date": "2026-11-16",
+    "text": "The policy report [Recognizing Open Knowledge Systems as Critical Digital Infrastructure](https://commons.wikimedia.org/wiki/File:Recognizing_Open_Knowledge_Systems_as_Critical_Digital_Infrastructure.pdf), written with the Open Knowledge Foundation, was published on Wikimedia Commons."
+   },
    {
     "date": "2026-10-05",
     "text": "Published its investigation of OpenAI-run agents."
@@ -5411,4 +5562,4 @@ window.VOCAB = {
   "stage/boundary": "at the boundary"
  }
 };
-window.VERSION = "2026.12.17+86";
+window.VERSION = "2026.12.23+88";

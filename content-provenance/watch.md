@@ -41,6 +41,8 @@ Where each effort in the guide posts its blog or announcements, with a feed wher
 - [Decentralized Identity Foundation](https://www.olahungerford.com/content-provenance/#dif)
   - News: https://blog.identity.foundation/
   - Feed: https://blog.identity.foundation/rss/
+- [Digital Public Goods Alliance](https://www.olahungerford.com/content-provenance/#dpga)
+  - News: https://www.digitalpublicgoods.net/blog
 - [Encypher](https://www.olahungerford.com/content-provenance/#encypher)
   - News: https://encypher.com/blog
   - Feed: https://encypher.com/feed.xml
