@@ -59,10 +59,14 @@ jobs:
         run: |
           mkdir -p _site/experiments
           cp _experiment-source/room/{catalog.js,search.js,filters.js,room.js,room.css} _site/experiments/
-          cp _experiment-source/llms.txt _site/experiments/
+          # The current agent index is on main, so this address only points there.
+          printf '%s\n' '# MCP experiment cards' '' \
+            '- [Current agent index on main](https://raw.githubusercontent.com/olaservo/mcp-experiments/main/llms.txt)' \
+            '- [Current card data as JSON](https://raw.githubusercontent.com/olaservo/mcp-experiments/main/cards.json)' \
+            > _site/experiments/llms.txt
           sed -e 's|href="../cards.json"|href="https://raw.githubusercontent.com/olaservo/mcp-experiments/main/cards.json"|g' \
               -e 's|href="../README.md"|href="https://github.com/olaservo/mcp-experiments"|g' \
-              -e 's|href="../llms.txt"|href="llms.txt"|g' \
+              -e 's|href="../llms.txt"|href="https://raw.githubusercontent.com/olaservo/mcp-experiments/main/llms.txt"|g' \
               _experiment-source/room/index.html > _site/experiments/index.html
 
       - name: Upload artifact
