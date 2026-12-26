@@ -65,6 +65,7 @@ A list of my favorite music channels on Youtube, in no particular order:
 * [Spacemind Mixes (archived by Goldpile)](https://www.youtube.com/playlist?list=PLGJ4AkLwvhjT7CXrV35yVFtqa9hNaI1Ge){:target="_blank"}: space music
 * [Ambient Epicuros](https://www.youtube.com/@AmbientEpicuros){:target="_blank"}: more space music
 * [Gaming Ambience](https://www.youtube.com/@GamingAmbience){:target="_blank"}: long-form music and ambient videos from many different games
+* [miin (@miinstronauts)](https://www.youtube.com/@miinstronauts){:target="_blank"}: video game music mixes
 
 ## Radio
 
