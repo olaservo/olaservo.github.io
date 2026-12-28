@@ -1,0 +1,4 @@
+# MCP experiments
+
+- [Experiment room at Carbon-Based Content](https://carbonbasedcontent.com/experiments/)
+- [Current agent index](https://carbonbasedcontent.com/experiments/llms.txt)

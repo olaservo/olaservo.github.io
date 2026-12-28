@@ -1,6 +1,6 @@
 # MCP experiment cards
 
-The card index has moved to the [experiment room](https://www.olahungerford.com/experiments/).
+The card index has moved to the [experiment room](https://carbonbasedcontent.com/experiments/).
 
-- [Current agent index on main](https://raw.githubusercontent.com/olaservo/mcp-experiments/main/llms.txt)
+- [Current agent index](https://carbonbasedcontent.com/experiments/llms.txt)
 - [Current card data as JSON](https://raw.githubusercontent.com/olaservo/mcp-experiments/main/cards.json)
