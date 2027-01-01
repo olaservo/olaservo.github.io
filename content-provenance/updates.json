@@ -2,7 +2,7 @@
  "title": "Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View: updates",
  "description": "Dated events from the History section of each card, newest first.",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-31",
  "cards": "https://www.olahungerford.com/content-provenance/cards.json",
  "updates": [
   {
@@ -11,6 +11,20 @@
    "name": "Open Knowledge Foundation",
    "text": "OKFN [reported](https://blog.okfn.org/2026/12/21/igf-2026-recap-what-we-took-away-from-nairobi/) that it shared the framework at the Internet Governance Forum in Nairobi.",
    "url": "https://www.olahungerford.com/content-provenance/#okfn"
+  },
+  {
+   "date": "2026-12-17",
+   "card": "ard",
+   "name": "Agentic Resource Discovery",
+   "text": "[v1.0 released](https://agenticresourcediscovery.org/spec/). Consumers resolve both well-known paths.",
+   "url": "https://www.olahungerford.com/content-provenance/#ard"
+  },
+  {
+   "date": "2026-12-17",
+   "card": "ai-catalog",
+   "name": "AI Catalog",
+   "text": "[ARD v1.0](https://agenticresourcediscovery.org/spec/) adopted the catalog entry as the basis for entries and search results.",
+   "url": "https://www.olahungerford.com/content-provenance/#ai-catalog"
   },
   {
    "date": "2026-12-14",
@@ -613,6 +627,13 @@
    "name": "Google Scholar Mediated Reading",
    "text": "COUNTER's [phase two](https://www.countermetrics.org/ai-phase-two/) announcement says \"We've also mapped Google Scholar's new MERU tool to our metrics.\"",
    "url": "https://www.olahungerford.com/content-provenance/#google-scholar-mediated-reading"
+  },
+  {
+   "date": "2026-10-23",
+   "card": "okf",
+   "name": "Open Knowledge Format",
+   "text": "[v0.3 added to the repository](https://github.com/open-knowledge-format/open-knowledge-format/commit/9506f310ed17c4f7c4ec942fb5a4aadce6152629).",
+   "url": "https://www.olahungerford.com/content-provenance/#okf"
   },
   {
    "date": "2026-10-22",
