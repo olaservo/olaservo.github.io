@@ -1,6 +1,6 @@
 # Provenance, Attribution, Rights and Payment for AI Content: A Field Guide from an MCP Point of View
 
-Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (permissions, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-23. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
+Cards for the organizations, working groups, specifications and proposals that decide where content came from (provenance), what may be done with it (permissions, licensing, payment) and whether its source gets credited and its contribution measured (attribution), plus who the agent or signer is (identity) and the bodies and law around them (governance). It is written from inside the Model Context Protocol (MCP) community, so MCP efforts get more cards and more detail than other venues. Compiled by Ola Hungerford (https://www.olahungerford.com/about/), as of 2026-12-31. This field guide is an early alpha, shared for feedback. Card fields, the MCP tools, the plugin layout and the published file formats may change. Send feedback as an issue or pull request at https://github.com/olaservo/content-provenance-cards. One person's working notes. Status lines carry the dates the sources gave, so check upstream before relying on one. The cards are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Ola Hungerford and a link to the guide.
 
 Explorer for people: https://www.olahungerford.com/content-provenance/. The same cards as JSON: https://www.olahungerford.com/content-provenance/cards.json. Dated events across all cards: https://www.olahungerford.com/content-provenance/updates.md. What changed in the guide and when: https://www.olahungerford.com/content-provenance/changelog.md. Links between cards point at the card's heading in this file; each card also has an Id line.
 
@@ -425,54 +425,56 @@ Linked from: [AAIF Agentic Commerce WG](#aaif-agentic-commerce-wg), [OpenAttribu
 - Id: ard
 - Also known as: ARD, ard-spec, ard.json
 - Type: specification
-- Status: v0.91 dated 2026-08-26, marked Proposal
+- Status: v1.0 released 2026-12-17
 - Website: https://agenticresourcediscovery.org/spec/
 - Contribute: [GitHub issues](https://github.com/ards-project/ard-spec/issues)
 - Discussion: [Discord](https://discord.gg/2TK3Tnn27R)
-- Tags: type/specification, layer/identity, topic/discovery
-- Updated: 2026-11-21
+- Tags: type/specification, layer/identity, layer/provenance, topic/discovery
+- Updated: 2026-12-31
 - Explorer: https://www.olahungerford.com/content-provenance/#ard
 
-A federated search layer for agentic resources: MCP servers, A2A agents, skills and APIs. Publishers list entries on their own domain, registries index them and answer `POST /search`, and a registry can refer a query to other registries. Google announced it on 2026-06-17 under Apache 2.0. The v0.91 authors are from Google and Hugging Face, with R.V. Guha.
+A way for agents to search registries for MCP servers, skills, APIs and datasets. A registry can pass a search to other registries. A result can identify the registry that supplied it and carry separate claims about who published or assessed the artifact.
 
 #### Topics
 
-- **Choosing tools outside the context window**: putting every tool description in the prompt does not scale. ARD moves selection into a search service that can use representative queries, publisher identity and compliance metadata.
-- **Richer descriptions**: v0.91 makes an entry a JSON-LD node. A publisher can add terms from other namespaces through `@context`, and a registry can filter on them with no change to the spec.
-- **Publisher authority**: identifiers take the form `urn:air:<publisher>:...`, and the identity in an entry's trust manifest must match the publisher domain.
-- **Usage terms**: the spec defines no term for a licence, usage terms or entitlements (v0.91 read 2026-11-16).
+- **Choosing tools and data**: registries index entries and answer `POST /search`. Publishers can supply representative queries to help match a request to an entry.
+- **Finding a publisher's catalog**: [ARD §5](https://agenticresourcediscovery.org/spec/) recommends `/.well-known/ai-catalog.json` for new publishers. Existing publishers can keep `/.well-known/ard.json`. Consumers using well-known discovery must check both paths.
+- **Publisher identity**: an identifier must be an absolute URI. The conventional `urn:air:<publisher>:<name>[:<kind>]` form names a publisher domain. A verifier checks that a publisher manifest's contributor matches that domain. With an identifier such as a UUID URN, there is no publisher domain to check and ARD recognises no publisher manifest (§4.5.1).
+- **Provenance**: each contributor can supply a separate manifest in `trustManifests`, for example to attest to a build. A consumer evaluates each manifest independently. A registry can omit optional fields from search results.
+- **Usage terms**: [v1.0](https://github.com/ards-project/ard-spec/blob/main/spec/ard.md) defines no dedicated entry field for a licence or entitlement (checked 2026-12-31).
 
 #### Related
 
-- v0.91 defines its own ARD entry, and "every ARD entry is a well-formed catalog entry" ([AI Catalog](#ai-catalog)). The two groups agreed on 2026-07-09 to stay loosely coupled (ADR-0010 here, ADR-0017 there): the catalog entry stays thin, and ARD adds namespaced terms.
-- v0.91 has publishers serve entries at `/.well-known/ard.json` and says a publisher on `/.well-known/ai-catalog.json` should move.
+- An ARD entry extends a specific revision of the [AI Catalog](#ai-catalog) entry. ARD adds discovery terms such as `representativeQueries`. Publishers can use JSON-LD `@context` to introduce terms from other vocabularies.
 
 #### In use
 
-- Hugging Face's [hf-discover](https://github.com/huggingface/hf-discover) is an ARD client and server, with search at `huggingface-hf-discover.hf.space` (responding 2026-11-16). The spec copy in that repository is v0.5.
+- [Banyan Search on Hugging Face](https://huggingface.co/spaces/huggingface/banyan-search/blob/main/README.md) serves [Open Knowledge Format](#okf) records over ARD and the MCP tool `search_datasets`. In a search for SEC research and development expense, the result's `source` identified the search service. The record described an SEC filing concept (checked 2026-12-31).
+- Hugging Face's [hf-discover](https://github.com/huggingface/hf-discover) documents its client and server as targeting ARD v0.91 (checked 2026-12-31).
 
 #### History
 
+- 2026-12-17: [v1.0 released](https://agenticresourcediscovery.org/spec/). Consumers resolve both well-known paths.
 - 2026-08-26: v0.91.
 - 2026-07-09: Loose coupling with AI Catalog agreed.
 - 2026-06-17: Announced by Google.
 - 2026-06-16: v0.9 (Draft).
 - 2026-05-28: v0.5.
 
-Linked from: [AI Catalog](#ai-catalog)
+Linked from: [AI Catalog](#ai-catalog), [Open Knowledge Format](#okf)
 
 ### AI Catalog
 
 - Id: ai-catalog
 - Also known as: Agent-Card, ai-catalog.json
 - Type: specification
-- Status: ADR-0028 (open catalog and entry objects) accepted on the 2026-11-05 AI Catalog call and merged into the spec 2026-11-11; independently signed trust manifest contributions merged 2026-10-28
+- Status: [v0.9 is the release candidate for v1.0](https://github.com/Agent-Card/ai-catalog/blob/main/specification/ai-catalog.md) (checked 2026-12-31). ARD v1.0 adopted the entry format on 2026-12-17.
 - Website: https://github.com/Agent-Card/ai-catalog
 - Contribute: [GitHub issues](https://github.com/Agent-Card/ai-catalog/issues)
 - Discussion: [GitHub discussions](https://github.com/Agent-Card/ai-catalog/discussions)
 - Meetings: [TSC meetings](https://github.com/Agent-Card/ai-catalog/blob/main/GOVERNANCE.md#tsc-meetings)
 - Tags: type/specification, layer/provenance, layer/identity, stage/at-rest, topic/discovery
-- Updated: 2026-12-14
+- Updated: 2026-12-31
 - Explorer: https://www.olahungerford.com/content-provenance/#ai-catalog
 
 Catalog format for discovering agents, MCP servers and skills. A catalog is a JSON list of typed entries that a domain can serve at `/.well-known/ai-catalog.json`, and an entry can be another catalog. A four-seat Technical Steering Committee governs it, with two seats nominated by the [Model Context Protocol](#mcp) core maintainers and two by the A2A steering committee.
@@ -480,14 +482,14 @@ Catalog format for discovering agents, MCP servers and skills. A catalog is a JS
 #### Topics
 
 - **Discovery**: finding agents, servers and skills across vendors.
-- **Catalog trust**: publishers, assessors and operators each add an [independently signed trust manifest](https://github.com/Agent-Card/ai-catalog/pull/117) to an entry's `trustManifests` array. Each signature covers that manifest and its subject, the artifact release, and not the rest of the entry.
+- **Catalog trust**: publishers, assessors and operators can each add a [trust manifest](https://github.com/Agent-Card/ai-catalog/blob/main/specification/ai-catalog.md) to an entry's `trustManifests` array. A signature authenticates that contributor's manifest, including the artifact release it describes. Other contributors can add their own claims independently.
 - **Publisher and operator**: the party that runs a catalog (`host`) and the party responsible for an artifact (`publisher`) are separate roles. An operator that lists an artifact it does not publish must use an identifier under its own control, and "MUST NOT infer publisher authorization from the artifact's URL or an unsigned `publisher` field" (Catalog Projection).
 - **Policy links**: the Policy URLs extension carries `privacyPolicyUrl` and `termsOfServiceUrl` for an artifact. A catalog signature covers the URL strings and not the documents behind them. The spec has no field for machine-readable usage terms or for the entitlements an artifact covers (read 2026-11-16).
 
 #### Related
 
 - Entry types include `application/mcp-server-card+json` for [SEP-2127 Server Cards](#mcp-server-cards) and `application/agent-skills+zip` for [Agent Skills](#agent-skills) bundles.
-- [Agentic Resource Discovery](#ard) defines its own entry, and "every ARD entry is a well-formed catalog entry". The two groups agreed on 2026-07-09 to stay loosely coupled (ADR-0017): the catalog keeps thin entries with a small `extensions` map, and ARD takes JSON-LD `@context` for richer metadata.
+- [Agentic Resource Discovery](#ard) v1.0 builds on a [specific revision of the catalog entry](https://github.com/ards-project/ard-spec/blob/main/spec/ard.md). Later changes to AI Catalog reach ARD when it updates that reference. An ARD search result can be a valid catalog entry even when the registry leaves out some discovery metadata.
 
 #### Compare
 
@@ -499,6 +501,7 @@ Catalog format for discovering agents, MCP servers and skills. A catalog is a JS
 
 #### History
 
+- 2026-12-17: [ARD v1.0](https://agenticresourcediscovery.org/spec/) adopted the catalog entry as the basis for entries and search results.
 - 2026-11-11: Spec aligned with ADR-0028 ([PR 131](https://github.com/Agent-Card/ai-catalog/pull/131)).
 - 2026-11-05: ADR-0028 accepted, opening catalog and entry objects to unrecognized members.
 - 2026-10-28: Independently signed trust manifest contributions merged.
@@ -1973,6 +1976,37 @@ European think tank on the digital commons.
 - Its Public Digital Infrastructure work is listed as a connected effort on the [about page](https://sharingshift.okfn.org/about/) of [Open Knowledge Foundation](#okfn)'s The Sharing Shift.
 
 Linked from: [Creative Commons](#creative-commons), [Digital Public Goods Alliance](#dpga), [EU AI Act and GPAI Code of Practice](#eu-ai-act-gpai-code), [Open Knowledge Foundation](#okfn), [Wikimedia](#wikimedia)
+
+### Open Knowledge Format
+
+- Id: okf
+- Also known as: OKF
+- Type: specification
+- Status: v0.3 added to the specification repository on 2026-10-23
+- Website: https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md
+- Contribute: [Specification repository](https://github.com/open-knowledge-format/open-knowledge-format)
+- Tags: type/specification, layer/provenance, layer/attribution, stage/at-rest, medium/data, topic/lineage, topic/quality
+- Updated: 2026-12-31
+- Explorer: https://www.olahungerford.com/content-provenance/#okf
+
+A Markdown format for sharing knowledge about data and systems with people and AI agents. A document can list the sources it draws on, credit a source for an individual claim and record who verified the document.
+
+#### Topics
+
+- **Source lineage**: the optional `sources` list records what a document draws on. A source can be a URL, a file in the same bundle or a description of a collection such as all queries in a project.
+- **Credit for a claim**: a Markdown footnote such as `[^survey]` points to the source whose `id` is `survey`. The citation survives a change in the order of the sources. [Section 5.1](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md#51-provenance-sources) gives an example.
+- **Verification**: `generated` records who or what produced the content. `verified` records checks against the sources or the underlying asset. When both timestamps are present, a reader can compare the last meaningful change with the verification date.
+- **Freshness**: `stale_after` tells consumers when the information needs checking again.
+
+#### In use
+
+- [Banyan Search](https://huggingface.co/spaces/huggingface/banyan-search/blob/main/README.md) returns OKF documents through [Agentic Resource Discovery](#ard) and MCP. Its SEC research and development expense record links to access instructions with `source: ./_access.md`. This singular field serves a different purpose from the optional `sources` list used for claim attribution (checked 2026-12-31).
+
+#### History
+
+- 2026-10-23: [v0.3 added to the repository](https://github.com/open-knowledge-format/open-knowledge-format/commit/9506f310ed17c4f7c4ec942fb5a4aadce6152629).
+
+Linked from: [Agentic Resource Discovery](#ard)
 
 ### Open Knowledge Foundation
 
